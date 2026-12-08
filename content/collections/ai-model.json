@@ -1,0 +1,151 @@
+{
+  "schema_version": "OIDS 1.0-R1",
+  "generated_at": "2026-12-08",
+  "collection_id": "COL-AI-MODEL",
+  "primary_category": "AI_MODEL",
+  "category_label_zh": "AI 与大模型资源",
+  "slug": "free-ai-model-resources",
+  "page_title": "AI 与大模型资源免费资源与特别优惠合集（2026）— 资格、额度与支付风险一页总览",
+  "meta_description": "聚合 9 条已通过 OIDS 1.0-R1 核验的AI 与大模型资源（发布状态 PUBLISH_READY），逐条披露申请资格、额度边界、地区限制与支付风险。核验基准日 2026-12-06。",
+  "description": "本合集按 OIDS 1.0-R1 冻结标准自动聚合一级分类 AI_MODEL（AI 与大模型资源）下全部 PUBLISH_READY 资源；DRAFT_ONLY 与 INTERNAL_ONLY 记录不进入本合集。各资源免费额度独立计算、不可跨平台抵扣，具体以各资源详情页与官方来源为准。",
+  "publication_status": "DRAFT_ONLY",
+  "include_in_sitemap": false,
+  "review_note": "新增聚合合集页，由冻结主数据派生生成；按 R1-01 规则在人工审核通过前保持 DRAFT_ONLY，不进入 Sitemap。",
+  "source_files": [
+    "data/resources.json",
+    "data/relations.json",
+    "content/seo_pages.json"
+  ],
+  "resource_count": 9,
+  "resources": [
+    {
+      "resource_id": "OIDS-001",
+      "name": "阿里云百炼（Model Studio）新人免费额度与 OAuth 每日免费调用",
+      "provider": "阿里云（Alibaba Cloud）",
+      "resource_type": "CREDIT",
+      "evidence_level": "A",
+      "resource_status": "ACTIVE",
+      "page_slug": "ai-01",
+      "use_case_ids": [
+        "UC-002"
+      ]
+    },
+    {
+      "resource_id": "OIDS-002",
+      "name": "智谱 AI 开放平台（BigModel）永久免费大模型 API 与 1GB 知识库",
+      "provider": "北京智谱华章科技股份有限公司（智谱 AI）",
+      "resource_type": "FREE",
+      "evidence_level": "A",
+      "resource_status": "ACTIVE",
+      "page_slug": "ai-02",
+      "use_case_ids": [
+        "UC-002"
+      ]
+    },
+    {
+      "resource_id": "OIDS-003",
+      "name": "TRAE 中国版（TRAE CN）AI 编程 IDE 免费积分计划",
+      "provider": "字节跳动（ByteDance）",
+      "resource_type": "QUOTA",
+      "evidence_level": "A",
+      "resource_status": "ACTIVE",
+      "page_slug": "ai-03",
+      "use_case_ids": [
+        "UC-003"
+      ]
+    },
+    {
+      "resource_id": "OIDS-004",
+      "name": "魔搭社区（ModelScope）免费 API-Inference、AIGC 与云端 GPU 算力",
+      "provider": "阿里云魔搭社区（ModelScope）",
+      "resource_type": "COMMUNITY",
+      "evidence_level": "A",
+      "resource_status": "ACTIVE",
+      "page_slug": "ai-04",
+      "use_case_ids": [
+        "UC-002"
+      ]
+    },
+    {
+      "resource_id": "OIDS-005",
+      "name": "讯飞星火开放平台（Spark Lite）免费大模型 API 与星辰 Agent 免费版",
+      "provider": "科大讯飞股份有限公司",
+      "resource_type": "FREE",
+      "evidence_level": "A",
+      "resource_status": "ACTIVE",
+      "page_slug": "ai-05",
+      "use_case_ids": [
+        "UC-002"
+      ]
+    },
+    {
+      "resource_id": "OIDS-006",
+      "name": "可灵 AI（Kling AI）每日免费灵感值与新客 3 折 7 天会员试用",
+      "provider": "快手科技（Kuaishou Technology）",
+      "resource_type": "QUOTA",
+      "evidence_level": "A",
+      "resource_status": "ACTIVE",
+      "page_slug": "ai-06",
+      "use_case_ids": [
+        "UC-006"
+      ]
+    },
+    {
+      "resource_id": "OIDS-007",
+      "name": "Google AI Studio（Gemini API 免费层）与 Google Antigravity 免费公测版",
+      "provider": "Google（Google DeepMind / Google Cloud）",
+      "resource_type": "QUOTA",
+      "evidence_level": "A",
+      "resource_status": "ACTIVE",
+      "page_slug": "ai-07",
+      "use_case_ids": [
+        "UC-003"
+      ]
+    },
+    {
+      "resource_id": "OIDS-008",
+      "name": "GitHub Copilot Free 个人免费版",
+      "provider": "GitHub, Inc.（Microsoft 旗下）",
+      "resource_type": "QUOTA",
+      "evidence_level": "A",
+      "resource_status": "ACTIVE",
+      "page_slug": "ai-08",
+      "use_case_ids": [
+        "UC-003"
+      ]
+    },
+    {
+      "resource_id": "OIDS-009",
+      "name": "Cloudflare Workers AI 永久免费边缘推理（10,000 Neurons/天）",
+      "provider": "Cloudflare, Inc.",
+      "resource_type": "QUOTA",
+      "evidence_level": "A",
+      "resource_status": "ACTIVE",
+      "page_slug": "ai-09",
+      "use_case_ids": [
+        "UC-010"
+      ]
+    }
+  ],
+  "related_use_case_ids": [
+    "UC-002",
+    "UC-003",
+    "UC-006",
+    "UC-010"
+  ],
+  "excluded_resources": [
+    {
+      "resource_id": "OIDS-044",
+      "publication_status": "INTERNAL_ONLY"
+    },
+    {
+      "resource_id": "OIDS-048",
+      "publication_status": "INTERNAL_ONLY"
+    },
+    {
+      "resource_id": "OIDS-050",
+      "publication_status": "INTERNAL_ONLY"
+    }
+  ],
+  "last_verified_date": "2026-12-06"
+}

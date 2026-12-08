@@ -1,0 +1,476 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/ZYWY457/opportunity-intelligence-data/schemas/resource.schema.json",
+  "title": "OIDS 1.0-R1 Resource（资源主记录）",
+  "description": "校验 data/resources.json 中 records[] 的单条资源主记录，对应 OIDS 1.0-R1 冻结标准第 1 节。所有枚举与 standards/categories.json 冻结字典一致；字段集合已冻结，additionalProperties=false。未知值按规范保留 UNKNOWN 或 null。",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "resource_id",
+    "source_record_id",
+    "name",
+    "provider",
+    "primary_category",
+    "secondary_category",
+    "resource_type",
+    "benefits",
+    "official_website",
+    "application_url",
+    "source_links",
+    "offer_summary",
+    "pricing_comparison",
+    "quota_summary",
+    "validity",
+    "eligibility",
+    "regions",
+    "region_notes",
+    "availability",
+    "application_process",
+    "usage_guide",
+    "risks",
+    "evidence_level",
+    "resource_status",
+    "duplicate_of",
+    "merged_from",
+    "review_flags",
+    "last_verified_date",
+    "publication_status",
+    "superseded_by",
+    "supersedes"
+  ],
+  "properties": {
+    "resource_id": {
+      "type": "string",
+      "pattern": "^OIDS-[0-9]{3}$"
+    },
+    "source_record_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "name": {
+      "type": "string",
+      "minLength": 1
+    },
+    "provider": {
+      "type": "string"
+    },
+    "primary_category": {
+      "enum": [
+        "AI_MODEL",
+        "CLOUD_INFRA",
+        "SOFTWARE_CREATIVE",
+        "EDUCATION",
+        "STARTUP_SUPPORT",
+        "DIGITAL_ASSETS"
+      ]
+    },
+    "secondary_category": {
+      "enum": [
+        "3D_MODELING_ANIMATION",
+        "AI_AGENT_PLATFORM",
+        "AI_CODING_IDE",
+        "BUSINESS_EMAIL",
+        "CODE_HOSTING_CICD",
+        "COMPUTE_VM_SERVERLESS",
+        "CREATIVE_SUITE_EDU",
+        "DESIGN_PROTOTYPING_EDU",
+        "DEV_CLOUD_WORKSPACE",
+        "DEV_IDE_PACK_EDU",
+        "EDGE_AI_INFERENCE",
+        "ENGINEERING_CAD_EDU",
+        "FREE_CERTIFICATION_COURSE",
+        "FULLSTACK_HOSTING",
+        "KNOWLEDGE_BASE_NOTES",
+        "LLM_API",
+        "LOCAL_GOV_SPACE_GRANT",
+        "MANAGED_DATABASE",
+        "MULTIMODAL_AIGC",
+        "OBJECT_STORAGE_CDN",
+        "PASSWORD_SECURITY",
+        "PRODUCTIVITY_EDU",
+        "STARTUP_CLOUD_CREDIT",
+        "STARTUP_SAAS_GRANT",
+        "STREAMING_AUDIO_EDU",
+        "STUDENT_CLOUD_CREDIT",
+        "TEAM_COLLABORATION",
+        "TRANSACTIONAL_EMAIL_API",
+        "VIDEO_EDITING",
+        "ZERO_TRUST_NETWORKING"
+      ]
+    },
+    "resource_type": {
+      "enum": [
+        "FREE",
+        "QUOTA",
+        "CREDIT",
+        "TRIAL",
+        "DISCOUNT",
+        "EDU",
+        "GRANT",
+        "OPEN",
+        "COMMUNITY"
+      ]
+    },
+    "benefits": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/benefit"
+      }
+    },
+    "official_website": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "application_url": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "source_links": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/source_link"
+      }
+    },
+    "offer_summary": {
+      "type": "string"
+    },
+    "pricing_comparison": {
+      "type": "string"
+    },
+    "quota_summary": {
+      "type": "string"
+    },
+    "validity": {
+      "type": "string"
+    },
+    "eligibility": {
+      "$ref": "#/$defs/eligibility"
+    },
+    "regions": {
+      "type": "array",
+      "items": {
+        "enum": [
+          "CN",
+          "HK",
+          "TW",
+          "GLOBAL",
+          "REGION_LIMITED",
+          "UNKNOWN"
+        ]
+      },
+      "uniqueItems": true
+    },
+    "region_notes": {
+      "type": "string"
+    },
+    "availability": {
+      "$ref": "#/$defs/availability"
+    },
+    "application_process": {
+      "type": "string"
+    },
+    "usage_guide": {
+      "type": "string"
+    },
+    "risks": {
+      "$ref": "#/$defs/risks"
+    },
+    "evidence_level": {
+      "enum": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "resource_status": {
+      "enum": [
+        "ACTIVE",
+        "LIMITED",
+        "PENDING",
+        "EXPIRED",
+        "CLOSED",
+        "SUSPENDED"
+      ]
+    },
+    "duplicate_of": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "pattern": "^OIDS-[0-9]{3}$",
+      "description": "仅指向同一资源的重复主记录（R1-02），不得与 superseded_by 混用。"
+    },
+    "merged_from": {
+      "type": "array",
+      "description": "已合并入本主记录的重复来源追溯（R1-02）。条目为原始来源记录标识（如 RAW-CL-05）并可附中文说明，不要求指向现存 OIDS-XXX 主记录。",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "uniqueItems": true
+    },
+    "review_flags": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "last_verified_date": {
+      "type": "string",
+      "pattern": "^([0-9]{4}-[0-9]{2}-[0-9]{2}|UNKNOWN)$"
+    },
+    "publication_status": {
+      "enum": [
+        "PUBLISH_READY",
+        "DRAFT_ONLY",
+        "INTERNAL_ONLY"
+      ]
+    },
+    "superseded_by": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "pattern": "^OIDS-[0-9]{3}$",
+      "description": "历史替代：旧资源指向替代它的新 resource_id（R1-02），与 supersedes 双向一致。"
+    },
+    "supersedes": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^OIDS-[0-9]{3}$"
+      },
+      "uniqueItems": true
+    }
+  },
+  "$defs": {
+    "benefit": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "type",
+        "title",
+        "quota",
+        "validity"
+      ],
+      "properties": {
+        "type": {
+          "enum": [
+            "FREE",
+            "QUOTA",
+            "CREDIT",
+            "TRIAL",
+            "DISCOUNT",
+            "EDU",
+            "GRANT",
+            "OPEN",
+            "COMMUNITY"
+          ]
+        },
+        "title": {
+          "type": "string"
+        },
+        "quota": {
+          "type": "string"
+        },
+        "validity": {
+          "type": "string"
+        }
+      }
+    },
+    "source_link": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "label",
+        "url"
+      ],
+      "properties": {
+        "label": {
+          "type": "string"
+        },
+        "url": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "eligibility": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "required",
+        "optional",
+        "requires_student_status",
+        "requires_business_entity",
+        "audience",
+        "criteria"
+      ],
+      "properties": {
+        "required": {
+          "type": "array",
+          "items": {
+            "enum": [
+              "ALL",
+              "STUDENT",
+              "DEVELOPER",
+              "CREATOR",
+              "BUSINESS"
+            ]
+          },
+          "uniqueItems": true
+        },
+        "optional": {
+          "type": "array",
+          "items": {
+            "enum": [
+              "ALL",
+              "STUDENT",
+              "DEVELOPER",
+              "CREATOR",
+              "BUSINESS"
+            ]
+          },
+          "uniqueItems": true
+        },
+        "requires_student_status": {
+          "type": [
+            "boolean",
+            "null"
+          ]
+        },
+        "requires_business_entity": {
+          "type": [
+            "boolean",
+            "null"
+          ]
+        },
+        "audience": {
+          "type": "string"
+        },
+        "criteria": {
+          "type": "string"
+        }
+      }
+    },
+    "availability": {
+      "type": "object",
+      "additionalProperties": false,
+      "description": "四维度独立记录（SPEC 1.3）。",
+      "required": [
+        "website_access",
+        "registration",
+        "application",
+        "actual_usage"
+      ],
+      "properties": {
+        "website_access": {
+          "enum": [
+            "AVAILABLE",
+            "PARTIAL",
+            "UNAVAILABLE",
+            "UNKNOWN"
+          ]
+        },
+        "registration": {
+          "enum": [
+            "AVAILABLE",
+            "PARTIAL",
+            "UNAVAILABLE",
+            "UNKNOWN"
+          ]
+        },
+        "application": {
+          "enum": [
+            "AVAILABLE",
+            "PARTIAL",
+            "UNAVAILABLE",
+            "UNKNOWN"
+          ]
+        },
+        "actual_usage": {
+          "enum": [
+            "AVAILABLE",
+            "PARTIAL",
+            "UNAVAILABLE",
+            "UNKNOWN"
+          ]
+        }
+      }
+    },
+    "risks": {
+      "type": "object",
+      "additionalProperties": false,
+      "description": "SPEC 1.4：五个支付/商用风险字段必须显式记录（未知为 null）。",
+      "required": [
+        "risk_tags",
+        "payment_binding_required",
+        "payment_binding_notes",
+        "overage_handling",
+        "auto_charge",
+        "auto_renew",
+        "manual_cancel_required",
+        "commercial_use_allowed"
+      ],
+      "properties": {
+        "risk_tags": {
+          "type": "array",
+          "items": {
+            "enum": [
+              "R0",
+              "R1",
+              "R2",
+              "R3",
+              "R4",
+              "R5"
+            ]
+          },
+          "uniqueItems": true
+        },
+        "payment_binding_required": {
+          "type": [
+            "boolean",
+            "null"
+          ]
+        },
+        "payment_binding_notes": {
+          "type": "string"
+        },
+        "overage_handling": {
+          "type": "string"
+        },
+        "auto_charge": {
+          "type": [
+            "boolean",
+            "null"
+          ]
+        },
+        "auto_renew": {
+          "type": [
+            "boolean",
+            "null"
+          ]
+        },
+        "manual_cancel_required": {
+          "type": [
+            "boolean",
+            "null"
+          ]
+        },
+        "commercial_use_allowed": {
+          "enum": [
+            "YES",
+            "NO",
+            "PARTIAL",
+            "UNKNOWN"
+          ]
+        }
+      }
+    }
+  }
+}

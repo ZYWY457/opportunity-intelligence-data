@@ -1,0 +1,210 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/ZYWY457/opportunity-intelligence-data/schemas/relation.schema.json",
+  "title": "OIDS 1.0-R1 Relation（资源关联节点）",
+  "description": "校验 data/relations.json 中 resources[] 的单个资源关联节点（SPEC 第 3 节 / R1-04）。顶层 use_cases[] 及派生文件 data/use_cases.json 的 use_cases[] 使用本 schema 的 #/$defs/use_case 校验。所有 resource_id 引用必须存在于 data/resources.json。",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "resource_id",
+    "name",
+    "use_cases",
+    "related_tools",
+    "alternatives",
+    "dependencies",
+    "related_resources",
+    "use_case_ids",
+    "superseded_by",
+    "supersedes"
+  ],
+  "properties": {
+    "resource_id": {
+      "type": "string",
+      "pattern": "^OIDS-[0-9]{3}$"
+    },
+    "name": {
+      "type": "string",
+      "minLength": 1
+    },
+    "use_cases": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "description",
+          "confidence"
+        ],
+        "properties": {
+          "description": {
+            "type": "string"
+          },
+          "confidence": {
+            "enum": [
+              "OFFICIAL",
+              "VERIFIED",
+              "INFERRED"
+            ]
+          }
+        }
+      }
+    },
+    "related_tools": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "tool",
+          "confidence"
+        ],
+        "properties": {
+          "tool": {
+            "type": "string"
+          },
+          "confidence": {
+            "enum": [
+              "OFFICIAL",
+              "VERIFIED",
+              "INFERRED"
+            ]
+          }
+        }
+      }
+    },
+    "alternatives": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/resource_ref"
+      }
+    },
+    "dependencies": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "requirement",
+          "confidence"
+        ],
+        "properties": {
+          "requirement": {
+            "type": "string"
+          },
+          "confidence": {
+            "enum": [
+              "OFFICIAL",
+              "VERIFIED",
+              "INFERRED"
+            ]
+          }
+        }
+      }
+    },
+    "related_resources": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/resource_ref"
+      }
+    },
+    "use_case_ids": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^UC-[0-9]{3}$"
+      },
+      "uniqueItems": true
+    },
+    "superseded_by": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "pattern": "^OIDS-[0-9]{3}$"
+    },
+    "supersedes": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^OIDS-[0-9]{3}$"
+      },
+      "uniqueItems": true
+    }
+  },
+  "$defs": {
+    "resource_ref": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "target_resource_id",
+        "confidence"
+      ],
+      "properties": {
+        "target_resource_id": {
+          "type": "string",
+          "pattern": "^OIDS-[0-9]{3}$"
+        },
+        "confidence": {
+          "enum": [
+            "OFFICIAL",
+            "VERIFIED",
+            "INFERRED"
+          ]
+        }
+      }
+    },
+    "use_case": {
+      "type": "object",
+      "additionalProperties": false,
+      "description": "R1-04 标准化用途实体（UC-XXX），全局唯一；description 须明确实际依赖与额度边界。",
+      "required": [
+        "use_case_id",
+        "use_case_name",
+        "description",
+        "related_resource_ids",
+        "relation_confidence",
+        "evidence_source",
+        "verification_status"
+      ],
+      "properties": {
+        "use_case_id": {
+          "type": "string",
+          "pattern": "^UC-[0-9]{3}$"
+        },
+        "use_case_name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "description": {
+          "type": "string",
+          "minLength": 1
+        },
+        "related_resource_ids": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^OIDS-[0-9]{3}$"
+          },
+          "uniqueItems": true
+        },
+        "relation_confidence": {
+          "enum": [
+            "OFFICIAL",
+            "VERIFIED",
+            "INFERRED"
+          ]
+        },
+        "evidence_source": {
+          "type": "string",
+          "minLength": 1
+        },
+        "verification_status": {
+          "enum": [
+            "VERIFIED",
+            "PENDING_VERIFICATION"
+          ]
+        }
+      }
+    }
+  }
+}

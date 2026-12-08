@@ -1,0 +1,150 @@
+{
+  "schema_version": "OIDS 1.0-R1",
+  "generated_at": "2026-12-08",
+  "derived_from": "data/relations.json#/use_cases",
+  "derivation_note": "本文件为 relations.json 顶层 use_cases 数组的独立派生视图，内容逐字一致、便于单独消费。冻结主数据仍以 data/relations.json 为准（OIDS 1.0-R1 SPEC 第 3 节）；更新用途库时须先修改 relations.json，再同步再生成本文件。",
+  "total_use_cases": 10,
+  "use_cases": [
+    {
+      "use_case_id": "UC-001",
+      "use_case_name": "零成本个人全栈网站与微 SaaS 部署",
+      "description": "使用静态/全栈托管、托管 PostgreSQL 数据库、事务性邮件 API 与代码托管组合搭建个人网站或轻量应用。实际依赖：中国大陆直连须绑定自有域名以绕过默认域名阻断，且各平台免费额度独立计算、不可跨平台抵扣；Supabase 免费项目连续 7 天不活跃会自动暂停。",
+      "related_resource_ids": [
+        "OIDS-014",
+        "OIDS-016",
+        "OIDS-030",
+        "OIDS-029",
+        "OIDS-015"
+      ],
+      "relation_confidence": "INFERRED",
+      "evidence_source": "AI_INFERRED_FROM_VERIFIED_CAPABILITIES（各单品文档：Cloudflare/Supabase/Resend/GitHub/Vercel 各自确认免费层，跨厂商组合为 AI 推导）",
+      "verification_status": "PENDING_VERIFICATION"
+    },
+    {
+      "use_case_id": "UC-002",
+      "use_case_name": "中国大陆直连 AI 大模型 API 与多模态原型开发",
+      "description": "面向中国大陆个人开发者的免信用卡大模型推理与语音/视觉原型开发组合。实际依赖：阿里云百炼与魔搭社区须完成阿里云个人实名认证；阿里云百炼免费额度用完默认转按量扣费，须手动开启“用完即停”；智谱免费模型受默认低并发限制。",
+      "related_resource_ids": [
+        "OIDS-001",
+        "OIDS-002",
+        "OIDS-004",
+        "OIDS-005"
+      ],
+      "relation_confidence": "VERIFIED",
+      "evidence_source": "https://help.aliyun.com/zh/model-studio/new-free-quota ; https://docs.bigmodel.cn/cn/guide/start/pricing ; https://www.modelscope.cn/docs/model-service/API-Inference/intro ; https://xinghuo.xfyun.cn/sparkapi#price",
+      "verification_status": "VERIFIED"
+    },
+    {
+      "use_case_id": "UC-003",
+      "use_case_name": "个人 AI 辅助编程与云端免配置开发工作站",
+      "description": "零成本获取 AI 代码补全、Agent 编程与高配云端 Linux 开发环境。实际依赖：TRAE CN 支持自定义 API（BYOK）零积分消耗；CNB 社区版与华为开发者空间须国内实名认证；GitHub Copilot Free 与 Google AI Studio/Antigravity 在中国大陆存在网络或地区限制。",
+      "related_resource_ids": [
+        "OIDS-003",
+        "OIDS-008",
+        "OIDS-026",
+        "OIDS-011",
+        "OIDS-007"
+      ],
+      "relation_confidence": "VERIFIED",
+      "evidence_source": "https://docs.trae.cn/ide_plans-and-billing ; https://docs.github.com/en/copilot/get-started/plans ; https://docs.cnb.cool/zh/pricing.html ; https://developer.huaweicloud.com/space/developerspace.html",
+      "verification_status": "VERIFIED"
+    },
+    {
+      "use_case_id": "UC-004",
+      "use_case_name": "高校全专业学生论文管理、汇报与多媒体作品集制作",
+      "description": "覆盖文科、商科、设计、传媒与音乐等非理工科在校生的知识库、白板原型、音视频制作与演示汇报方案。实际依赖：Notion 教育版严格要求 WHED 收录高校邮箱；Figma 教育版须 SheerID 核验（不可开 VPN）；Apple 创作坊教育订阅须兼容苹果设备并绑定付款方式且存在自动续费。",
+      "related_resource_ids": [
+        "OIDS-020",
+        "OIDS-021",
+        "OIDS-018",
+        "OIDS-040"
+      ],
+      "relation_confidence": "VERIFIED",
+      "evidence_source": "https://www.notion.com/help/notion-for-education ; https://www.figma.com/education/apply ; https://www.apple.com.cn/newsroom/2026/06/apple-creator-studio-gets-smarter-faster-and-more-connected/ ; https://obsidian.md/pricing",
+      "verification_status": "VERIFIED"
+    },
+    {
+      "use_case_id": "UC-005",
+      "use_case_name": "高校理工与设计专业正版开发、建模与云实验环境",
+      "description": "面向高校在读师生的正版工程制图、专业 IDE、学生云抵扣金与开发者大礼包。实际依赖：须具备有效在读学籍（学信网/高校邮箱/SheerID），且 Autodesk、JetBrains、Figma 教育许可严禁商业用途；阿里云云工开物与 Azure for Students 抵扣金仅抵扣各自适用服务，不可互抵或提现。",
+      "related_resource_ids": [
+        "OIDS-022",
+        "OIDS-023",
+        "OIDS-024",
+        "OIDS-017",
+        "OIDS-025"
+      ],
+      "relation_confidence": "OFFICIAL",
+      "evidence_source": "https://www.autodesk.com.cn/education/edu-software/overview ; https://www.jetbrains.com/zh-cn/academy/student-pack/ ; https://education.github.com/pack ; https://university.aliyun.com/ ; https://azure.microsoft.com/en-us/free/students",
+      "verification_status": "VERIFIED"
+    },
+    {
+      "use_case_id": "UC-006",
+      "use_case_name": "独立视频与 3D 内容创作者商用后期生产",
+      "description": "无订阅费的专业 4K 视频剪辑调色、3D 建模渲染与 AI 视频素材生成组合。实际依赖：达芬奇免费版与 Blender 均永久免费且明确允许商用；可灵 AI 仅付费试用/会员支持去水印商用，免费登录灵感值存在水印与商用限制，且 3 折 7 天试用强制签约自动续费。",
+      "related_resource_ids": [
+        "OIDS-027",
+        "OIDS-028",
+        "OIDS-006"
+      ],
+      "relation_confidence": "INFERRED",
+      "evidence_source": "AI_INFERRED_FROM_VERIFIED_CAPABILITIES（三款独立工具组合用于内容生产流，商业边界按各官方条款区分）",
+      "verification_status": "PENDING_VERIFICATION"
+    },
+    {
+      "use_case_id": "UC-007",
+      "use_case_name": "中国大陆个人博客图床与轻量静态资源加速",
+      "description": "面向国内访问优化的对象存储、CDN 边缘加速与试用云服务器方案。实际依赖：七牛云与腾讯云 EdgeOne 接入中国大陆加速节点均要求自有域名完成 ICP 备案；阿里云试用 ECS 不支持 ICP 备案；七牛云 HTTPS 流量不计入免费 HTTP 流量额度且超额按量扣费。",
+      "related_resource_ids": [
+        "OIDS-012",
+        "OIDS-013",
+        "OIDS-010"
+      ],
+      "relation_confidence": "VERIFIED",
+      "evidence_source": "https://developer.qiniu.com/af/12968/freequota ; https://www.tencentcloud.com/zh/document/product/1145/70405 ; https://free.aliyun.com/",
+      "verification_status": "VERIFIED"
+    },
+    {
+      "use_case_id": "UC-008",
+      "use_case_name": "个人与开源团队零信任内网穿透、异地组网与密钥安全",
+      "description": "替代传统 VPN 的加密内网访问、跨设备互联与开源密码安全管理组合。实际依赖：Tailscale Personal 严禁商业公司网络使用；Cloudflare Zero Trust 免费版开通时须登记支付方式；1Password for Open Source 仅限满 30 天的非商业宽松协议开源项目。",
+      "related_resource_ids": [
+        "OIDS-041",
+        "OIDS-042",
+        "OIDS-043",
+        "OIDS-031"
+      ],
+      "relation_confidence": "VERIFIED",
+      "evidence_source": "https://www.cloudflare.com/plans/zero-trust-services/ ; https://tailscale.com/pricing ; https://bitwarden.com/pricing/ ; https://github.com/1Password/for-open-source",
+      "verification_status": "VERIFIED"
+    },
+    {
+      "use_case_id": "UC-009",
+      "use_case_name": "中国大陆早期创业团队与一人公司（OPC）低成本启动",
+      "description": "结合深圳地方免租办公与初创补贴、国内公有云无融资初创抵扣金及免费团队协作套件降低早期固定成本。实际依赖：深圳个人 10㎡ 免租空间支持自然人直接申请（须符合 2026 首次来深社保及青年人才条件）；阿里云与华为云初创计划必须完成企业实名认证，且抵扣金仅限各自云账单不可提现。",
+      "related_resource_ids": [
+        "OIDS-033",
+        "OIDS-034",
+        "OIDS-035",
+        "OIDS-039"
+      ],
+      "relation_confidence": "INFERRED",
+      "evidence_source": "AI_INFERRED_FROM_VERIFIED_CAPABILITIES（地方政务与企业云/协作资源跨主体组合，各自独立申报与审核）",
+      "verification_status": "PENDING_VERIFICATION"
+    },
+    {
+      "use_case_id": "UC-010",
+      "use_case_name": "港澳台及海外出海科技初创云算力与协作启动",
+      "description": "面向海外注册科技初创团队的无 VC 起步云抵扣金、边缘 AI 推理与团队知识库方案。实际依赖：Google 与 Microsoft 初创计划均不适用于中国大陆主体，须具备合规企业实体、同域名公司官网邮箱及国际信用卡；Google Cloud 抵扣金不可抵扣第三方模型费用，额度耗尽后自动扣卡。",
+      "related_resource_ids": [
+        "OIDS-037",
+        "OIDS-038",
+        "OIDS-036",
+        "OIDS-009"
+      ],
+      "relation_confidence": "VERIFIED",
+      "evidence_source": "https://cloud.google.com/startup/benefits ; https://learn.microsoft.com/en-us/startups/microsoft-for-startups/application ; https://www.notion.com/help/notion-for-startups ; https://developers.cloudflare.com/workers-ai/platform/pricing/",
+      "verification_status": "VERIFIED"
+    }
+  ]
+}

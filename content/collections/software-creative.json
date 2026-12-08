@@ -1,0 +1,107 @@
+{
+  "schema_version": "OIDS 1.0-R1",
+  "generated_at": "2026-12-08",
+  "collection_id": "COL-SOFTWARE-CREATIVE",
+  "primary_category": "SOFTWARE_CREATIVE",
+  "category_label_zh": "软件与创作工具",
+  "slug": "free-software-creative-tools",
+  "page_title": "软件与创作工具免费资源与特别优惠合集（2026）— 资格、额度与支付风险一页总览",
+  "meta_description": "聚合 6 条已通过 OIDS 1.0-R1 核验的软件与创作工具（发布状态 PUBLISH_READY），逐条披露申请资格、额度边界、地区限制与支付风险。核验基准日 2026-12-06。",
+  "description": "本合集按 OIDS 1.0-R1 冻结标准自动聚合一级分类 SOFTWARE_CREATIVE（软件与创作工具）下全部 PUBLISH_READY 资源；DRAFT_ONLY 与 INTERNAL_ONLY 记录不进入本合集。各资源免费额度独立计算、不可跨平台抵扣，具体以各资源详情页与官方来源为准。",
+  "publication_status": "DRAFT_ONLY",
+  "include_in_sitemap": false,
+  "review_note": "新增聚合合集页，由冻结主数据派生生成；按 R1-01 规则在人工审核通过前保持 DRAFT_ONLY，不进入 Sitemap。",
+  "source_files": [
+    "data/resources.json",
+    "data/relations.json",
+    "content/seo_pages.json"
+  ],
+  "resource_count": 6,
+  "resources": [
+    {
+      "resource_id": "OIDS-027",
+      "name": "达芬奇 DaVinci Resolve 免费版（v21）",
+      "provider": "Blackmagic Design",
+      "resource_type": "FREE",
+      "evidence_level": "A",
+      "resource_status": "ACTIVE",
+      "page_slug": "dv-02",
+      "use_case_ids": [
+        "UC-006"
+      ]
+    },
+    {
+      "resource_id": "OIDS-028",
+      "name": "Blender 开源 3D 创作套件",
+      "provider": "Blender Foundation（非营利开源基金会）",
+      "resource_type": "OPEN",
+      "evidence_level": "B",
+      "resource_status": "ACTIVE",
+      "page_slug": "dv-03",
+      "use_case_ids": [
+        "UC-006"
+      ]
+    },
+    {
+      "resource_id": "OIDS-031",
+      "name": "1Password for Open Source（开源项目免费商业团队版）",
+      "provider": "1Password（AgileBits Inc.）",
+      "resource_type": "COMMUNITY",
+      "evidence_level": "A",
+      "resource_status": "ACTIVE",
+      "page_slug": "dv-06",
+      "use_case_ids": [
+        "UC-008"
+      ]
+    },
+    {
+      "resource_id": "OIDS-039",
+      "name": "飞书基础版（100 人永久免费协作套件 + 飞书妙记）",
+      "provider": "北京飞书科技有限公司",
+      "resource_type": "FREE",
+      "evidence_level": "A",
+      "resource_status": "ACTIVE",
+      "page_slug": "sw-01",
+      "use_case_ids": [
+        "UC-009"
+      ]
+    },
+    {
+      "resource_id": "OIDS-040",
+      "name": "Obsidian 免费版（个人与商业用途均永久免费）",
+      "provider": "Dynalist Inc.（Obsidian）",
+      "resource_type": "FREE",
+      "evidence_level": "A",
+      "resource_status": "ACTIVE",
+      "page_slug": "sw-02",
+      "use_case_ids": [
+        "UC-004"
+      ]
+    },
+    {
+      "resource_id": "OIDS-043",
+      "name": "Bitwarden Personal Free（开源全平台无限密码管理器）",
+      "provider": "Bitwarden Inc.",
+      "resource_type": "OPEN",
+      "evidence_level": "A",
+      "resource_status": "ACTIVE",
+      "page_slug": "sw-05",
+      "use_case_ids": [
+        "UC-008"
+      ]
+    }
+  ],
+  "related_use_case_ids": [
+    "UC-004",
+    "UC-006",
+    "UC-008",
+    "UC-009"
+  ],
+  "excluded_resources": [
+    {
+      "resource_id": "OIDS-045",
+      "publication_status": "INTERNAL_ONLY"
+    }
+  ],
+  "last_verified_date": "2026-12-06"
+}

@@ -1,0 +1,171 @@
+{
+  "schema_version": "OIDS 1.0-R1",
+  "generated_at": "2026-12-08",
+  "collection_id": "COL-CLOUD-INFRA",
+  "primary_category": "CLOUD_INFRA",
+  "category_label_zh": "云计算与基础设施",
+  "slug": "free-cloud-infra-resources",
+  "page_title": "云计算与基础设施免费资源与特别优惠合集（2026）— 资格、额度与支付风险一页总览",
+  "meta_description": "聚合 10 条已通过 OIDS 1.0-R1 核验的云计算与基础设施（发布状态 PUBLISH_READY），逐条披露申请资格、额度边界、地区限制与支付风险。核验基准日 2026-12-06。",
+  "description": "本合集按 OIDS 1.0-R1 冻结标准自动聚合一级分类 CLOUD_INFRA（云计算与基础设施）下全部 PUBLISH_READY 资源；DRAFT_ONLY 与 INTERNAL_ONLY 记录不进入本合集。各资源免费额度独立计算、不可跨平台抵扣，具体以各资源详情页与官方来源为准。",
+  "publication_status": "DRAFT_ONLY",
+  "include_in_sitemap": false,
+  "review_note": "新增聚合合集页，由冻结主数据派生生成；按 R1-01 规则在人工审核通过前保持 DRAFT_ONLY，不进入 Sitemap。",
+  "source_files": [
+    "data/resources.json",
+    "data/relations.json",
+    "content/seo_pages.json"
+  ],
+  "resource_count": 10,
+  "resources": [
+    {
+      "resource_id": "OIDS-010",
+      "name": "阿里云新用户免费试用（个人版 ECS + OSS 对象存储 + 函数计算 FC）",
+      "provider": "阿里云（Alibaba Cloud 中国站）",
+      "resource_type": "TRIAL",
+      "evidence_level": "A",
+      "resource_status": "ACTIVE",
+      "page_slug": "cl-01",
+      "use_case_ids": [
+        "UC-007"
+      ]
+    },
+    {
+      "resource_id": "OIDS-012",
+      "name": "七牛云实名认证永久免费额度（对象存储 Kodo + 融合 CDN + 多媒体处理）",
+      "provider": "七牛云（Qiniu Cloud）",
+      "resource_type": "QUOTA",
+      "evidence_level": "A",
+      "resource_status": "ACTIVE",
+      "page_slug": "cl-03",
+      "use_case_ids": [
+        "UC-007"
+      ]
+    },
+    {
+      "resource_id": "OIDS-014",
+      "name": "Cloudflare 永久免费全栈开发套件（Pages / Workers / D1 / KV / Tunnel）",
+      "provider": "Cloudflare, Inc.",
+      "resource_type": "FREE",
+      "evidence_level": "A",
+      "resource_status": "ACTIVE",
+      "page_slug": "cl-05",
+      "use_case_ids": [
+        "UC-001"
+      ]
+    },
+    {
+      "resource_id": "OIDS-015",
+      "name": "Vercel Hobby 永久免费套餐（前端与全栈 Serverless 托管）",
+      "provider": "Vercel Inc.",
+      "resource_type": "FREE",
+      "evidence_level": "A",
+      "resource_status": "ACTIVE",
+      "page_slug": "cl-06",
+      "use_case_ids": [
+        "UC-001"
+      ]
+    },
+    {
+      "resource_id": "OIDS-016",
+      "name": "Supabase Free Plan（托管 PostgreSQL 数据库与 BaaS）",
+      "provider": "Supabase, Inc.",
+      "resource_type": "FREE",
+      "evidence_level": "A",
+      "resource_status": "ACTIVE",
+      "page_slug": "cl-07",
+      "use_case_ids": [
+        "UC-001"
+      ]
+    },
+    {
+      "resource_id": "OIDS-026",
+      "name": "腾讯云原生构建（CNB）社区版",
+      "provider": "腾讯 / 腾讯云（CNB）",
+      "resource_type": "QUOTA",
+      "evidence_level": "A",
+      "resource_status": "ACTIVE",
+      "page_slug": "dv-01",
+      "use_case_ids": [
+        "UC-003"
+      ]
+    },
+    {
+      "resource_id": "OIDS-029",
+      "name": "GitHub Free 个人账号版（Actions / Pages / Codespaces）",
+      "provider": "GitHub, Inc.（Microsoft 旗下）",
+      "resource_type": "FREE",
+      "evidence_level": "A",
+      "resource_status": "ACTIVE",
+      "page_slug": "dv-04",
+      "use_case_ids": [
+        "UC-001"
+      ]
+    },
+    {
+      "resource_id": "OIDS-030",
+      "name": "Resend Free Plan（开发者事务性邮件 API）",
+      "provider": "Resend, Inc.",
+      "resource_type": "QUOTA",
+      "evidence_level": "A",
+      "resource_status": "ACTIVE",
+      "page_slug": "dv-05",
+      "use_case_ids": [
+        "UC-001"
+      ]
+    },
+    {
+      "resource_id": "OIDS-041",
+      "name": "Cloudflare Zero Trust Free（50 人永久免费企业级零信任安全访问）",
+      "provider": "Cloudflare, Inc.",
+      "resource_type": "FREE",
+      "evidence_level": "A",
+      "resource_status": "ACTIVE",
+      "page_slug": "sw-03",
+      "use_case_ids": [
+        "UC-008"
+      ]
+    },
+    {
+      "resource_id": "OIDS-042",
+      "name": "Tailscale Personal Free（永久免费个人异地组网与内网穿透）",
+      "provider": "Tailscale Inc.",
+      "resource_type": "FREE",
+      "evidence_level": "A",
+      "resource_status": "ACTIVE",
+      "page_slug": "sw-04",
+      "use_case_ids": [
+        "UC-008"
+      ]
+    }
+  ],
+  "related_use_case_ids": [
+    "UC-001",
+    "UC-003",
+    "UC-007",
+    "UC-008"
+  ],
+  "excluded_resources": [
+    {
+      "resource_id": "OIDS-011",
+      "publication_status": "DRAFT_ONLY"
+    },
+    {
+      "resource_id": "OIDS-013",
+      "publication_status": "DRAFT_ONLY"
+    },
+    {
+      "resource_id": "OIDS-046",
+      "publication_status": "INTERNAL_ONLY"
+    },
+    {
+      "resource_id": "OIDS-047",
+      "publication_status": "INTERNAL_ONLY"
+    },
+    {
+      "resource_id": "OIDS-051",
+      "publication_status": "INTERNAL_ONLY"
+    }
+  ],
+  "last_verified_date": "2026-12-06"
+}
