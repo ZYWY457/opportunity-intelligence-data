@@ -1,0 +1,2153 @@
+{
+  "schema_version": "OIDS 1.0-R1",
+  "generated_at": "2026-12-08",
+  "use_cases": [
+    {
+      "use_case_id": "UC-001",
+      "use_case_name": "零成本个人全栈网站与微 SaaS 部署",
+      "description": "使用静态/全栈托管、托管 PostgreSQL 数据库、事务性邮件 API 与代码托管组合搭建个人网站或轻量应用。实际依赖：中国大陆直连须绑定自有域名以绕过默认域名阻断，且各平台免费额度独立计算、不可跨平台抵扣；Supabase 免费项目连续 7 天不活跃会自动暂停。",
+      "related_resource_ids": [
+        "OIDS-014",
+        "OIDS-016",
+        "OIDS-030",
+        "OIDS-029",
+        "OIDS-015"
+      ],
+      "relation_confidence": "INFERRED",
+      "evidence_source": "AI_INFERRED_FROM_VERIFIED_CAPABILITIES（各单品文档：Cloudflare/Supabase/Resend/GitHub/Vercel 各自确认免费层，跨厂商组合为 AI 推导）",
+      "verification_status": "PENDING_VERIFICATION"
+    },
+    {
+      "use_case_id": "UC-002",
+      "use_case_name": "中国大陆直连 AI 大模型 API 与多模态原型开发",
+      "description": "面向中国大陆个人开发者的免信用卡大模型推理与语音/视觉原型开发组合。实际依赖：阿里云百炼与魔搭社区须完成阿里云个人实名认证；阿里云百炼免费额度用完默认转按量扣费，须手动开启“用完即停”；智谱免费模型受默认低并发限制。",
+      "related_resource_ids": [
+        "OIDS-001",
+        "OIDS-002",
+        "OIDS-004",
+        "OIDS-005"
+      ],
+      "relation_confidence": "VERIFIED",
+      "evidence_source": "https://help.aliyun.com/zh/model-studio/new-free-quota ; https://docs.bigmodel.cn/cn/guide/start/pricing ; https://www.modelscope.cn/docs/model-service/API-Inference/intro ; https://xinghuo.xfyun.cn/sparkapi#price",
+      "verification_status": "VERIFIED"
+    },
+    {
+      "use_case_id": "UC-003",
+      "use_case_name": "个人 AI 辅助编程与云端免配置开发工作站",
+      "description": "零成本获取 AI 代码补全、Agent 编程与高配云端 Linux 开发环境。实际依赖：TRAE CN 支持自定义 API（BYOK）零积分消耗；CNB 社区版与华为开发者空间须国内实名认证；GitHub Copilot Free 与 Google AI Studio/Antigravity 在中国大陆存在网络或地区限制。",
+      "related_resource_ids": [
+        "OIDS-003",
+        "OIDS-008",
+        "OIDS-026",
+        "OIDS-011",
+        "OIDS-007"
+      ],
+      "relation_confidence": "VERIFIED",
+      "evidence_source": "https://docs.trae.cn/ide_plans-and-billing ; https://docs.github.com/en/copilot/get-started/plans ; https://docs.cnb.cool/zh/pricing.html ; https://developer.huaweicloud.com/space/developerspace.html",
+      "verification_status": "VERIFIED"
+    },
+    {
+      "use_case_id": "UC-004",
+      "use_case_name": "高校全专业学生论文管理、汇报与多媒体作品集制作",
+      "description": "覆盖文科、商科、设计、传媒与音乐等非理工科在校生的知识库、白板原型、音视频制作与演示汇报方案。实际依赖：Notion 教育版严格要求 WHED 收录高校邮箱；Figma 教育版须 SheerID 核验（不可开 VPN）；Apple 创作坊教育订阅须兼容苹果设备并绑定付款方式且存在自动续费。",
+      "related_resource_ids": [
+        "OIDS-020",
+        "OIDS-021",
+        "OIDS-018",
+        "OIDS-040"
+      ],
+      "relation_confidence": "VERIFIED",
+      "evidence_source": "https://www.notion.com/help/notion-for-education ; https://www.figma.com/education/apply ; https://www.apple.com.cn/newsroom/2026/06/apple-creator-studio-gets-smarter-faster-and-more-connected/ ; https://obsidian.md/pricing",
+      "verification_status": "VERIFIED"
+    },
+    {
+      "use_case_id": "UC-005",
+      "use_case_name": "高校理工与设计专业正版开发、建模与云实验环境",
+      "description": "面向高校在读师生的正版工程制图、专业 IDE、学生云抵扣金与开发者大礼包。实际依赖：须具备有效在读学籍（学信网/高校邮箱/SheerID），且 Autodesk、JetBrains、Figma 教育许可严禁商业用途；阿里云云工开物与 Azure for Students 抵扣金仅抵扣各自适用服务，不可互抵或提现。",
+      "related_resource_ids": [
+        "OIDS-022",
+        "OIDS-023",
+        "OIDS-024",
+        "OIDS-017",
+        "OIDS-025"
+      ],
+      "relation_confidence": "OFFICIAL",
+      "evidence_source": "https://www.autodesk.com.cn/education/edu-software/overview ; https://www.jetbrains.com/zh-cn/academy/student-pack/ ; https://education.github.com/pack ; https://university.aliyun.com/ ; https://azure.microsoft.com/en-us/free/students",
+      "verification_status": "VERIFIED"
+    },
+    {
+      "use_case_id": "UC-006",
+      "use_case_name": "独立视频与 3D 内容创作者商用后期生产",
+      "description": "无订阅费的专业 4K 视频剪辑调色、3D 建模渲染与 AI 视频素材生成组合。实际依赖：达芬奇免费版与 Blender 均永久免费且明确允许商用；可灵 AI 仅付费试用/会员支持去水印商用，免费登录灵感值存在水印与商用限制，且 3 折 7 天试用强制签约自动续费。",
+      "related_resource_ids": [
+        "OIDS-027",
+        "OIDS-028",
+        "OIDS-006"
+      ],
+      "relation_confidence": "INFERRED",
+      "evidence_source": "AI_INFERRED_FROM_VERIFIED_CAPABILITIES（三款独立工具组合用于内容生产流，商业边界按各官方条款区分）",
+      "verification_status": "PENDING_VERIFICATION"
+    },
+    {
+      "use_case_id": "UC-007",
+      "use_case_name": "中国大陆个人博客图床与轻量静态资源加速",
+      "description": "面向国内访问优化的对象存储、CDN 边缘加速与试用云服务器方案。实际依赖：七牛云与腾讯云 EdgeOne 接入中国大陆加速节点均要求自有域名完成 ICP 备案；阿里云试用 ECS 不支持 ICP 备案；七牛云 HTTPS 流量不计入免费 HTTP 流量额度且超额按量扣费。",
+      "related_resource_ids": [
+        "OIDS-012",
+        "OIDS-013",
+        "OIDS-010"
+      ],
+      "relation_confidence": "VERIFIED",
+      "evidence_source": "https://developer.qiniu.com/af/12968/freequota ; https://www.tencentcloud.com/zh/document/product/1145/70405 ; https://free.aliyun.com/",
+      "verification_status": "VERIFIED"
+    },
+    {
+      "use_case_id": "UC-008",
+      "use_case_name": "个人与开源团队零信任内网穿透、异地组网与密钥安全",
+      "description": "替代传统 VPN 的加密内网访问、跨设备互联与开源密码安全管理组合。实际依赖：Tailscale Personal 严禁商业公司网络使用；Cloudflare Zero Trust 免费版开通时须登记支付方式；1Password for Open Source 仅限满 30 天的非商业宽松协议开源项目。",
+      "related_resource_ids": [
+        "OIDS-041",
+        "OIDS-042",
+        "OIDS-043",
+        "OIDS-031"
+      ],
+      "relation_confidence": "VERIFIED",
+      "evidence_source": "https://www.cloudflare.com/plans/zero-trust-services/ ; https://tailscale.com/pricing ; https://bitwarden.com/pricing/ ; https://github.com/1Password/for-open-source",
+      "verification_status": "VERIFIED"
+    },
+    {
+      "use_case_id": "UC-009",
+      "use_case_name": "中国大陆早期创业团队与一人公司（OPC）低成本启动",
+      "description": "结合深圳地方免租办公与初创补贴、国内公有云无融资初创抵扣金及免费团队协作套件降低早期固定成本。实际依赖：深圳个人 10㎡ 免租空间支持自然人直接申请（须符合 2026 首次来深社保及青年人才条件）；阿里云与华为云初创计划必须完成企业实名认证，且抵扣金仅限各自云账单不可提现。",
+      "related_resource_ids": [
+        "OIDS-033",
+        "OIDS-034",
+        "OIDS-035",
+        "OIDS-039"
+      ],
+      "relation_confidence": "INFERRED",
+      "evidence_source": "AI_INFERRED_FROM_VERIFIED_CAPABILITIES（地方政务与企业云/协作资源跨主体组合，各自独立申报与审核）",
+      "verification_status": "PENDING_VERIFICATION"
+    },
+    {
+      "use_case_id": "UC-010",
+      "use_case_name": "港澳台及海外出海科技初创云算力与协作启动",
+      "description": "面向海外注册科技初创团队的无 VC 起步云抵扣金、边缘 AI 推理与团队知识库方案。实际依赖：Google 与 Microsoft 初创计划均不适用于中国大陆主体，须具备合规企业实体、同域名公司官网邮箱及国际信用卡；Google Cloud 抵扣金不可抵扣第三方模型费用，额度耗尽后自动扣卡。",
+      "related_resource_ids": [
+        "OIDS-037",
+        "OIDS-038",
+        "OIDS-036",
+        "OIDS-009"
+      ],
+      "relation_confidence": "VERIFIED",
+      "evidence_source": "https://cloud.google.com/startup/benefits ; https://learn.microsoft.com/en-us/startups/microsoft-for-startups/application ; https://www.notion.com/help/notion-for-startups ; https://developers.cloudflare.com/workers-ai/platform/pricing/",
+      "verification_status": "VERIFIED"
+    }
+  ],
+  "resources": [
+    {
+      "resource_id": "OIDS-001",
+      "name": "阿里云百炼（Model Studio）新人免费额度与 OAuth 每日免费调用",
+      "use_cases": [
+        {
+          "description": "中文多模态大模型API原型开发与语音识别",
+          "confidence": "OFFICIAL"
+        }
+      ],
+      "related_tools": [
+        {
+          "tool": "OpenAI SDK",
+          "confidence": "OFFICIAL"
+        },
+        {
+          "tool": "阿里云 OSS / PAI-DSW",
+          "confidence": "OFFICIAL"
+        }
+      ],
+      "alternatives": [
+        {
+          "target_resource_id": "OIDS-002",
+          "confidence": "VERIFIED"
+        },
+        {
+          "target_resource_id": "OIDS-004",
+          "confidence": "VERIFIED"
+        },
+        {
+          "target_resource_id": "OIDS-005",
+          "confidence": "VERIFIED"
+        }
+      ],
+      "dependencies": [
+        {
+          "requirement": "阿里云实名认证主账号",
+          "confidence": "OFFICIAL"
+        }
+      ],
+      "related_resources": [
+        {
+          "target_resource_id": "OIDS-017",
+          "confidence": "OFFICIAL"
+        },
+        {
+          "target_resource_id": "OIDS-010",
+          "confidence": "OFFICIAL"
+        }
+      ],
+      "use_case_ids": [
+        "UC-002"
+      ],
+      "superseded_by": null,
+      "supersedes": []
+    },
+    {
+      "resource_id": "OIDS-002",
+      "name": "智谱 AI 开放平台（BigModel）永久免费大模型 API 与 1GB 知识库",
+      "use_cases": [
+        {
+          "description": "零成本长期文本推理、200K长上下文处理与个人知识库RAG",
+          "confidence": "OFFICIAL"
+        }
+      ],
+      "related_tools": [
+        {
+          "tool": "OpenAI 兼容客户端（Cherry Studio/Cline/TRAE）",
+          "confidence": "VERIFIED"
+        },
+        {
+          "tool": "zai-sdk",
+          "confidence": "OFFICIAL"
+        }
+      ],
+      "alternatives": [
+        {
+          "target_resource_id": "OIDS-001",
+          "confidence": "VERIFIED"
+        },
+        {
+          "target_resource_id": "OIDS-004",
+          "confidence": "VERIFIED"
+        },
+        {
+          "target_resource_id": "OIDS-005",
+          "confidence": "VERIFIED"
+        }
+      ],
+      "dependencies": [
+        {
+          "requirement": "智谱开放平台账号与 API Key",
+          "confidence": "OFFICIAL"
+        }
+      ],
+      "related_resources": [
+        {
+          "target_resource_id": "OIDS-003",
+          "confidence": "VERIFIED"
+        },
+        {
+          "target_resource_id": "OIDS-048",
+          "confidence": "OFFICIAL"
+        }
+      ],
+      "use_case_ids": [
+        "UC-002"
+      ],
+      "superseded_by": null,
+      "supersedes": [
+        "OIDS-048"
+      ]
+    },
+    {
+      "resource_id": "OIDS-003",
+      "name": "TRAE 中国版（TRAE CN）AI 编程 IDE 免费积分计划",
+      "use_cases": [
+        {
+          "description": "中国大陆直连 AI 辅助编程与 Agent 自动化编码",
+          "confidence": "OFFICIAL"
+        }
+      ],
+      "related_tools": [
+        {
+          "tool": "自定义 OpenAI 兼容 API（BYOK）",
+          "confidence": "OFFICIAL"
+        }
+      ],
+      "alternatives": [
+        {
+          "target_resource_id": "OIDS-008",
+          "confidence": "VERIFIED"
+        },
+        {
+          "target_resource_id": "OIDS-007",
+          "confidence": "INFERRED"
+        }
+      ],
+      "dependencies": [
+        {
+          "requirement": "TRAE 中国版客户端与账号",
+          "confidence": "OFFICIAL"
+        }
+      ],
+      "related_resources": [
+        {
+          "target_resource_id": "OIDS-002",
+          "confidence": "VERIFIED"
+        },
+        {
+          "target_resource_id": "OIDS-004",
+          "confidence": "VERIFIED"
+        }
+      ],
+      "use_case_ids": [
+        "UC-003"
+      ],
+      "superseded_by": null,
+      "supersedes": []
+    },
+    {
+      "resource_id": "OIDS-004",
+      "name": "魔搭社区（ModelScope）免费 API-Inference、AIGC 与云端 GPU 算力",
+      "use_cases": [
+        {
+          "description": "多开源模型每日免费 API 调用、在线 AIGC 生图视频及 24GB 显存 GPU 微调实验",
+          "confidence": "OFFICIAL"
+        }
+      ],
+      "related_tools": [
+        {
+          "tool": "JupyterLab / WebIDE",
+          "confidence": "OFFICIAL"
+        },
+        {
+          "tool": "OpenAI 兼容接口",
+          "confidence": "OFFICIAL"
+        }
+      ],
+      "alternatives": [
+        {
+          "target_resource_id": "OIDS-002",
+          "confidence": "VERIFIED"
+        },
+        {
+          "target_resource_id": "OIDS-011",
+          "confidence": "INFERRED"
+        }
+      ],
+      "dependencies": [
+        {
+          "requirement": "已完成个人实名认证的阿里云账号",
+          "confidence": "OFFICIAL"
+        }
+      ],
+      "related_resources": [
+        {
+          "target_resource_id": "OIDS-001",
+          "confidence": "OFFICIAL"
+        },
+        {
+          "target_resource_id": "OIDS-010",
+          "confidence": "INFERRED"
+        }
+      ],
+      "use_case_ids": [
+        "UC-002"
+      ],
+      "superseded_by": null,
+      "supersedes": []
+    },
+    {
+      "resource_id": "OIDS-005",
+      "name": "讯飞星火开放平台（Spark Lite）免费大模型 API 与星辰 Agent 免费版",
+      "use_cases": [
+        {
+          "description": "轻量级中文对话机器人与免审发布 MCP/API 智能体",
+          "confidence": "OFFICIAL"
+        }
+      ],
+      "related_tools": [
+        {
+          "tool": "OpenAI SDK",
+          "confidence": "OFFICIAL"
+        },
+        {
+          "tool": "讯飞星辰 Agent 平台",
+          "confidence": "OFFICIAL"
+        }
+      ],
+      "alternatives": [
+        {
+          "target_resource_id": "OIDS-002",
+          "confidence": "VERIFIED"
+        },
+        {
+          "target_resource_id": "OIDS-001",
+          "confidence": "VERIFIED"
+        }
+      ],
+      "dependencies": [
+        {
+          "requirement": "讯飞开放平台个人账号",
+          "confidence": "OFFICIAL"
+        }
+      ],
+      "related_resources": [
+        {
+          "target_resource_id": "OIDS-004",
+          "confidence": "INFERRED"
+        }
+      ],
+      "use_case_ids": [
+        "UC-002"
+      ],
+      "superseded_by": null,
+      "supersedes": []
+    },
+    {
+      "resource_id": "OIDS-006",
+      "name": "可灵 AI（Kling AI）每日免费灵感值与新客 3 折 7 天会员试用",
+      "use_cases": [
+        {
+          "description": "AI 短视频生成、图生视频与自媒体视觉素材创作",
+          "confidence": "OFFICIAL"
+        }
+      ],
+      "related_tools": [
+        {
+          "tool": "Kling Image 4.0",
+          "confidence": "OFFICIAL"
+        },
+        {
+          "tool": "OIDS-027",
+          "confidence": "INFERRED"
+        }
+      ],
+      "alternatives": [
+        {
+          "target_resource_id": "OIDS-004",
+          "confidence": "INFERRED"
+        }
+      ],
+      "dependencies": [
+        {
+          "requirement": "可灵 AI 账号（试用需绑定支付方式）",
+          "confidence": "OFFICIAL"
+        }
+      ],
+      "related_resources": [
+        {
+          "target_resource_id": "OIDS-027",
+          "confidence": "INFERRED"
+        }
+      ],
+      "use_case_ids": [
+        "UC-006"
+      ],
+      "superseded_by": null,
+      "supersedes": []
+    },
+    {
+      "resource_id": "OIDS-007",
+      "name": "Google AI Studio（Gemini API 免费层）与 Google Antigravity 免费公测版",
+      "use_cases": [
+        {
+          "description": "多模态 Gemini API 原型开发与 Agent IDE 编程",
+          "confidence": "OFFICIAL"
+        }
+      ],
+      "related_tools": [
+        {
+          "tool": "Google GenAI SDK",
+          "confidence": "OFFICIAL"
+        },
+        {
+          "tool": "Google Antigravity IDE",
+          "confidence": "OFFICIAL"
+        }
+      ],
+      "alternatives": [
+        {
+          "target_resource_id": "OIDS-009",
+          "confidence": "VERIFIED"
+        },
+        {
+          "target_resource_id": "OIDS-008",
+          "confidence": "VERIFIED"
+        }
+      ],
+      "dependencies": [
+        {
+          "requirement": "支持地区网络环境与个人 Google 账号",
+          "confidence": "OFFICIAL"
+        }
+      ],
+      "related_resources": [
+        {
+          "target_resource_id": "OIDS-037",
+          "confidence": "OFFICIAL"
+        }
+      ],
+      "use_case_ids": [
+        "UC-003"
+      ],
+      "superseded_by": null,
+      "supersedes": []
+    },
+    {
+      "resource_id": "OIDS-008",
+      "name": "GitHub Copilot Free 个人免费版",
+      "use_cases": [
+        {
+          "description": "VS Code / JetBrains 行内代码补全、MCP 集成与终端 CLI 编程",
+          "confidence": "OFFICIAL"
+        }
+      ],
+      "related_tools": [
+        {
+          "tool": "VS Code / JetBrains / Xcode",
+          "confidence": "OFFICIAL"
+        },
+        {
+          "tool": "GitHub CLI",
+          "confidence": "OFFICIAL"
+        }
+      ],
+      "alternatives": [
+        {
+          "target_resource_id": "OIDS-003",
+          "confidence": "VERIFIED"
+        },
+        {
+          "target_resource_id": "OIDS-007",
+          "confidence": "INFERRED"
+        }
+      ],
+      "dependencies": [
+        {
+          "requirement": "个人 GitHub 账号",
+          "confidence": "OFFICIAL"
+        }
+      ],
+      "related_resources": [
+        {
+          "target_resource_id": "OIDS-029",
+          "confidence": "OFFICIAL"
+        },
+        {
+          "target_resource_id": "OIDS-024",
+          "confidence": "OFFICIAL"
+        }
+      ],
+      "use_case_ids": [
+        "UC-003"
+      ],
+      "superseded_by": null,
+      "supersedes": []
+    },
+    {
+      "resource_id": "OIDS-009",
+      "name": "Cloudflare Workers AI 永久免费边缘推理（10,000 Neurons/天）",
+      "use_cases": [
+        {
+          "description": "全球边缘低延迟开源 LLM 推理、向量嵌入与语音转写",
+          "confidence": "OFFICIAL"
+        }
+      ],
+      "related_tools": [
+        {
+          "tool": "Cloudflare Workers",
+          "confidence": "OFFICIAL"
+        },
+        {
+          "tool": "OpenAI 兼容 REST API",
+          "confidence": "OFFICIAL"
+        }
+      ],
+      "alternatives": [
+        {
+          "target_resource_id": "OIDS-007",
+          "confidence": "VERIFIED"
+        },
+        {
+          "target_resource_id": "OIDS-004",
+          "confidence": "INFERRED"
+        }
+      ],
+      "dependencies": [
+        {
+          "requirement": "Cloudflare 免费账号",
+          "confidence": "OFFICIAL"
+        }
+      ],
+      "related_resources": [
+        {
+          "target_resource_id": "OIDS-014",
+          "confidence": "OFFICIAL"
+        }
+      ],
+      "use_case_ids": [
+        "UC-010"
+      ],
+      "superseded_by": null,
+      "supersedes": []
+    },
+    {
+      "resource_id": "OIDS-010",
+      "name": "阿里云新用户免费试用（个人版 ECS + OSS 对象存储 + 函数计算 FC）",
+      "use_cases": [
+        {
+          "description": "国内个人测试服务器部署、对象存储与无服务器函数实验",
+          "confidence": "OFFICIAL"
+        }
+      ],
+      "related_tools": [
+        {
+          "tool": "阿里云控制台 / RAM",
+          "confidence": "OFFICIAL"
+        }
+      ],
+      "alternatives": [
+        {
+          "target_resource_id": "OIDS-011",
+          "confidence": "INFERRED"
+        },
+        {
+          "target_resource_id": "OIDS-012",
+          "confidence": "VERIFIED"
+        }
+      ],
+      "dependencies": [
+        {
+          "requirement": "阿里云个人实名认证新用户账号",
+          "confidence": "OFFICIAL"
+        }
+      ],
+      "related_resources": [
+        {
+          "target_resource_id": "OIDS-001",
+          "confidence": "OFFICIAL"
+        },
+        {
+          "target_resource_id": "OIDS-017",
+          "confidence": "OFFICIAL"
+        }
+      ],
+      "use_case_ids": [
+        "UC-007"
+      ],
+      "superseded_by": null,
+      "supersedes": []
+    },
+    {
+      "resource_id": "OIDS-011",
+      "name": "华为开发者空间（免费云主机与 AI 云开发环境）",
+      "use_cases": [
+        {
+          "description": "免本地配置云端 Linux 开发桌面、鸿蒙/昇腾学习与 AI Agent 调试",
+          "confidence": "OFFICIAL"
+        }
+      ],
+      "related_tools": [
+        {
+          "tool": "华为云远程 IDE / 容器环境",
+          "confidence": "OFFICIAL"
+        }
+      ],
+      "alternatives": [
+        {
+          "target_resource_id": "OIDS-026",
+          "confidence": "INFERRED"
+        },
+        {
+          "target_resource_id": "OIDS-004",
+          "confidence": "INFERRED"
+        }
+      ],
+      "dependencies": [
+        {
+          "requirement": "华为云实名认证账号",
+          "confidence": "OFFICIAL"
+        }
+      ],
+      "related_resources": [
+        {
+          "target_resource_id": "OIDS-035",
+          "confidence": "OFFICIAL"
+        }
+      ],
+      "use_case_ids": [
+        "UC-003"
+      ],
+      "superseded_by": null,
+      "supersedes": []
+    },
+    {
+      "resource_id": "OIDS-012",
+      "name": "七牛云实名认证永久免费额度（对象存储 Kodo + 融合 CDN + 多媒体处理）",
+      "use_cases": [
+        {
+          "description": "国内博客图床、静态资源分发与轻量化音视频处理",
+          "confidence": "OFFICIAL"
+        }
+      ],
+      "related_tools": [
+        {
+          "tool": "PicGo / 静态博客框架",
+          "confidence": "INFERRED"
+        }
+      ],
+      "alternatives": [
+        {
+          "target_resource_id": "OIDS-010",
+          "confidence": "VERIFIED"
+        },
+        {
+          "target_resource_id": "OIDS-013",
+          "confidence": "INFERRED"
+        }
+      ],
+      "dependencies": [
+        {
+          "requirement": "个人实名认证及已 ICP 备案自有域名（用于大陆 CDN）",
+          "confidence": "OFFICIAL"
+        }
+      ],
+      "related_resources": [
+        {
+          "target_resource_id": "OIDS-013",
+          "confidence": "INFERRED"
+        }
+      ],
+      "use_case_ids": [
+        "UC-007"
+      ],
+      "superseded_by": null,
+      "supersedes": []
+    },
+    {
+      "resource_id": "OIDS-013",
+      "name": "腾讯云 EdgeOne 免费版套餐（不限量流量与请求边缘加速）",
+      "use_cases": [
+        {
+          "description": "个人博客与 MVP 站点不限量边缘安全加速与基础 DDoS/WAF 防护",
+          "confidence": "OFFICIAL"
+        }
+      ],
+      "related_tools": [
+        {
+          "tool": "自有域名 DNS（NS/CNAME）",
+          "confidence": "OFFICIAL"
+        }
+      ],
+      "alternatives": [
+        {
+          "target_resource_id": "OIDS-014",
+          "confidence": "VERIFIED"
+        },
+        {
+          "target_resource_id": "OIDS-012",
+          "confidence": "INFERRED"
+        }
+      ],
+      "dependencies": [
+        {
+          "requirement": "腾讯云实名主账号 + 内测兑换码/分享资格 + 大陆加速需 ICP 备案",
+          "confidence": "OFFICIAL"
+        }
+      ],
+      "related_resources": [
+        {
+          "target_resource_id": "OIDS-026",
+          "confidence": "INFERRED"
+        }
+      ],
+      "use_case_ids": [
+        "UC-007"
+      ],
+      "superseded_by": null,
+      "supersedes": []
+    },
+    {
+      "resource_id": "OIDS-014",
+      "name": "Cloudflare 永久免费全栈开发套件（Pages / Workers / D1 / KV / Tunnel）",
+      "use_cases": [
+        {
+          "description": "零成本商业级全栈网站托管、边缘 API 与 Serverless SQLite 后端",
+          "confidence": "OFFICIAL"
+        }
+      ],
+      "related_tools": [
+        {
+          "tool": "GitHub / GitLab",
+          "confidence": "OFFICIAL"
+        },
+        {
+          "tool": "Wrangler CLI",
+          "confidence": "OFFICIAL"
+        }
+      ],
+      "alternatives": [
+        {
+          "target_resource_id": "OIDS-015",
+          "confidence": "VERIFIED"
+        },
+        {
+          "target_resource_id": "OIDS-029",
+          "confidence": "VERIFIED"
+        }
+      ],
+      "dependencies": [
+        {
+          "requirement": "Cloudflare 账号（大陆直连强烈建议配自有域名）",
+          "confidence": "VERIFIED"
+        }
+      ],
+      "related_resources": [
+        {
+          "target_resource_id": "OIDS-009",
+          "confidence": "OFFICIAL"
+        },
+        {
+          "target_resource_id": "OIDS-016",
+          "confidence": "INFERRED"
+        },
+        {
+          "target_resource_id": "OIDS-041",
+          "confidence": "OFFICIAL"
+        }
+      ],
+      "use_case_ids": [
+        "UC-001"
+      ],
+      "superseded_by": null,
+      "supersedes": []
+    },
+    {
+      "resource_id": "OIDS-015",
+      "name": "Vercel Hobby 永久免费套餐（前端与全栈 Serverless 托管）",
+      "use_cases": [
+        {
+          "description": "Next.js / React / Vue / Astro 个人开源站点与作品集自动化部署",
+          "confidence": "OFFICIAL"
+        }
+      ],
+      "related_tools": [
+        {
+          "tool": "Next.js / GitHub",
+          "confidence": "OFFICIAL"
+        }
+      ],
+      "alternatives": [
+        {
+          "target_resource_id": "OIDS-014",
+          "confidence": "VERIFIED"
+        },
+        {
+          "target_resource_id": "OIDS-029",
+          "confidence": "VERIFIED"
+        }
+      ],
+      "dependencies": [
+        {
+          "requirement": "GitHub/GitLab 账号与自有域名（大陆访问必需）",
+          "confidence": "VERIFIED"
+        }
+      ],
+      "related_resources": [
+        {
+          "target_resource_id": "OIDS-016",
+          "confidence": "VERIFIED"
+        },
+        {
+          "target_resource_id": "OIDS-030",
+          "confidence": "INFERRED"
+        }
+      ],
+      "use_case_ids": [
+        "UC-001"
+      ],
+      "superseded_by": null,
+      "supersedes": []
+    },
+    {
+      "resource_id": "OIDS-016",
+      "name": "Supabase Free Plan（托管 PostgreSQL 数据库与 BaaS）",
+      "use_cases": [
+        {
+          "description": "独立全栈应用与 MVP 项目的托管 PostgreSQL 数据库及用户登录系统",
+          "confidence": "OFFICIAL"
+        }
+      ],
+      "related_tools": [
+        {
+          "tool": "PostgreSQL / Supabase JS & Python SDK",
+          "confidence": "OFFICIAL"
+        }
+      ],
+      "alternatives": [
+        {
+          "target_resource_id": "OIDS-014",
+          "confidence": "VERIFIED"
+        },
+        {
+          "target_resource_id": "OIDS-046",
+          "confidence": "VERIFIED"
+        }
+      ],
+      "dependencies": [
+        {
+          "requirement": "邮箱或 GitHub 账号",
+          "confidence": "OFFICIAL"
+        }
+      ],
+      "related_resources": [
+        {
+          "target_resource_id": "OIDS-015",
+          "confidence": "VERIFIED"
+        },
+        {
+          "target_resource_id": "OIDS-030",
+          "confidence": "INFERRED"
+        }
+      ],
+      "use_case_ids": [
+        "UC-001"
+      ],
+      "superseded_by": null,
+      "supersedes": []
+    },
+    {
+      "resource_id": "OIDS-017",
+      "name": "阿里云「云工开物」高校学生计划（300 元/年无门槛抵扣金）",
+      "use_cases": [
+        {
+          "description": "高校学生零门槛租用国内云服务器、搭建毕业设计或调用阿里云百炼大模型",
+          "confidence": "OFFICIAL"
+        }
+      ],
+      "related_tools": [
+        {
+          "tool": "阿里云 ECS / 百炼平台",
+          "confidence": "OFFICIAL"
+        }
+      ],
+      "alternatives": [
+        {
+          "target_resource_id": "OIDS-025",
+          "confidence": "INFERRED"
+        }
+      ],
+      "dependencies": [
+        {
+          "requirement": "阿里云个人实名认证 + 中国高校在读学籍认证",
+          "confidence": "OFFICIAL"
+        }
+      ],
+      "related_resources": [
+        {
+          "target_resource_id": "OIDS-001",
+          "confidence": "OFFICIAL"
+        },
+        {
+          "target_resource_id": "OIDS-010",
+          "confidence": "OFFICIAL"
+        }
+      ],
+      "use_case_ids": [
+        "UC-005"
+      ],
+      "superseded_by": null,
+      "supersedes": []
+    },
+    {
+      "resource_id": "OIDS-018",
+      "name": "Apple 创作坊（Apple Creator Studio）高校教育优惠订阅",
+      "use_cases": [
+        {
+          "description": "传媒/设计/音乐/文商科学生专业视频剪辑、音频制作与高质感课程汇报",
+          "confidence": "OFFICIAL"
+        }
+      ],
+      "related_tools": [
+        {
+          "tool": "Final Cut Pro / Logic Pro / Pixelmator Pro / Keynote",
+          "confidence": "OFFICIAL"
+        }
+      ],
+      "alternatives": [
+        {
+          "target_resource_id": "OIDS-027",
+          "confidence": "VERIFIED"
+        }
+      ],
+      "dependencies": [
+        {
+          "requirement": "兼容 Mac/iPad 设备 + 高校教育资格验证 + Apple 付款方式",
+          "confidence": "OFFICIAL"
+        }
+      ],
+      "related_resources": [
+        {
+          "target_resource_id": "OIDS-019",
+          "confidence": "OFFICIAL"
+        }
+      ],
+      "use_case_ids": [
+        "UC-004"
+      ],
+      "superseded_by": null,
+      "supersedes": []
+    },
+    {
+      "resource_id": "OIDS-019",
+      "name": "Apple Music 学生订阅方案（含 Apple Music 古典乐）",
+      "use_cases": [
+        {
+          "description": "大学生低价收听无损音乐、古典乐学习与日常音频内容消费",
+          "confidence": "OFFICIAL"
+        }
+      ],
+      "related_tools": [
+        {
+          "tool": "Apple Music 古典乐 App",
+          "confidence": "OFFICIAL"
+        }
+      ],
+      "alternatives": [],
+      "dependencies": [
+        {
+          "requirement": "支付宝/UNiDAYS/SheerID 高校学生认证 + Apple 付款方式",
+          "confidence": "OFFICIAL"
+        }
+      ],
+      "related_resources": [
+        {
+          "target_resource_id": "OIDS-018",
+          "confidence": "OFFICIAL"
+        }
+      ],
+      "use_case_ids": [],
+      "superseded_by": null,
+      "supersedes": []
+    },
+    {
+      "resource_id": "OIDS-020",
+      "name": "Notion Education Plan（Notion 个人教育免费版）",
+      "use_cases": [
+        {
+          "description": "全专业大学生课程笔记、论文文献管理、求职追踪与个人作品集页面",
+          "confidence": "OFFICIAL"
+        }
+      ],
+      "related_tools": [
+        {
+          "tool": "Notion Marketplace 学术模板",
+          "confidence": "OFFICIAL"
+        }
+      ],
+      "alternatives": [
+        {
+          "target_resource_id": "OIDS-040",
+          "confidence": "VERIFIED"
+        },
+        {
+          "target_resource_id": "OIDS-039",
+          "confidence": "INFERRED"
+        }
+      ],
+      "dependencies": [
+        {
+          "requirement": "WHED 收录高校签发的教育邮箱（如 .edu.cn）",
+          "confidence": "OFFICIAL"
+        }
+      ],
+      "related_resources": [
+        {
+          "target_resource_id": "OIDS-036",
+          "confidence": "OFFICIAL"
+        }
+      ],
+      "use_case_ids": [
+        "UC-004"
+      ],
+      "superseded_by": null,
+      "supersedes": []
+    },
+    {
+      "resource_id": "OIDS-021",
+      "name": "Figma for Education（Figma 教育专业版免费计划）",
+      "use_cases": [
+        {
+          "description": "UI/UX 原型设计、FigJam 团队头脑风暴、Figma Slides 课程汇报与 AI 生成原型",
+          "confidence": "OFFICIAL"
+        }
+      ],
+      "related_tools": [
+        {
+          "tool": "FigJam / Figma Slides / Figma Make",
+          "confidence": "OFFICIAL"
+        }
+      ],
+      "alternatives": [],
+      "dependencies": [
+        {
+          "requirement": "校园邮箱 + SheerID 在读核验（认证时不可开 VPN）",
+          "confidence": "OFFICIAL"
+        }
+      ],
+      "related_resources": [
+        {
+          "target_resource_id": "OIDS-020",
+          "confidence": "INFERRED"
+        }
+      ],
+      "use_case_ids": [
+        "UC-004"
+      ],
+      "superseded_by": null,
+      "supersedes": []
+    },
+    {
+      "resource_id": "OIDS-022",
+      "name": "Autodesk Education Plan（Autodesk 教育版正版软件许可）",
+      "use_cases": [
+        {
+          "description": "建筑/工业/动画/机械/土木专业课程作业与毕业设计正版软件建模制图",
+          "confidence": "OFFICIAL"
+        }
+      ],
+      "related_tools": [
+        {
+          "tool": "AutoCAD / Revit / Maya / 3ds Max / Fusion",
+          "confidence": "OFFICIAL"
+        }
+      ],
+      "alternatives": [
+        {
+          "target_resource_id": "OIDS-028",
+          "confidence": "VERIFIED"
+        }
+      ],
+      "dependencies": [
+        {
+          "requirement": "合格院校在读身份 + SheerID 证件审核",
+          "confidence": "OFFICIAL"
+        }
+      ],
+      "related_resources": [
+        {
+          "target_resource_id": "OIDS-028",
+          "confidence": "INFERRED"
+        }
+      ],
+      "use_case_ids": [
+        "UC-005"
+      ],
+      "superseded_by": null,
+      "supersedes": []
+    },
+    {
+      "resource_id": "OIDS-023",
+      "name": "JetBrains Student Pack（全家桶专业 IDE + AI Pro 试用）",
+      "use_cases": [
+        {
+          "description": "计算机、数据科学、经管量化与科研项目的全栈专业 IDE 编码与调试",
+          "confidence": "OFFICIAL"
+        }
+      ],
+      "related_tools": [
+        {
+          "tool": "JetBrains Toolbox / IntelliJ IDEA / PyCharm",
+          "confidence": "OFFICIAL"
+        }
+      ],
+      "alternatives": [
+        {
+          "target_resource_id": "OIDS-003",
+          "confidence": "INFERRED"
+        },
+        {
+          "target_resource_id": "OIDS-008",
+          "confidence": "INFERRED"
+        }
+      ],
+      "dependencies": [
+        {
+          "requirement": "高校邮箱 / 学信网学籍报告 / ISIC / GitHub 学生包四选一",
+          "confidence": "OFFICIAL"
+        }
+      ],
+      "related_resources": [
+        {
+          "target_resource_id": "OIDS-024",
+          "confidence": "OFFICIAL"
+        }
+      ],
+      "use_case_ids": [
+        "UC-005"
+      ],
+      "superseded_by": null,
+      "supersedes": []
+    },
+    {
+      "resource_id": "OIDS-024",
+      "name": "GitHub Student Developer Pack（GitHub 学生开发者包）",
+      "use_cases": [
+        {
+          "description": "一站式解锁 GitHub Pro、Copilot Student 及 70+ 开发者生态学生权益",
+          "confidence": "OFFICIAL"
+        }
+      ],
+      "related_tools": [
+        {
+          "tool": "GitHub Pro / Copilot / Codespaces",
+          "confidence": "OFFICIAL"
+        }
+      ],
+      "alternatives": [
+        {
+          "target_resource_id": "OIDS-029",
+          "confidence": "OFFICIAL"
+        }
+      ],
+      "dependencies": [
+        {
+          "requirement": "13 岁以上在读学生证明或校园邮箱",
+          "confidence": "OFFICIAL"
+        }
+      ],
+      "related_resources": [
+        {
+          "target_resource_id": "OIDS-023",
+          "confidence": "OFFICIAL"
+        },
+        {
+          "target_resource_id": "OIDS-025",
+          "confidence": "OFFICIAL"
+        },
+        {
+          "target_resource_id": "OIDS-008",
+          "confidence": "OFFICIAL"
+        }
+      ],
+      "use_case_ids": [
+        "UC-005"
+      ],
+      "superseded_by": null,
+      "supersedes": []
+    },
+    {
+      "resource_id": "OIDS-025",
+      "name": "Microsoft Azure for Students（$100 美元/年免信用卡云与 AI 额度）",
+      "use_cases": [
+        {
+          "description": "高校学生免信用卡部署海外云服务器、数据库与体验 Azure OpenAI",
+          "confidence": "OFFICIAL"
+        }
+      ],
+      "related_tools": [
+        {
+          "tool": "Azure Portal / Azure OpenAI",
+          "confidence": "OFFICIAL"
+        }
+      ],
+      "alternatives": [
+        {
+          "target_resource_id": "OIDS-017",
+          "confidence": "INFERRED"
+        }
+      ],
+      "dependencies": [
+        {
+          "requirement": "受支持的高校教育邮箱或 GitHub 学生包验证",
+          "confidence": "OFFICIAL"
+        }
+      ],
+      "related_resources": [
+        {
+          "target_resource_id": "OIDS-024",
+          "confidence": "OFFICIAL"
+        },
+        {
+          "target_resource_id": "OIDS-038",
+          "confidence": "OFFICIAL"
+        }
+      ],
+      "use_case_ids": [
+        "UC-005"
+      ],
+      "superseded_by": null,
+      "supersedes": []
+    },
+    {
+      "resource_id": "OIDS-026",
+      "name": "腾讯云原生构建（CNB）社区版",
+      "use_cases": [
+        {
+          "description": "中国大陆个人开发者免费代码托管、自动化 CI/CD 与高配 8C16G 云端开发环境",
+          "confidence": "OFFICIAL"
+        }
+      ],
+      "related_tools": [
+        {
+          "tool": "Git / Docker / CodeBuddy",
+          "confidence": "OFFICIAL"
+        }
+      ],
+      "alternatives": [
+        {
+          "target_resource_id": "OIDS-029",
+          "confidence": "VERIFIED"
+        },
+        {
+          "target_resource_id": "OIDS-011",
+          "confidence": "INFERRED"
+        }
+      ],
+      "dependencies": [
+        {
+          "requirement": "微信账号与个人实名认证",
+          "confidence": "OFFICIAL"
+        }
+      ],
+      "related_resources": [
+        {
+          "target_resource_id": "OIDS-013",
+          "confidence": "INFERRED"
+        }
+      ],
+      "use_case_ids": [
+        "UC-003"
+      ],
+      "superseded_by": null,
+      "supersedes": []
+    },
+    {
+      "resource_id": "OIDS-027",
+      "name": "达芬奇 DaVinci Resolve 免费版（v21）",
+      "use_cases": [
+        {
+          "description": "自媒体、独立制片人与自由职业者无水印 4K 商用视频剪辑、调色与音频后期",
+          "confidence": "OFFICIAL"
+        }
+      ],
+      "related_tools": [
+        {
+          "tool": "Fusion / Fairlight",
+          "confidence": "OFFICIAL"
+        }
+      ],
+      "alternatives": [
+        {
+          "target_resource_id": "OIDS-018",
+          "confidence": "VERIFIED"
+        }
+      ],
+      "dependencies": [
+        {
+          "requirement": "满足配置要求的桌面电脑或 iPad",
+          "confidence": "OFFICIAL"
+        }
+      ],
+      "related_resources": [
+        {
+          "target_resource_id": "OIDS-028",
+          "confidence": "INFERRED"
+        },
+        {
+          "target_resource_id": "OIDS-006",
+          "confidence": "INFERRED"
+        }
+      ],
+      "use_case_ids": [
+        "UC-006"
+      ],
+      "superseded_by": null,
+      "supersedes": []
+    },
+    {
+      "resource_id": "OIDS-028",
+      "name": "Blender 开源 3D 创作套件",
+      "use_cases": [
+        {
+          "description": "独立游戏资产制作、3D 产品渲染、开源动画与视觉特效商用创作",
+          "confidence": "OFFICIAL"
+        }
+      ],
+      "related_tools": [
+        {
+          "tool": "Cycles / EEVEE / Grease Pencil",
+          "confidence": "OFFICIAL"
+        }
+      ],
+      "alternatives": [
+        {
+          "target_resource_id": "OIDS-022",
+          "confidence": "VERIFIED"
+        }
+      ],
+      "dependencies": [
+        {
+          "requirement": "桌面操作系统（Win/Mac/Linux）",
+          "confidence": "OFFICIAL"
+        }
+      ],
+      "related_resources": [
+        {
+          "target_resource_id": "OIDS-027",
+          "confidence": "INFERRED"
+        }
+      ],
+      "use_case_ids": [
+        "UC-006"
+      ],
+      "superseded_by": null,
+      "supersedes": []
+    },
+    {
+      "resource_id": "OIDS-029",
+      "name": "GitHub Free 个人账号版（Actions / Pages / Codespaces）",
+      "use_cases": [
+        {
+          "description": "全球开源/私有代码托管、免费静态站点发布与自动化测试部署",
+          "confidence": "OFFICIAL"
+        }
+      ],
+      "related_tools": [
+        {
+          "tool": "GitHub Actions / GitHub Pages / Codespaces",
+          "confidence": "OFFICIAL"
+        }
+      ],
+      "alternatives": [
+        {
+          "target_resource_id": "OIDS-026",
+          "confidence": "VERIFIED"
+        },
+        {
+          "target_resource_id": "OIDS-014",
+          "confidence": "VERIFIED"
+        }
+      ],
+      "dependencies": [
+        {
+          "requirement": "电子邮箱账号（大陆直连通常需网络优化）",
+          "confidence": "VERIFIED"
+        }
+      ],
+      "related_resources": [
+        {
+          "target_resource_id": "OIDS-008",
+          "confidence": "OFFICIAL"
+        },
+        {
+          "target_resource_id": "OIDS-014",
+          "confidence": "OFFICIAL"
+        },
+        {
+          "target_resource_id": "OIDS-015",
+          "confidence": "OFFICIAL"
+        }
+      ],
+      "use_case_ids": [
+        "UC-001"
+      ],
+      "superseded_by": null,
+      "supersedes": []
+    },
+    {
+      "resource_id": "OIDS-030",
+      "name": "Resend Free Plan（开发者事务性邮件 API）",
+      "use_cases": [
+        {
+          "description": "独立 SaaS 与个人网站发送注册验证码、密码重置及系统通知邮件",
+          "confidence": "OFFICIAL"
+        }
+      ],
+      "related_tools": [
+        {
+          "tool": "React Email / Node.js & Python SDK / SMTP",
+          "confidence": "OFFICIAL"
+        }
+      ],
+      "alternatives": [],
+      "dependencies": [
+        {
+          "requirement": "自有发信域名及 DNS 权限（配置 SPF/DKIM/DMARC）",
+          "confidence": "OFFICIAL"
+        }
+      ],
+      "related_resources": [
+        {
+          "target_resource_id": "OIDS-014",
+          "confidence": "INFERRED"
+        },
+        {
+          "target_resource_id": "OIDS-015",
+          "confidence": "INFERRED"
+        },
+        {
+          "target_resource_id": "OIDS-016",
+          "confidence": "INFERRED"
+        }
+      ],
+      "use_case_ids": [
+        "UC-001"
+      ],
+      "superseded_by": null,
+      "supersedes": []
+    },
+    {
+      "resource_id": "OIDS-031",
+      "name": "1Password for Open Source（开源项目免费商业团队版）",
+      "use_cases": [
+        {
+          "description": "开源项目核心维护团队安全共享发布 Token、域名凭证与 SSH 密钥",
+          "confidence": "OFFICIAL"
+        }
+      ],
+      "related_tools": [
+        {
+          "tool": "1Password CLI / Git SSH 签名",
+          "confidence": "OFFICIAL"
+        }
+      ],
+      "alternatives": [
+        {
+          "target_resource_id": "OIDS-043",
+          "confidence": "VERIFIED"
+        }
+      ],
+      "dependencies": [
+        {
+          "requirement": "满 30 天的活跃非商业宽松协议开源 GitHub 仓库 + 至少 2 名 Owner",
+          "confidence": "OFFICIAL"
+        }
+      ],
+      "related_resources": [
+        {
+          "target_resource_id": "OIDS-029",
+          "confidence": "OFFICIAL"
+        }
+      ],
+      "use_case_ids": [
+        "UC-008"
+      ],
+      "superseded_by": null,
+      "supersedes": []
+    },
+    {
+      "resource_id": "OIDS-032",
+      "name": "freeCodeCamp 免费编程课程与官方验证证书（含微软 C# 认证）",
+      "use_cases": [
+        {
+          "description": "零基础自学全栈编程、Python、数据库并获取免费可验证简历证书",
+          "confidence": "OFFICIAL"
+        }
+      ],
+      "related_tools": [
+        {
+          "tool": "Microsoft Learn（C# 联合认证）",
+          "confidence": "OFFICIAL"
+        }
+      ],
+      "alternatives": [],
+      "dependencies": [
+        {
+          "requirement": "邮箱或 GitHub/Google 账号",
+          "confidence": "OFFICIAL"
+        }
+      ],
+      "related_resources": [
+        {
+          "target_resource_id": "OIDS-029",
+          "confidence": "INFERRED"
+        }
+      ],
+      "use_case_ids": [],
+      "superseded_by": null,
+      "supersedes": []
+    },
+    {
+      "resource_id": "OIDS-033",
+      "name": "深圳市青年人才“免租金创业空间”、初创现金补贴与青年驿站",
+      "use_cases": [
+        {
+          "description": "一人公司（OPC）低成本实体办公、应届生来深求职免费住宿与初创企业现金资助",
+          "confidence": "OFFICIAL"
+        }
+      ],
+      "related_tools": [
+        {
+          "tool": "i深圳政务平台 / 青年驿站小程序",
+          "confidence": "OFFICIAL"
+        }
+      ],
+      "alternatives": [
+        {
+          "target_resource_id": "OIDS-052",
+          "confidence": "INFERRED"
+        }
+      ],
+      "dependencies": [
+        {
+          "requirement": "符合深圳 2026 青年人才首次来深社保与资质条件",
+          "confidence": "OFFICIAL"
+        }
+      ],
+      "related_resources": [
+        {
+          "target_resource_id": "OIDS-034",
+          "confidence": "INFERRED"
+        },
+        {
+          "target_resource_id": "OIDS-035",
+          "confidence": "INFERRED"
+        }
+      ],
+      "use_case_ids": [
+        "UC-009"
+      ],
+      "superseded_by": null,
+      "supersedes": []
+    },
+    {
+      "resource_id": "OIDS-034",
+      "name": "阿里云创业者计划（无融资基础档 3,500 元 / 融资加速档最高 100 万）",
+      "use_cases": [
+        {
+          "description": "国内未融资初创企业零成本上云部署生产环境与安全护航",
+          "confidence": "OFFICIAL"
+        }
+      ],
+      "related_tools": [
+        {
+          "tool": "阿里云公有云全系产品",
+          "confidence": "OFFICIAL"
+        }
+      ],
+      "alternatives": [
+        {
+          "target_resource_id": "OIDS-035",
+          "confidence": "VERIFIED"
+        },
+        {
+          "target_resource_id": "OIDS-037",
+          "confidence": "INFERRED"
+        }
+      ],
+      "dependencies": [
+        {
+          "requirement": "阿里云企业实名认证且为未付费企业新客",
+          "confidence": "OFFICIAL"
+        }
+      ],
+      "related_resources": [
+        {
+          "target_resource_id": "OIDS-033",
+          "confidence": "INFERRED"
+        }
+      ],
+      "use_case_ids": [
+        "UC-009"
+      ],
+      "superseded_by": null,
+      "supersedes": []
+    },
+    {
+      "resource_id": "OIDS-035",
+      "name": "华为云初创计划（基础 5,000 元代金券 / 最高 100 万元）",
+      "use_cases": [
+        {
+          "description": "成立 5 年内国内初创公司获取基础云算力代金券与架构师技术支持",
+          "confidence": "OFFICIAL"
+        }
+      ],
+      "related_tools": [
+        {
+          "tool": "华为云公有云服务",
+          "confidence": "OFFICIAL"
+        }
+      ],
+      "alternatives": [
+        {
+          "target_resource_id": "OIDS-034",
+          "confidence": "VERIFIED"
+        }
+      ],
+      "dependencies": [
+        {
+          "requirement": "成立 ≤5 年非上市企业营业执照及华为云企业实名",
+          "confidence": "OFFICIAL"
+        }
+      ],
+      "related_resources": [
+        {
+          "target_resource_id": "OIDS-011",
+          "confidence": "OFFICIAL"
+        }
+      ],
+      "use_case_ids": [
+        "UC-009"
+      ],
+      "superseded_by": null,
+      "supersedes": []
+    },
+    {
+      "resource_id": "OIDS-036",
+      "name": "Notion for Startups（Business 商业版 + Notion AI 限时免费）",
+      "use_cases": [
+        {
+          "description": "初创团队免费试用商业级协作知识库与 Notion AI",
+          "confidence": "OFFICIAL"
+        }
+      ],
+      "related_tools": [
+        {
+          "tool": "Notion AI / 团队空间",
+          "confidence": "OFFICIAL"
+        }
+      ],
+      "alternatives": [
+        {
+          "target_resource_id": "OIDS-039",
+          "confidence": "VERIFIED"
+        },
+        {
+          "target_resource_id": "OIDS-040",
+          "confidence": "INFERRED"
+        }
+      ],
+      "dependencies": [
+        {
+          "requirement": "公开可访问的公司官网 + 同域名企业邮箱 + 新工作区",
+          "confidence": "OFFICIAL"
+        }
+      ],
+      "related_resources": [
+        {
+          "target_resource_id": "OIDS-020",
+          "confidence": "OFFICIAL"
+        }
+      ],
+      "use_case_ids": [
+        "UC-010"
+      ],
+      "superseded_by": null,
+      "supersedes": []
+    },
+    {
+      "resource_id": "OIDS-037",
+      "name": "Google for Startups Cloud Program（Start 无融资档 / Scale 融资档）",
+      "use_cases": [
+        {
+          "description": "出海及港澳台/海外科技初创团队零成本使用 GCP 算力、Gemini 模型与企业邮箱",
+          "confidence": "OFFICIAL"
+        }
+      ],
+      "related_tools": [
+        {
+          "tool": "Google Cloud / Gemini API / Google Workspace",
+          "confidence": "OFFICIAL"
+        }
+      ],
+      "alternatives": [
+        {
+          "target_resource_id": "OIDS-038",
+          "confidence": "VERIFIED"
+        },
+        {
+          "target_resource_id": "OIDS-034",
+          "confidence": "INFERRED"
+        }
+      ],
+      "dependencies": [
+        {
+          "requirement": "海外合规创业公司主体 + 同域名官网邮箱 + 国际信用卡结算账号",
+          "confidence": "OFFICIAL"
+        }
+      ],
+      "related_resources": [
+        {
+          "target_resource_id": "OIDS-007",
+          "confidence": "OFFICIAL"
+        }
+      ],
+      "use_case_ids": [
+        "UC-010"
+      ],
+      "superseded_by": null,
+      "supersedes": []
+    },
+    {
+      "resource_id": "OIDS-038",
+      "name": "Microsoft for Startups（自助初创 Azure 抵扣金计划）",
+      "use_cases": [
+        {
+          "description": "早期软件创业公司获取免股权 Azure 云计算与 Azure OpenAI 启动额度",
+          "confidence": "OFFICIAL"
+        }
+      ],
+      "related_tools": [
+        {
+          "tool": "Microsoft Azure / Azure OpenAI / GitHub",
+          "confidence": "OFFICIAL"
+        }
+      ],
+      "alternatives": [
+        {
+          "target_resource_id": "OIDS-037",
+          "confidence": "VERIFIED"
+        },
+        {
+          "target_resource_id": "OIDS-034",
+          "confidence": "INFERRED"
+        }
+      ],
+      "dependencies": [
+        {
+          "requirement": "合法注册的私有营利性软件公司 + 支付信息",
+          "confidence": "OFFICIAL"
+        }
+      ],
+      "related_resources": [
+        {
+          "target_resource_id": "OIDS-025",
+          "confidence": "OFFICIAL"
+        }
+      ],
+      "use_case_ids": [
+        "UC-010"
+      ],
+      "superseded_by": null,
+      "supersedes": []
+    },
+    {
+      "resource_id": "OIDS-039",
+      "name": "飞书基础版（100 人永久免费协作套件 + 飞书妙记）",
+      "use_cases": [
+        {
+          "description": "个人自由职业者与 100 人内中小微团队日常沟通、多维表格业务看板与会议语音转写",
+          "confidence": "OFFICIAL"
+        }
+      ],
+      "related_tools": [
+        {
+          "tool": "飞书多维表格 / 飞书妙记 / 免费企业邮箱",
+          "confidence": "OFFICIAL"
+        }
+      ],
+      "alternatives": [
+        {
+          "target_resource_id": "OIDS-036",
+          "confidence": "INFERRED"
+        },
+        {
+          "target_resource_id": "OIDS-040",
+          "confidence": "INFERRED"
+        }
+      ],
+      "dependencies": [
+        {
+          "requirement": "中国大陆手机号注册账号",
+          "confidence": "OFFICIAL"
+        }
+      ],
+      "related_resources": [],
+      "use_case_ids": [
+        "UC-009"
+      ],
+      "superseded_by": null,
+      "supersedes": []
+    },
+    {
+      "resource_id": "OIDS-040",
+      "name": "Obsidian 免费版（个人与商业用途均永久免费）",
+      "use_cases": [
+        {
+          "description": "个人与企业员工离线本地 Markdown 知识库、双链笔记与长期数字资产沉淀",
+          "confidence": "OFFICIAL"
+        }
+      ],
+      "related_tools": [
+        {
+          "tool": "Git / iCloud / Syncthing 第三方同步",
+          "confidence": "VERIFIED"
+        }
+      ],
+      "alternatives": [
+        {
+          "target_resource_id": "OIDS-020",
+          "confidence": "VERIFIED"
+        },
+        {
+          "target_resource_id": "OIDS-039",
+          "confidence": "INFERRED"
+        }
+      ],
+      "dependencies": [
+        {
+          "requirement": "本地存储设备（零账号门槛）",
+          "confidence": "OFFICIAL"
+        }
+      ],
+      "related_resources": [],
+      "use_case_ids": [
+        "UC-004"
+      ],
+      "superseded_by": null,
+      "supersedes": []
+    },
+    {
+      "resource_id": "OIDS-041",
+      "name": "Cloudflare Zero Trust Free（50 人永久免费企业级零信任安全访问）",
+      "use_cases": [
+        {
+          "description": "小微团队与个人自建服务免公网 IP 安全访问、替代传统 VPN 与免费 SAML SSO",
+          "confidence": "OFFICIAL"
+        }
+      ],
+      "related_tools": [
+        {
+          "tool": "Cloudflare Tunnel / Access / Gateway",
+          "confidence": "OFFICIAL"
+        }
+      ],
+      "alternatives": [
+        {
+          "target_resource_id": "OIDS-042",
+          "confidence": "VERIFIED"
+        }
+      ],
+      "dependencies": [
+        {
+          "requirement": "Cloudflare 账号 + 开通时登记支付方式",
+          "confidence": "OFFICIAL"
+        }
+      ],
+      "related_resources": [
+        {
+          "target_resource_id": "OIDS-014",
+          "confidence": "OFFICIAL"
+        }
+      ],
+      "use_case_ids": [
+        "UC-008"
+      ],
+      "superseded_by": null,
+      "supersedes": []
+    },
+    {
+      "resource_id": "OIDS-042",
+      "name": "Tailscale Personal Free（永久免费个人异地组网与内网穿透）",
+      "use_cases": [
+        {
+          "description": "个人多设备、家中 NAS 与远程开发机零配置加密异地直连与 SSH 管理",
+          "confidence": "OFFICIAL"
+        }
+      ],
+      "related_tools": [
+        {
+          "tool": "WireGuard / MagicDNS / Tailscale SSH",
+          "confidence": "OFFICIAL"
+        }
+      ],
+      "alternatives": [
+        {
+          "target_resource_id": "OIDS-041",
+          "confidence": "VERIFIED"
+        }
+      ],
+      "dependencies": [
+        {
+          "requirement": "Google/GitHub/Apple/Microsoft 账号（限个人非商用）",
+          "confidence": "OFFICIAL"
+        }
+      ],
+      "related_resources": [],
+      "use_case_ids": [
+        "UC-008"
+      ],
+      "superseded_by": null,
+      "supersedes": []
+    },
+    {
+      "resource_id": "OIDS-043",
+      "name": "Bitwarden Personal Free（开源全平台无限密码管理器）",
+      "use_cases": [
+        {
+          "description": "普通个人与两人家庭全平台无限密码管理、自动填充与 Passkeys 存储",
+          "confidence": "OFFICIAL"
+        }
+      ],
+      "related_tools": [
+        {
+          "tool": "浏览器扩展 / 移动端 App / 自托管 Vault",
+          "confidence": "OFFICIAL"
+        }
+      ],
+      "alternatives": [
+        {
+          "target_resource_id": "OIDS-031",
+          "confidence": "VERIFIED"
+        }
+      ],
+      "dependencies": [
+        {
+          "requirement": "电子邮箱与牢记/离线备份的主密码",
+          "confidence": "OFFICIAL"
+        }
+      ],
+      "related_resources": [
+        {
+          "target_resource_id": "OIDS-031",
+          "confidence": "INFERRED"
+        }
+      ],
+      "use_case_ids": [
+        "UC-008"
+      ],
+      "superseded_by": null,
+      "supersedes": []
+    },
+    {
+      "resource_id": "OIDS-044",
+      "name": "Cursor Student Discount（学生免费 1 年 Pro）",
+      "use_cases": [],
+      "related_tools": [],
+      "alternatives": [
+        {
+          "target_resource_id": "OIDS-008",
+          "confidence": "VERIFIED"
+        },
+        {
+          "target_resource_id": "OIDS-003",
+          "confidence": "INFERRED"
+        }
+      ],
+      "dependencies": [],
+      "related_resources": [],
+      "use_case_ids": [],
+      "superseded_by": null,
+      "supersedes": []
+    },
+    {
+      "resource_id": "OIDS-045",
+      "name": "Zoho Mail Forever Free Plan（5 用户免费企业邮箱）",
+      "use_cases": [],
+      "related_tools": [],
+      "alternatives": [],
+      "dependencies": [],
+      "related_resources": [],
+      "use_case_ids": [],
+      "superseded_by": null,
+      "supersedes": []
+    },
+    {
+      "resource_id": "OIDS-046",
+      "name": "PlanetScale Hobby Free Tier（免费 MySQL）",
+      "use_cases": [],
+      "related_tools": [],
+      "alternatives": [
+        {
+          "target_resource_id": "OIDS-016",
+          "confidence": "VERIFIED"
+        },
+        {
+          "target_resource_id": "OIDS-014",
+          "confidence": "VERIFIED"
+        }
+      ],
+      "dependencies": [],
+      "related_resources": [],
+      "use_case_ids": [],
+      "superseded_by": null,
+      "supersedes": []
+    },
+    {
+      "resource_id": "OIDS-047",
+      "name": "Heroku Free Dynos（免费云应用托管）",
+      "use_cases": [],
+      "related_tools": [],
+      "alternatives": [
+        {
+          "target_resource_id": "OIDS-014",
+          "confidence": "VERIFIED"
+        },
+        {
+          "target_resource_id": "OIDS-015",
+          "confidence": "VERIFIED"
+        }
+      ],
+      "dependencies": [],
+      "related_resources": [],
+      "use_case_ids": [],
+      "superseded_by": null,
+      "supersedes": []
+    },
+    {
+      "resource_id": "OIDS-048",
+      "name": "智谱 AI 旧版 GLM-4.5-Flash 免费模型",
+      "use_cases": [],
+      "related_tools": [],
+      "alternatives": [
+        {
+          "target_resource_id": "OIDS-002",
+          "confidence": "OFFICIAL"
+        }
+      ],
+      "dependencies": [],
+      "related_resources": [],
+      "use_case_ids": [],
+      "superseded_by": "OIDS-002",
+      "supersedes": []
+    },
+    {
+      "resource_id": "OIDS-049",
+      "name": "腾讯云学生机与华为云高校学生专项代金券最新实时面额",
+      "use_cases": [],
+      "related_tools": [],
+      "alternatives": [],
+      "dependencies": [],
+      "related_resources": [],
+      "use_case_ids": [],
+      "superseded_by": null,
+      "supersedes": []
+    },
+    {
+      "resource_id": "OIDS-050",
+      "name": "火山引擎方舟 / 字节豆包、百度千帆、硅基流动 2026-12 实时新人免费 Token 细则",
+      "use_cases": [],
+      "related_tools": [],
+      "alternatives": [],
+      "dependencies": [],
+      "related_resources": [],
+      "use_case_ids": [],
+      "superseded_by": null,
+      "supersedes": []
+    },
+    {
+      "resource_id": "OIDS-051",
+      "name": "Oracle Cloud Always Free（4 核 24GB ARM 永久免费虚拟机）中国大陆新客开号成功率",
+      "use_cases": [],
+      "related_tools": [],
+      "alternatives": [],
+      "dependencies": [],
+      "related_resources": [],
+      "use_case_ids": [],
+      "superseded_by": null,
+      "supersedes": []
+    },
+    {
+      "resource_id": "OIDS-052",
+      "name": "杭州 / 北京 / 上海等地 2026 年底最新青年人才免费工位与 OPC 补贴细则",
+      "use_cases": [],
+      "related_tools": [],
+      "alternatives": [],
+      "dependencies": [],
+      "related_resources": [],
+      "use_case_ids": [],
+      "superseded_by": null,
+      "supersedes": []
+    }
+  ]
+}

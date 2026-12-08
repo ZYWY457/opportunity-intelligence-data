@@ -1,0 +1,4386 @@
+{
+  "schema_version": "OIDS 1.0-R1",
+  "frozen": true,
+  "generated_at": "2026-12-08",
+  "total_records": 52,
+  "records": [
+    {
+      "resource_id": "OIDS-001",
+      "source_record_id": "AI-01",
+      "name": "阿里云百炼（Model Studio）新人免费额度与 OAuth 每日免费调用",
+      "provider": "阿里云（Alibaba Cloud）",
+      "primary_category": "AI_MODEL",
+      "secondary_category": "LLM_API",
+      "resource_type": "CREDIT",
+      "benefits": [
+        {
+          "type": "CREDIT",
+          "title": "新人90天模型推理免费额度",
+          "quota": "各支持模型独立 100 万 Token",
+          "validity": "90 天"
+        },
+        {
+          "type": "QUOTA",
+          "title": "OAuth 认证每日免费调用",
+          "quota": "2,000 次/天",
+          "validity": "长期按日重置"
+        },
+        {
+          "type": "QUOTA",
+          "title": "Paraformer/SenseVoice 语音识别月度免费额度",
+          "quota": "按月发放当月免费额度",
+          "validity": "每月 1 日重置"
+        }
+      ],
+      "official_website": "https://help.aliyun.com/zh/model-studio/model-pricing",
+      "application_url": "https://help.aliyun.com/zh/model-studio/new-free-quota",
+      "source_links": [
+        {
+          "label": "阿里云百炼模型调用价格官方文档",
+          "url": "https://help.aliyun.com/zh/model-studio/model-pricing"
+        },
+        {
+          "label": "阿里云百炼新人免费额度官方说明",
+          "url": "https://help.aliyun.com/zh/model-studio/new-free-quota"
+        }
+      ],
+      "offer_summary": "属于新人限时免费试用抵扣额度（非永久免费、非现金补贴）。首次开通百炼后，华北2（北京）地域支持模型自动发放独立免费 Token 额度用于实时推理；另含 OAuth 认证每日免费调用及 Paraformer/SenseVoice 语音识别月度免费额度。",
+      "pricing_comparison": "免费额度内 ¥0；超出后按各模型阶梯刊例价按量结算。",
+      "quota_summary": "各支持模型独立 100 万 Token/模型（输入输出共用）；OAuth 认证 2,000 次/天；ASR 语音识别按月重置。",
+      "validity": "90 天（过期作废不延期）；ASR 语音识别额度按自然月每月 1 日重置。",
+      "eligibility": {
+        "required": [
+          "ALL"
+        ],
+        "optional": [
+          "DEVELOPER",
+          "BUSINESS"
+        ],
+        "requires_student_status": false,
+        "requires_business_entity": false,
+        "audience": "首次开通阿里云百炼的个人及企业开发者。",
+        "criteria": "阿里云账号完成实名认证，同一实名主体下仅限首次开通领取。"
+      },
+      "regions": [
+        "CN",
+        "REGION_LIMITED"
+      ],
+      "region_notes": "中国大陆（仅华北2北京地域享有免费额度；香港及海外地域无免费额度）",
+      "availability": {
+        "website_access": "AVAILABLE",
+        "registration": "AVAILABLE",
+        "application": "AVAILABLE",
+        "actual_usage": "AVAILABLE"
+      },
+      "application_process": "注册阿里云账号 → 完成个人实名认证 → 登录百炼控制台自动开通并生效（约 2 小时内到账，ASR 需逐一开通）。",
+      "usage_guide": "创建通用 API Key 调用北京地域 OpenAI 兼容接口；强烈建议立即在“免费额度”页批量开启“免费额度用完即停（安心模式）”。",
+      "risks": {
+        "risk_tags": [
+          "R1",
+          "R4"
+        ],
+        "payment_binding_required": false,
+        "payment_binding_notes": "否（支付宝或人脸实名，无需绑卡/预充）",
+        "overage_handling": "默认自动转为按量后付费扣费；手动开启“用完即停”后额度耗尽返回 HTTP 403 停服，不产生费用。",
+        "auto_charge": true,
+        "auto_renew": false,
+        "manual_cancel_required": true,
+        "commercial_use_allowed": "YES"
+      },
+      "evidence_level": "A",
+      "resource_status": "ACTIVE",
+      "duplicate_of": null,
+      "merged_from": [],
+      "review_flags": [
+        "DEFAULT_PAYG_OVERAGE_RISK"
+      ],
+      "last_verified_date": "2026-12-06",
+      "publication_status": "PUBLISH_READY",
+      "superseded_by": null,
+      "supersedes": []
+    },
+    {
+      "resource_id": "OIDS-002",
+      "source_record_id": "AI-02",
+      "name": "智谱 AI 开放平台（BigModel）永久免费大模型 API 与 1GB 知识库",
+      "provider": "北京智谱华章科技股份有限公司（智谱 AI）",
+      "primary_category": "AI_MODEL",
+      "secondary_category": "LLM_API",
+      "resource_type": "FREE",
+      "benefits": [
+        {
+          "type": "FREE",
+          "title": "GLM-4.7-Flash / GLM-4V-Flash 永久免费 API",
+          "quota": "不设总 Token 上限（受并发限制）",
+          "validity": "长期/永久免费"
+        },
+        {
+          "type": "FREE",
+          "title": "GLM 全模态知识库免费存储",
+          "quota": "1 GB 永久免费存储",
+          "validity": "长期免费"
+        }
+      ],
+      "official_website": "https://docs.bigmodel.cn/cn/guide/start/pricing",
+      "application_url": "https://open.bigmodel.cn/console/trialcenter",
+      "source_links": [
+        {
+          "label": "智谱 AI 开放文档 API 定价页",
+          "url": "https://docs.bigmodel.cn/cn/guide/start/pricing"
+        },
+        {
+          "label": "智谱开放平台体验中心",
+          "url": "https://open.bigmodel.cn/console/trialcenter"
+        }
+      ],
+      "offer_summary": "无条件永久免费模型系列（非限时试用券）：GLM-4.7-Flash（30B/3B 混合思考、200K 上下文、支持深度思考与 MCP）与 GLM-4V-Flash 视觉模型输入输出全免费；全模态知识库提供 1GB 永久免费存储且内置重排与图像理解免费。",
+      "pricing_comparison": "GLM-4.7-Flash / GLM-4V-Flash ¥0（对比增强版 GLM-4.7-FlashX 输入 ¥0.5/百万 Tokens、输出 ¥3/百万 Tokens）。",
+      "quota_summary": "免费模型不设总 Token 上限（受平台默认低并发速率限制）；知识库免费存储 1 GB。",
+      "validity": "长期/永久免费（旧版免费模型迭代下线时官方惯例平滑路由至新一代免费 Flash 模型）。",
+      "eligibility": {
+        "required": [
+          "ALL"
+        ],
+        "optional": [
+          "DEVELOPER",
+          "BUSINESS"
+        ],
+        "requires_student_status": false,
+        "requires_business_entity": false,
+        "audience": "所有注册智谱开放平台的个人及企业开发者。",
+        "criteria": "手机号注册智谱开放平台账号并创建 API Key。"
+      },
+      "regions": [
+        "CN",
+        "HK",
+        "TW",
+        "GLOBAL"
+      ],
+      "region_notes": "中国大陆直连（全球华语用户亦可注册使用）",
+      "availability": {
+        "website_access": "AVAILABLE",
+        "registration": "AVAILABLE",
+        "application": "AVAILABLE",
+        "actual_usage": "AVAILABLE"
+      },
+      "application_process": "访问智谱开放平台体验中心注册登录 → 进入控制台 API Key 页面生成密钥 → 调用指定免费模型 ID。",
+      "usage_guide": "使用 OpenAI 兼容协议（https://open.bigmodel.cn/api/paas/v4/chat/completions）或官方 SDK 指定 glm-4.7-flash / glm-4v-flash。",
+      "risks": {
+        "risk_tags": [
+          "R1",
+          "R4"
+        ],
+        "payment_binding_required": false,
+        "payment_binding_notes": "否",
+        "overage_handling": "免费模型超并发仅触发限流报错不产生费用；知识库存储若超 1GB，超出部分按 ¥0.04/GB/小时按量后付费。",
+        "auto_charge": false,
+        "auto_renew": false,
+        "manual_cancel_required": false,
+        "commercial_use_allowed": "YES"
+      },
+      "evidence_level": "A",
+      "resource_status": "ACTIVE",
+      "duplicate_of": null,
+      "merged_from": [],
+      "review_flags": [
+        "KNOWLEDGE_BASE_OVERAGE_BILLING"
+      ],
+      "last_verified_date": "2026-12-06",
+      "publication_status": "PUBLISH_READY",
+      "superseded_by": null,
+      "supersedes": [
+        "OIDS-048"
+      ]
+    },
+    {
+      "resource_id": "OIDS-003",
+      "source_record_id": "AI-03",
+      "name": "TRAE 中国版（TRAE CN）AI 编程 IDE 免费积分计划",
+      "provider": "字节跳动（ByteDance）",
+      "primary_category": "AI_MODEL",
+      "secondary_category": "AI_CODING_IDE",
+      "resource_type": "QUOTA",
+      "benefits": [
+        {
+          "type": "FREE",
+          "title": "TRAE CN 免费基础版与 BYOK 自定义模型",
+          "quota": "2 并发云任务，自定义模型不耗积分",
+          "validity": "长期有效"
+        },
+        {
+          "type": "CREDIT",
+          "title": "新用户注册赠礼",
+          "quota": "1,500 积分",
+          "validity": "31 个自然日"
+        },
+        {
+          "type": "QUOTA",
+          "title": "月度登录与每日签到积分",
+          "quota": "500 积分/月 + 100 积分/天",
+          "validity": "当自然月 / 31 个自然日"
+        }
+      ],
+      "official_website": "https://www.trae.cn/",
+      "application_url": "https://docs.trae.cn/ide_plans-and-billing",
+      "source_links": [
+        {
+          "label": "TRAE 中国版官网",
+          "url": "https://www.trae.cn/"
+        },
+        {
+          "label": "TRAE 中国版定价与套餐官方文档",
+          "url": "https://docs.trae.cn/ide_plans-and-billing"
+        }
+      ],
+      "offer_summary": "永久免费基础层 + 新人注册赠礼 + 每月登录/每日签到循环积分。支持 2 个云端任务并发及 SOLO 模式；配置自定义模型（BYOK）完全不消耗平台积分。",
+      "pricing_comparison": "免费版 ¥0/月（对比会员 Lite ¥49/月、Pro ¥99/月）。",
+      "quota_summary": "新客注册送 1,500 积分 + 每月登录送 500 积分 + 每日签到送 100 积分（满签约 3,000/月）+ 邀请双方各得 500 积分。",
+      "validity": "免费版身份长期有效；每月登录积分为当自然月有效，注册/签到/邀请积分为获取后 31 个自然日有效。",
+      "eligibility": {
+        "required": [
+          "ALL"
+        ],
+        "optional": [
+          "DEVELOPER",
+          "STUDENT"
+        ],
+        "requires_student_status": false,
+        "requires_business_entity": false,
+        "audience": "中国大陆个人开发者、学生及 AI 辅助编程用户。",
+        "criteria": "注册登录 TRAE 中国版账号即可。"
+      },
+      "regions": [
+        "CN"
+      ],
+      "region_notes": "中国大陆直连（国际版 trae.ai 权益独立且免费版不含 SOLO 模式）",
+      "availability": {
+        "website_access": "AVAILABLE",
+        "registration": "AVAILABLE",
+        "application": "AVAILABLE",
+        "actual_usage": "AVAILABLE"
+      },
+      "application_process": "访问 trae.cn 下载安装客户端 → 注册登录自动到账新人与月度积分 → 每日在客户端头像菜单点击“签到”领 100 积分。",
+      "usage_guide": "在 IDE 内直接使用 AI 对话、代码补全、Agent 与 SOLO 模式；积分用完可无缝接入智谱/魔搭等免费自定义 API。",
+      "risks": {
+        "risk_tags": [
+          "R0"
+        ],
+        "payment_binding_required": false,
+        "payment_binding_notes": "否（仅主动开通付费会员时绑定支付方式）",
+        "overage_handling": "积分耗尽后暂停内置模型调用，不会自动扣费；等待次日签到/次月重置或切换自定义模型即可。",
+        "auto_charge": false,
+        "auto_renew": false,
+        "manual_cancel_required": false,
+        "commercial_use_allowed": "YES"
+      },
+      "evidence_level": "A",
+      "resource_status": "ACTIVE",
+      "duplicate_of": null,
+      "merged_from": [],
+      "review_flags": [],
+      "last_verified_date": "2026-12-06",
+      "publication_status": "PUBLISH_READY",
+      "superseded_by": null,
+      "supersedes": []
+    },
+    {
+      "resource_id": "OIDS-004",
+      "source_record_id": "AI-04",
+      "name": "魔搭社区（ModelScope）免费 API-Inference、AIGC 与云端 GPU 算力",
+      "provider": "阿里云魔搭社区（ModelScope）",
+      "primary_category": "AI_MODEL",
+      "secondary_category": "MULTIMODAL_AIGC",
+      "resource_type": "COMMUNITY",
+      "benefits": [
+        {
+          "type": "QUOTA",
+          "title": "ModelScope API-Inference 开源模型推理",
+          "quota": "约 2,000 次/日免费调用",
+          "validity": "长期按日刷新"
+        },
+        {
+          "type": "CREDIT",
+          "title": "云端 Notebook NVIDIA A10 24GB GPU",
+          "quota": "36 小时免费 GPU + 不限时 8C32G CPU + 100GB 存储",
+          "validity": "GPU 用完即止 / CPU 长期"
+        },
+        {
+          "type": "FREE",
+          "title": "AIGC 生图生视频与创空间 CPU 应用托管",
+          "quota": "创空间 CPU 托管免费",
+          "validity": "长期有效"
+        }
+      ],
+      "official_website": "https://www.modelscope.cn/posts/1409",
+      "application_url": "https://www.modelscope.cn/docs/model-service/API-Inference/intro",
+      "source_links": [
+        {
+          "label": "魔搭平台免费资源官方清单",
+          "url": "https://www.modelscope.cn/posts/1409"
+        },
+        {
+          "label": "魔搭 API-Inference 官方文档",
+          "url": "https://www.modelscope.cn/docs/model-service/API-Inference/intro"
+        }
+      ],
+      "offer_summary": "长期免费开源生态套件：6 万+ 开源模型（Qwen/DeepSeek/GLM 等）每日免费推理 API、在线免费文生图/文生视频（AIGC）、8 核 32G 不限时 CPU + NVIDIA A10 24GB 免费 GPU Notebook、100GB 持久化存储及免费 CPU 创空间应用托管。",
+      "pricing_comparison": "全部基础开发者配额 ¥0 免费。",
+      "quota_summary": "API-Inference 约 2,000 次/日免费调用；Notebook 含不限时 8C32G CPU + 36 小时 NVIDIA A10 24GB GPU + 100GB 存储；创空间 CPU 托管永久免费。",
+      "validity": "长期有效（API 按日刷新；GPU 36 小时用完即止，可关注 AMD 开发者激励等官方活动赢取额外时长）。",
+      "eligibility": {
+        "required": [
+          "ALL"
+        ],
+        "optional": [
+          "DEVELOPER",
+          "STUDENT",
+          "CREATOR"
+        ],
+        "requires_student_status": false,
+        "requires_business_entity": false,
+        "audience": "中国大陆个人开发者、AI 爱好者、科研人员与高校学生。",
+        "criteria": "注册魔搭账号并绑定已完成个人实名认证的阿里云账号。"
+      },
+      "regions": [
+        "CN"
+      ],
+      "region_notes": "中国大陆直连（需绑定中国大陆阿里云实名账号）",
+      "availability": {
+        "website_access": "AVAILABLE",
+        "registration": "AVAILABLE",
+        "application": "AVAILABLE",
+        "actual_usage": "AVAILABLE"
+      },
+      "application_process": "注册登录 modelscope.cn → 个人设置绑定已实名阿里云账号 → 复制 ms- 开头访问令牌调用 API，或直接启动 Notebook/AIGC。",
+      "usage_guide": "将 Base URL 设为 https://api-inference.modelscope.cn/v1 调用兼容 OpenAI 接口；Notebook 代码存至 /mnt/workspace，用完 GPU 务必手动关机。",
+      "risks": {
+        "risk_tags": [
+          "R0",
+          "R1"
+        ],
+        "payment_binding_required": false,
+        "payment_binding_notes": "否",
+        "overage_handling": "API 达当日上限自动限流、GPU 时长耗尽自动停止实例，均不会自动转为按量付费扣款。",
+        "auto_charge": false,
+        "auto_renew": false,
+        "manual_cancel_required": false,
+        "commercial_use_allowed": "PARTIAL"
+      },
+      "evidence_level": "A",
+      "resource_status": "ACTIVE",
+      "duplicate_of": null,
+      "merged_from": [
+        "RAW-CL-05（云计算类别重复收录项：魔搭社区免费云端GPU算力）"
+      ],
+      "review_flags": [
+        "DUPLICATE_MERGED"
+      ],
+      "last_verified_date": "2026-12-06",
+      "publication_status": "PUBLISH_READY",
+      "superseded_by": null,
+      "supersedes": []
+    },
+    {
+      "resource_id": "OIDS-005",
+      "source_record_id": "AI-05",
+      "name": "讯飞星火开放平台（Spark Lite）免费大模型 API 与星辰 Agent 免费版",
+      "provider": "科大讯飞股份有限公司",
+      "primary_category": "AI_MODEL",
+      "secondary_category": "LLM_API",
+      "resource_type": "FREE",
+      "benefits": [
+        {
+          "type": "FREE",
+          "title": "Spark Lite 轻量大模型 API",
+          "quota": "默认并发下不限总 Token",
+          "validity": "长期免费"
+        },
+        {
+          "type": "FREE",
+          "title": "讯飞星辰 Agent 免费版",
+          "quota": "最多创建 100 个智能体并免审发布 API/MCP",
+          "validity": "长期免费"
+        }
+      ],
+      "official_website": "https://xinghuo.xfyun.cn/",
+      "application_url": "https://xinghuo.xfyun.cn/sparkapi#price",
+      "source_links": [
+        {
+          "label": "讯飞星火大模型官网",
+          "url": "https://xinghuo.xfyun.cn/"
+        },
+        {
+          "label": "讯飞星火 API 产品与定价入口",
+          "url": "https://xinghuo.xfyun.cn/sparkapi#price"
+        }
+      ],
+      "offer_summary": "无条件免费轻量大语言模型 Spark Lite（8K 输入 / 4K 输出，兼容 OpenAI SDK 协议）；配套讯飞星辰 Agent 开发平台免费版支持创建最多 100 个智能体并免审发布为 API 或 MCP Server。",
+      "pricing_comparison": "Spark Lite ¥0 免费；高阶 Pro / Ultra 另有阶梯定价或独立试用包。",
+      "quota_summary": "Spark Lite 默认并发限制下不限总 Token 免费调用；星辰 Agent 免费建 100 个智能体。",
+      "validity": "长期免费（以控制台当前授权周期为准）。",
+      "eligibility": {
+        "required": [
+          "ALL"
+        ],
+        "optional": [
+          "DEVELOPER"
+        ],
+        "requires_student_status": false,
+        "requires_business_entity": false,
+        "audience": "中国大陆个人开发者、轻量对话与自动化文本处理开发者。",
+        "criteria": "手机号注册讯飞开放平台账号并领取免费授权。"
+      },
+      "regions": [
+        "CN"
+      ],
+      "region_notes": "中国大陆直连",
+      "availability": {
+        "website_access": "AVAILABLE",
+        "registration": "AVAILABLE",
+        "application": "AVAILABLE",
+        "actual_usage": "AVAILABLE"
+      },
+      "application_process": "注册登录讯飞开放平台 → 在星火 API 产品页领取 Spark Lite 免费授权 → 控制台获取 APIPassword。",
+      "usage_guide": "配置 OpenAI 兼容端点 https://spark-api-open.xf-yun.com/v1/ 并填入 APIPassword 即可调用。",
+      "risks": {
+        "risk_tags": [
+          "R0",
+          "R1"
+        ],
+        "payment_binding_required": false,
+        "payment_binding_notes": "否",
+        "overage_handling": "Spark Lite 超并发仅限流报错，不产生任何按量扣费；付费高阶模型试用包用完后需手动充值。",
+        "auto_charge": false,
+        "auto_renew": false,
+        "manual_cancel_required": false,
+        "commercial_use_allowed": "YES"
+      },
+      "evidence_level": "A",
+      "resource_status": "ACTIVE",
+      "duplicate_of": null,
+      "merged_from": [],
+      "review_flags": [],
+      "last_verified_date": "2026-12-06",
+      "publication_status": "PUBLISH_READY",
+      "superseded_by": null,
+      "supersedes": []
+    },
+    {
+      "resource_id": "OIDS-006",
+      "source_record_id": "AI-06",
+      "name": "可灵 AI（Kling AI）每日免费灵感值与新客 3 折 7 天会员试用",
+      "provider": "快手科技（Kuaishou Technology）",
+      "primary_category": "AI_MODEL",
+      "secondary_category": "MULTIMODAL_AIGC",
+      "resource_type": "QUOTA",
+      "benefits": [
+        {
+          "type": "QUOTA",
+          "title": "每日免费登录灵感值",
+          "quota": "每日登录赠送（当日有效）",
+          "validity": "长期按日重置"
+        },
+        {
+          "type": "TRIAL",
+          "title": "新客 3 折 7 天会员试用",
+          "quota": "200 / 400 / 600 灵感值 + 去水印商用",
+          "validity": "7 天"
+        }
+      ],
+      "official_website": "https://klingai.kuaishou.com",
+      "application_url": "https://klingai.com/app/membership/membership-planTarifs",
+      "source_links": [
+        {
+          "label": "可灵 AI 中文官网",
+          "url": "https://klingai.kuaishou.com"
+        },
+        {
+          "label": "可灵 AI 会员套餐与新客试用页",
+          "url": "https://klingai.com/app/membership/membership-planTarifs"
+        }
+      ],
+      "offer_summary": "（1）无条件免费层：每日登录赠送免费灵感值用于基础文生视频/生图；（2）新客 3 折 7 天会员试用：解锁 1080p/4K 去水印商用生成、不限并发、视频 2.6 音色控制免费及每日 3 次主体智能补全。",
+      "pricing_comparison": "免费层 ¥0；黄金/铂金/钻石新客 7 天试用价 ¥5.99 / ¥11.99 / ¥17.99（后续常态包月 ¥58 / ¥234 / ¥586）。",
+      "quota_summary": "每日登录领免费灵感值（当日有效）；7 天试用分别含 200 / 400 / 600 灵感值。",
+      "validity": "每日登录机制长期有效（点数当日清零）；新客试用期为 7 天。",
+      "eligibility": {
+        "required": [
+          "ALL"
+        ],
+        "optional": [
+          "CREATOR"
+        ],
+        "requires_student_status": false,
+        "requires_business_entity": false,
+        "audience": "AI 短视频创作者、设计师、自媒体及普通个人用户。",
+        "criteria": "注册账号即可享免费登录灵感值；3 折 7 天试用限首次开通会员新客（限 1 次）。"
+      },
+      "regions": [
+        "CN",
+        "GLOBAL"
+      ],
+      "region_notes": "中国大陆直连（klingai.kuaishou.com）及全球（klingai.com）",
+      "availability": {
+        "website_access": "AVAILABLE",
+        "registration": "AVAILABLE",
+        "application": "AVAILABLE",
+        "actual_usage": "AVAILABLE"
+      },
+      "application_process": "注册登录可灵 AI → 顶部领取每日灵感值即可免费使用；如需 3 折试用则在会员页选档位开通。",
+      "usage_guide": "在创作台选择文生视频/图生视频/Kling Image 4.0，优先消耗临期灵感值。",
+      "risks": {
+        "risk_tags": [
+          "R2",
+          "R3",
+          "R5"
+        ],
+        "payment_binding_required": true,
+        "payment_binding_notes": "免费层否；3 折 7 天试用需绑定支付宝/微信/银行卡签约。",
+        "overage_handling": "免费层用完无法提交新任务，不扣费；7 天试用期内用完需另购灵感值包或等待转月卡发放。",
+        "auto_charge": true,
+        "auto_renew": true,
+        "manual_cancel_required": true,
+        "commercial_use_allowed": "PARTIAL"
+      },
+      "evidence_level": "A",
+      "resource_status": "ACTIVE",
+      "duplicate_of": null,
+      "merged_from": [],
+      "review_flags": [
+        "TRIAL_AUTO_RENEWAL_RISK",
+        "FREE_TIER_WATERMARK_NON_COMMERCIAL"
+      ],
+      "last_verified_date": "2026-12-06",
+      "publication_status": "PUBLISH_READY",
+      "superseded_by": null,
+      "supersedes": []
+    },
+    {
+      "resource_id": "OIDS-007",
+      "source_record_id": "AI-07",
+      "name": "Google AI Studio（Gemini API 免费层）与 Google Antigravity 免费公测版",
+      "provider": "Google（Google DeepMind / Google Cloud）",
+      "primary_category": "AI_MODEL",
+      "secondary_category": "LLM_API",
+      "resource_type": "QUOTA",
+      "benefits": [
+        {
+          "type": "QUOTA",
+          "title": "Google AI Studio / Gemini API 免费层",
+          "quota": "动态 RPM/TPM/RPD 限额（太平洋时间午夜重置）",
+          "validity": "长期有效"
+        },
+        {
+          "type": "FREE",
+          "title": "Google Antigravity 个人公测版 IDE",
+          "quota": "无限 Tab 补全 + 每周 Agent 额度",
+          "validity": "公开预览期内"
+        }
+      ],
+      "official_website": "https://aistudio.google.com/",
+      "application_url": "https://aistudio.google.com/apikey",
+      "source_links": [
+        {
+          "label": "Google AI Studio 官网",
+          "url": "https://aistudio.google.com/"
+        },
+        {
+          "label": "Gemini API Key 生成入口",
+          "url": "https://aistudio.google.com/apikey"
+        }
+      ],
+      "offer_summary": "（1）Google AI Studio & Gemini API 永久免费层：无需绑定 Cloud 结算卡即可免费使用网页端与 API Key 调用基础多模态模型；（2）Google Antigravity 个人公测版：免费提供无限 Tab 补全及每周限额的 Agent 模型调用。",
+      "pricing_comparison": "免费层 $0（无须绑卡）；付费订阅 Google AI Pro/Ultra 另计。",
+      "quota_summary": "Gemini API 免费层按项目执行动态 RPM / TPM / RPD 限流（每日太平洋时间午夜重置）；Antigravity 含无限 Tab 补全与每周 Agent 额度。",
+      "validity": "Gemini API 免费层长期有效（每日重置）；Antigravity 为公开预览期免费。",
+      "eligibility": {
+        "required": [
+          "ALL"
+        ],
+        "optional": [
+          "DEVELOPER"
+        ],
+        "requires_student_status": false,
+        "requires_business_entity": false,
+        "audience": "全球支持地区的个人开发者、原型验证者与 AI 编程用户。",
+        "criteria": "状态正常的个人 Google 账号且位于官方支持国家/地区。"
+      },
+      "regions": [
+        "GLOBAL",
+        "TW",
+        "REGION_LIMITED"
+      ],
+      "region_notes": "全球支持地区（欧美、日韩、新加坡、台湾地区等）。中国大陆不在官方支持列表内，直连受阻且注册阶段须使用受支持地区网络与 @gmail.com 账号。",
+      "availability": {
+        "website_access": "UNAVAILABLE",
+        "registration": "PARTIAL",
+        "application": "UNAVAILABLE",
+        "actual_usage": "UNAVAILABLE"
+      },
+      "application_process": "在支持地区网络下登录 aistudio.google.com → 点击 Get API key 创建免费项目密钥即可调用。",
+      "usage_guide": "通过 Google GenAI SDK 或 REST API 调用；注意非 EEA/英国/瑞士地区免费层提示词可能用于产品改进，勿传敏感数据。",
+      "risks": {
+        "risk_tags": [
+          "R0",
+          "R5"
+        ],
+        "payment_binding_required": false,
+        "payment_binding_notes": "否（免费层无需绑定信用卡或开通 Cloud Billing）",
+        "overage_handling": "达到免费层速率/日限额后直接返回 HTTP 429 限流错误，未绑定结算账户绝不产生费用。",
+        "auto_charge": false,
+        "auto_renew": false,
+        "manual_cancel_required": false,
+        "commercial_use_allowed": "PARTIAL"
+      },
+      "evidence_level": "A",
+      "resource_status": "ACTIVE",
+      "duplicate_of": null,
+      "merged_from": [],
+      "review_flags": [
+        "CN_REGION_UNSUPPORTED",
+        "FREE_TIER_DATA_TRAINING_POLICY"
+      ],
+      "last_verified_date": "2026-12-06",
+      "publication_status": "PUBLISH_READY",
+      "superseded_by": null,
+      "supersedes": []
+    },
+    {
+      "resource_id": "OIDS-008",
+      "source_record_id": "AI-08",
+      "name": "GitHub Copilot Free 个人免费版",
+      "provider": "GitHub, Inc.（Microsoft 旗下）",
+      "primary_category": "AI_MODEL",
+      "secondary_category": "AI_CODING_IDE",
+      "resource_type": "QUOTA",
+      "benefits": [
+        {
+          "type": "QUOTA",
+          "title": "GitHub Copilot Free 个人免费版",
+          "quota": "2,000 次代码补全/月 + 有限对话/Agent AI Credits",
+          "validity": "长期按月重置"
+        }
+      ],
+      "official_website": "https://github.com/features/copilot/plans",
+      "application_url": "https://docs.github.com/en/copilot/get-started/plans",
+      "source_links": [
+        {
+          "label": "GitHub Copilot 套餐与定价页",
+          "url": "https://github.com/features/copilot/plans"
+        },
+        {
+          "label": "GitHub Copilot 官方套餐文档",
+          "url": "https://docs.github.com/en/copilot/get-started/plans"
+        }
+      ],
+      "offer_summary": "面向个人开发者的永久免费 AI 编程计划，内置 VS Code / JetBrains / Visual Studio / Xcode / CLI 支持，包含 Agent 模式、MCP 服务器集成、自定义指令与代码补全（Auto 自动模型选择）。",
+      "pricing_comparison": "Copilot Free $0/月（对比 Copilot Pro $10/月、Pro+ $39/月、Max $100/月）。",
+      "quota_summary": "每月 2,000 次代码补全 + 有限额度的对话与 Agent AI Credits（每月 1 日 00:00 UTC 重置，不结转）。",
+      "validity": "长期免费（按自然月重置配额）。",
+      "eligibility": {
+        "required": [
+          "ALL"
+        ],
+        "optional": [
+          "DEVELOPER"
+        ],
+        "requires_student_status": false,
+        "requires_business_entity": false,
+        "audience": "未通过企业/组织获得 Copilot 授权的全球个人开发者。",
+        "criteria": "拥有个人 GitHub 账号即可，无须学生或企业身份。"
+      },
+      "regions": [
+        "GLOBAL"
+      ],
+      "region_notes": "全球开放（除美国出口管制地区；中国大陆个人可注册使用，但登录授权及插件通信可能需稳定跨境网络）",
+      "availability": {
+        "website_access": "PARTIAL",
+        "registration": "AVAILABLE",
+        "application": "AVAILABLE",
+        "actual_usage": "PARTIAL"
+      },
+      "application_process": "登录 GitHub 账号 → 在 VS Code 或 JetBrains 安装 GitHub Copilot 插件 → 登录授权即自动激活 Copilot Free。",
+      "usage_guide": "在编辑器内直接使用行内代码补全、Copilot Chat、Agent 模式及终端 Copilot CLI。",
+      "risks": {
+        "risk_tags": [
+          "R0",
+          "R5"
+        ],
+        "payment_binding_required": false,
+        "payment_binding_notes": "否",
+        "overage_handling": "每月 2,000 次补全或免费 AI Credits 用完后暂停服务至次月 1 日重置，Free 计划不支持单独加购 Credits，不会自动扣费。",
+        "auto_charge": false,
+        "auto_renew": false,
+        "manual_cancel_required": false,
+        "commercial_use_allowed": "YES"
+      },
+      "evidence_level": "A",
+      "resource_status": "ACTIVE",
+      "duplicate_of": null,
+      "merged_from": [],
+      "review_flags": [
+        "CN_NETWORK_LATENCY_OR_PROXY_NEEDED"
+      ],
+      "last_verified_date": "2026-12-06",
+      "publication_status": "PUBLISH_READY",
+      "superseded_by": null,
+      "supersedes": []
+    },
+    {
+      "resource_id": "OIDS-009",
+      "source_record_id": "AI-09",
+      "name": "Cloudflare Workers AI 永久免费边缘推理（10,000 Neurons/天）",
+      "provider": "Cloudflare, Inc.",
+      "primary_category": "AI_MODEL",
+      "secondary_category": "EDGE_AI_INFERENCE",
+      "resource_type": "QUOTA",
+      "benefits": [
+        {
+          "type": "QUOTA",
+          "title": "Cloudflare Workers AI 每日免费边缘推理",
+          "quota": "10,000 Neurons/天（50+ 开源模型）",
+          "validity": "永久按日重置"
+        }
+      ],
+      "official_website": "https://developers.cloudflare.com/workers-ai/platform/pricing/",
+      "application_url": "https://dash.cloudflare.com/sign-up",
+      "source_links": [
+        {
+          "label": "Cloudflare Workers AI 定价官方文档",
+          "url": "https://developers.cloudflare.com/workers-ai/platform/pricing/"
+        },
+        {
+          "label": "Cloudflare 注册与控制台入口",
+          "url": "https://dash.cloudflare.com/sign-up"
+        }
+      ],
+      "offer_summary": "在 Cloudflare 全球边缘 GPU 网络上直接调用 50+ 开源模型（涵盖 DeepSeek、GLM、Llama、Qwen、BGE-M3 向量嵌入、Whisper 语音转写、Flux 生图等），兼容 OpenAI Chat Completions 接口。",
+      "pricing_comparison": "Workers Free 套餐内 $0（超出需升级 Workers Paid $5/月起，超额按 $0.011 / 1,000 Neurons 计费）。",
+      "quota_summary": "每日 10,000 Neurons 免费推理额度（UTC 00:00 重置；部分前沿高耗模型需绑定付费方式）。",
+      "validity": "永久免费（按日重置）。",
+      "eligibility": {
+        "required": [
+          "ALL"
+        ],
+        "optional": [
+          "DEVELOPER"
+        ],
+        "requires_student_status": false,
+        "requires_business_entity": false,
+        "audience": "全球独立开发者、全栈工程师与轻量 AI 应用作者。",
+        "criteria": "邮箱注册 Cloudflare 免费账号即可。"
+      },
+      "regions": [
+        "GLOBAL"
+      ],
+      "region_notes": "全球开放（中国大陆用户可邮箱注册，REST API 节点在海外，直连存在一定延迟）",
+      "availability": {
+        "website_access": "AVAILABLE",
+        "registration": "AVAILABLE",
+        "application": "AVAILABLE",
+        "actual_usage": "PARTIAL"
+      },
+      "application_process": "访问 dash.cloudflare.com/sign-up 注册账号 → 进入 AI → Workers AI 生成 API Token 或绑定至 Worker 脚本。",
+      "usage_guide": "通过 REST API（OpenAI 兼容格式）或在 Cloudflare Worker 中通过 AI Binding 直接发起推理请求。",
+      "risks": {
+        "risk_tags": [
+          "R0"
+        ],
+        "payment_binding_required": false,
+        "payment_binding_notes": "否（Workers Free 免费额度内无需绑卡）",
+        "overage_handling": "未升级 Workers Paid 时，当日 10,000 Neurons 耗尽后请求被拒绝至次日 UTC 00:00 重置，绝不产生意外扣费。",
+        "auto_charge": false,
+        "auto_renew": false,
+        "manual_cancel_required": false,
+        "commercial_use_allowed": "YES"
+      },
+      "evidence_level": "A",
+      "resource_status": "ACTIVE",
+      "duplicate_of": null,
+      "merged_from": [],
+      "review_flags": [],
+      "last_verified_date": "2026-12-06",
+      "publication_status": "PUBLISH_READY",
+      "superseded_by": null,
+      "supersedes": []
+    },
+    {
+      "resource_id": "OIDS-010",
+      "source_record_id": "CL-01",
+      "name": "阿里云新用户免费试用（个人版 ECS + OSS 对象存储 + 函数计算 FC）",
+      "provider": "阿里云（Alibaba Cloud 中国站）",
+      "primary_category": "CLOUD_INFRA",
+      "secondary_category": "COMPUTE_VM_SERVERLESS",
+      "resource_type": "TRIAL",
+      "benefits": [
+        {
+          "type": "CREDIT",
+          "title": "ECS 个人版免费试用抵扣额度",
+          "quota": "300 元（最高 4C8G，含 20GB 内地+200GB 非内地月流量）",
+          "validity": "3 个月"
+        },
+        {
+          "type": "QUOTA",
+          "title": "OSS 对象存储试用 + 固定免费额度",
+          "quota": "试用期合计 25GB 存储 + 7GB/月流出流量",
+          "validity": "试用 3 个月 / 5GB 固定按月"
+        },
+        {
+          "type": "QUOTA",
+          "title": "函数计算 FC 新人免费试用",
+          "quota": "每月 100 万次调用 + 40 万 CU-秒",
+          "validity": "3 个月"
+        }
+      ],
+      "official_website": "https://www.aliyun.com/",
+      "application_url": "https://free.aliyun.com/",
+      "source_links": [
+        {
+          "label": "阿里云官网",
+          "url": "https://www.aliyun.com/"
+        },
+        {
+          "label": "阿里云免费试用中心",
+          "url": "https://free.aliyun.com/"
+        }
+      ],
+      "offer_summary": "面向产品新用户的 0 元试用抵扣额度，覆盖超 150 款产品；ECS 个人版含 300 元抵扣额，OSS 新客试用可与每月 5GB 固定免费额度叠加，函数计算 FC 连续 3 个月送百万次调用。",
+      "pricing_comparison": "试用期内实付 ¥0（ECS 个人版免费抵扣 300 元，企业版 660 元）。",
+      "quota_summary": "ECS 个人版 300 元额度（最高 4C8G，含 20GB 内地+200GB 非内地月流量）；OSS 合计 25GB 标准存储 + 7GB/月流出流量；FC 每月 100 万次调用 + 40 万 CU-秒。",
+      "validity": "ECS / OSS 试用 / FC 试用均为 3 个月；OSS 5GB 固定免费额度按月发放。",
+      "eligibility": {
+        "required": [
+          "ALL"
+        ],
+        "optional": [
+          "DEVELOPER"
+        ],
+        "requires_student_status": false,
+        "requires_business_entity": false,
+        "audience": "阿里云个人实名认证产品新用户。",
+        "criteria": "个人实名认证、无欠费且从未购买/试用/开通对应云产品。"
+      },
+      "regions": [
+        "CN"
+      ],
+      "region_notes": "中国大陆（阿里云中国站，不含国际站）",
+      "availability": {
+        "website_access": "AVAILABLE",
+        "registration": "AVAILABLE",
+        "application": "AVAILABLE",
+        "actual_usage": "AVAILABLE"
+      },
+      "application_process": "实名认证 → 开通服务前访问 free.aliyun.com → 选定产品规格与地域 0 元下单。",
+      "usage_guide": "在控制台创建 ECS/Bucket/函数自动抵扣（注：试用 ECS 不支持 ICP 备案）。",
+      "risks": {
+        "risk_tags": [
+          "R1",
+          "R4",
+          "R5"
+        ],
+        "payment_binding_required": false,
+        "payment_binding_notes": "否（支持支付宝实名验证，无需信用卡）",
+        "overage_handling": "超出免费额度或使用非抵扣项立即转按量后付费扣费；ECS 到期未转付费自动停服释放。",
+        "auto_charge": true,
+        "auto_renew": false,
+        "manual_cancel_required": true,
+        "commercial_use_allowed": "YES"
+      },
+      "evidence_level": "A",
+      "resource_status": "ACTIVE",
+      "duplicate_of": null,
+      "merged_from": [],
+      "review_flags": [
+        "OVERAGE_PAYG_BILLING_RISK",
+        "TRIAL_ECS_NO_ICP_FILING"
+      ],
+      "last_verified_date": "2026-12-06",
+      "publication_status": "PUBLISH_READY",
+      "superseded_by": null,
+      "supersedes": []
+    },
+    {
+      "resource_id": "OIDS-011",
+      "source_record_id": "CL-02",
+      "name": "华为开发者空间（免费云主机与 AI 云开发环境）",
+      "provider": "华为云（Huawei Cloud）",
+      "primary_category": "CLOUD_INFRA",
+      "secondary_category": "DEV_CLOUD_WORKSPACE",
+      "resource_type": "QUOTA",
+      "benefits": [
+        {
+          "type": "QUOTA",
+          "title": "华为开发者空间免费云主机算力",
+          "quota": "180 小时免费资源算力 / AI 持久化空间 8,000 核时",
+          "validity": "按官方配额周期"
+        },
+        {
+          "type": "FREE",
+          "title": "AI 体验版云环境与免费云存储",
+          "quota": "体验版不消耗核时",
+          "validity": "长期有效"
+        }
+      ],
+      "official_website": "https://developer.huaweicloud.com/",
+      "application_url": "https://developer.huaweicloud.com/space/developerspace.html",
+      "source_links": [
+        {
+          "label": "华为云开发者联盟官网",
+          "url": "https://developer.huaweicloud.com/"
+        },
+        {
+          "label": "华为开发者空间免费领取页",
+          "url": "https://developer.huaweicloud.com/space/developerspace.html"
+        }
+      ],
+      "offer_summary": "开箱即用的云端 Linux 开发桌面、服务器/容器版多 IDE 环境、AI Agent 开发平台（支持 MCP 部署）及配套免费云存储空间。",
+      "pricing_comparison": "个人基础免费权益 ¥0 领取（另有付费专业会员可选）。",
+      "quota_summary": "官网标注 180 小时免费资源算力；AI 开发者空间持久化版初始赠送 8,000 核时（体验版秒级启动不耗额度、结束重置），单次最长运行 15 小时可延时。",
+      "validity": "按官方发放的免费时长/核时配额周期有效。",
+      "eligibility": {
+        "required": [
+          "ALL"
+        ],
+        "optional": [
+          "DEVELOPER",
+          "STUDENT"
+        ],
+        "requires_student_status": false,
+        "requires_business_entity": false,
+        "audience": "个人开发者、学生及鸿蒙/昇腾/鲲鹏技术学习者。",
+        "criteria": "注册华为云账号并完成基础个人实名认证。"
+      },
+      "regions": [
+        "CN"
+      ],
+      "region_notes": "中国大陆及支持华为云注册的地区",
+      "availability": {
+        "website_access": "AVAILABLE",
+        "registration": "AVAILABLE",
+        "application": "AVAILABLE",
+        "actual_usage": "AVAILABLE"
+      },
+      "application_process": "访问开发者空间领取页登录 → 点击“立即领取”配置云主机或进入 AI 开发者空间 → 2–5 分钟启动。",
+      "usage_guide": "浏览器直连云桌面或远程 IDE 开发；不用时务必在控制台点击“关机”节省核时，长期不用可能触发闲置回收。",
+      "risks": {
+        "risk_tags": [
+          "R0",
+          "R1"
+        ],
+        "payment_binding_required": false,
+        "payment_binding_notes": "否",
+        "overage_handling": "核时配额耗尽后云环境自动关机且无法开机，不会在无感知情况下转后付费扣费。",
+        "auto_charge": false,
+        "auto_renew": false,
+        "manual_cancel_required": false,
+        "commercial_use_allowed": "UNKNOWN"
+      },
+      "evidence_level": "A",
+      "resource_status": "ACTIVE",
+      "duplicate_of": null,
+      "merged_from": [],
+      "review_flags": [
+        "COMMERCIAL_USE_TERMS_UNKNOWN"
+      ],
+      "last_verified_date": "2026-12-06",
+      "publication_status": "DRAFT_ONLY",
+      "superseded_by": null,
+      "supersedes": []
+    },
+    {
+      "resource_id": "OIDS-012",
+      "source_record_id": "CL-03",
+      "name": "七牛云实名认证永久免费额度（对象存储 Kodo + 融合 CDN + 多媒体处理）",
+      "provider": "七牛云（Qiniu Cloud）",
+      "primary_category": "CLOUD_INFRA",
+      "secondary_category": "OBJECT_STORAGE_CDN",
+      "resource_type": "QUOTA",
+      "benefits": [
+        {
+          "type": "QUOTA",
+          "title": "对象存储 Kodo 月度免费额度",
+          "quota": "10GB 存储 + 10GB 回源 + 100 万次 GET/月",
+          "validity": "长期按月重置"
+        },
+        {
+          "type": "QUOTA",
+          "title": "融合 CDN 与多媒体处理月度免费额度",
+          "quota": "10GB 大陆 + 10GB 海外 HTTP 流量 + 10TB 图片处理 + 750h 容器",
+          "validity": "长期按月重置"
+        }
+      ],
+      "official_website": "https://www.qiniu.com/",
+      "application_url": "https://developer.qiniu.com/af/12968/freequota",
+      "source_links": [
+        {
+          "label": "七牛云官网",
+          "url": "https://www.qiniu.com/"
+        },
+        {
+          "label": "七牛云免费额度官方说明",
+          "url": "https://developer.qiniu.com/af/12968/freequota"
+        }
+      ],
+      "offer_summary": "完成实名认证后每月自动发放的长期/永久免费基础设施额度，覆盖静态站、个人图床、轻量化博客与音视频处理全链路，国内直连速度快。",
+      "pricing_comparison": "免费额度内 ¥0（超出参考价：标准存储 ¥0.115/GB/月、外网流出 ¥0.26/GB）。",
+      "quota_summary": "每月自动重置：Kodo 10GB 标准存储 + 10GB 回源流量 + 100万次 GET；CDN 10GB 中国大陆 HTTP + 10GB 海外 HTTP 流量；图片处理 10TB/月 + 音视频处理 ¥20/月 + 750 小时 C1M1 容器。",
+      "validity": "长期/永久有效（按自然月重置，未用完不结转）。",
+      "eligibility": {
+        "required": [
+          "ALL"
+        ],
+        "optional": [
+          "DEVELOPER",
+          "CREATOR"
+        ],
+        "requires_student_status": false,
+        "requires_business_entity": false,
+        "audience": "个人开发者、博客站长、小程序/App 开发者。",
+        "criteria": "注册七牛云账号并完成个人或企业实名认证。"
+      },
+      "regions": [
+        "CN",
+        "GLOBAL"
+      ],
+      "region_notes": "中国大陆为主（接入中国大陆 CDN 节点需自有域名完成 ICP 备案）",
+      "availability": {
+        "website_access": "AVAILABLE",
+        "registration": "AVAILABLE",
+        "application": "AVAILABLE",
+        "actual_usage": "PARTIAL"
+      },
+      "application_process": "注册登录七牛云 → 完成个人实名认证 → 开通对象存储 Kodo 与融合 CDN，月度免费额度自动生效。",
+      "usage_guide": "创建 Bucket 并绑定已备案自有域名（测试域名仅 30 天有效）；注意开启 HTTPS 产生的流量不计入 HTTP 免费额度，务必配防盗链与用量告警。",
+      "risks": {
+        "risk_tags": [
+          "R1",
+          "R4",
+          "R5"
+        ],
+        "payment_binding_required": false,
+        "payment_binding_notes": "否",
+        "overage_handling": "无硬性停服封顶，超出免费额度部分自动进入按量阶梯计费并在下月初出账扣费。",
+        "auto_charge": true,
+        "auto_renew": false,
+        "manual_cancel_required": false,
+        "commercial_use_allowed": "YES"
+      },
+      "evidence_level": "A",
+      "resource_status": "ACTIVE",
+      "duplicate_of": null,
+      "merged_from": [],
+      "review_flags": [
+        "OVERAGE_PAYG_BILLING_RISK",
+        "HTTPS_NOT_COVERED_IN_FREE_QUOTA",
+        "CN_CDN_REQUIRES_ICP"
+      ],
+      "last_verified_date": "2026-12-06",
+      "publication_status": "PUBLISH_READY",
+      "superseded_by": null,
+      "supersedes": []
+    },
+    {
+      "resource_id": "OIDS-013",
+      "source_record_id": "CL-04",
+      "name": "腾讯云 EdgeOne 免费版套餐（不限量流量与请求边缘加速）",
+      "provider": "腾讯云（Tencent Cloud 中国站 & 国际站）",
+      "primary_category": "CLOUD_INFRA",
+      "secondary_category": "OBJECT_STORAGE_CDN",
+      "resource_type": "FREE",
+      "benefits": [
+        {
+          "type": "FREE",
+          "title": "腾讯云 EdgeOne 免费版安全加速",
+          "quota": "不限量安全加速流量与请求、200 子域名、基础 WAF",
+          "validity": "永久有效（限量内测期）"
+        }
+      ],
+      "official_website": "https://www.tencentcloud.com/",
+      "application_url": "https://www.tencentcloud.com/zh/document/product/1145/70405",
+      "source_links": [
+        {
+          "label": "腾讯云国际站官网",
+          "url": "https://www.tencentcloud.com/"
+        },
+        {
+          "label": "腾讯云 EdgeOne 免费版套餐官方文档",
+          "url": "https://www.tencentcloud.com/zh/document/product/1145/70405"
+        }
+      ],
+      "offer_summary": "面向初创开发者、个人博客与非营利项目的 0 元预付费永久免费扶持计划，提供不限量安全加速流量与请求、平台级 DDoS 防护与基础 WAF。",
+      "pricing_comparison": "¥0 预付费长期有效（正式商用版按月付费）。",
+      "quota_summary": "不限量安全加速流量与请求；上限 200 个子域名、20 条规则引擎、1 条速率限制、14 天日志查询（不含 HTTP/3 与图片即时处理）。",
+      "validity": "长期/永久有效（除非主动销毁或账号因其他产品欠费被联动隔离）。",
+      "eligibility": {
+        "required": [
+          "ALL"
+        ],
+        "optional": [
+          "DEVELOPER"
+        ],
+        "requires_student_status": false,
+        "requires_business_entity": false,
+        "audience": "个人兴趣开发者、MVP 阶段团队、公益/教育非营利项目。",
+        "criteria": "完成实名认证的腾讯云主账号；当前限量内测期需通过官方测速分享活动或 7 天有效兑换码解锁。"
+      },
+      "regions": [
+        "CN",
+        "HK",
+        "TW",
+        "GLOBAL"
+      ],
+      "region_notes": "全球（兑换码中外站通用，每账号限 1 次；接入中国大陆加速节点需域名具备 ICP 备案）",
+      "availability": {
+        "website_access": "AVAILABLE",
+        "registration": "AVAILABLE",
+        "application": "PARTIAL",
+        "actual_usage": "PARTIAL"
+      },
+      "application_process": "登录实名主账号 → 参与官方测速分享解锁或输入兑换码激活 → 在 EdgeOne 控制台接入自有域名。",
+      "usage_guide": "通过 NS 或 CNAME 接入站点并配置源站；严禁分发视频、大安装包或高比例图片等大文件业务，违者限流/封停。",
+      "risks": {
+        "risk_tags": [
+          "R0",
+          "R1",
+          "R5"
+        ],
+        "payment_binding_required": true,
+        "payment_binding_notes": "中国站个人实名无需信用卡；国际站按区域校验。",
+        "overage_handling": "基础加速流量与请求不限量，无超额扣费。",
+        "auto_charge": false,
+        "auto_renew": false,
+        "manual_cancel_required": false,
+        "commercial_use_allowed": "PARTIAL"
+      },
+      "evidence_level": "A",
+      "resource_status": "LIMITED",
+      "duplicate_of": null,
+      "merged_from": [],
+      "review_flags": [
+        "INVITE_OR_REDEEM_CODE_REQUIRED",
+        "NO_LARGE_MEDIA_FILES"
+      ],
+      "last_verified_date": "2026-12-06",
+      "publication_status": "DRAFT_ONLY",
+      "superseded_by": null,
+      "supersedes": []
+    },
+    {
+      "resource_id": "OIDS-014",
+      "source_record_id": "CL-05",
+      "name": "Cloudflare 永久免费全栈开发套件（Pages / Workers / D1 / KV / Tunnel）",
+      "provider": "Cloudflare, Inc.",
+      "primary_category": "CLOUD_INFRA",
+      "secondary_category": "FULLSTACK_HOSTING",
+      "resource_type": "FREE",
+      "benefits": [
+        {
+          "type": "FREE",
+          "title": "Cloudflare Pages 静态托管",
+          "quota": "无限静态流量与带宽、500 构建/月、100 项目",
+          "validity": "永久免费"
+        },
+        {
+          "type": "QUOTA",
+          "title": "Workers / D1 / KV 边缘全栈免费层",
+          "quota": "Workers 10万次/天 + D1 5GB SQLite + KV 1GB",
+          "validity": "永久按日重置"
+        }
+      ],
+      "official_website": "https://www.cloudflare.com/plans/developer-platform/",
+      "application_url": "https://developers.cloudflare.com/workers/platform/pricing/",
+      "source_links": [
+        {
+          "label": "Cloudflare 开发者平台定价页",
+          "url": "https://www.cloudflare.com/plans/developer-platform/"
+        },
+        {
+          "label": "Cloudflare Workers 定价与限额文档",
+          "url": "https://developers.cloudflare.com/workers/platform/pricing/"
+        }
+      ],
+      "offer_summary": "全球公认高价值免卡全栈云底座：一站式覆盖 DNS/全球 CDN、DDoS 防护、无限流量静态网站托管（Pages）、边缘函数（Workers）、Serverless SQLite 数据库（D1）、KV 存储及内网穿透（Tunnel），且允许商业项目使用。",
+      "pricing_comparison": "Free 套餐 $0/月（对比 Workers Paid $5/月起）。",
+      "quota_summary": "Pages 静态流量与请求无限、500 次构建/月、100 项目；Workers 100,000 次请求/天（10ms CPU）；D1 500 万读/天 + 10 万写/天 + 5GB 存储；KV 1GB 存储。",
+      "validity": "永久免费（每日请求按 UTC 00:00 重置）。",
+      "eligibility": {
+        "required": [
+          "ALL"
+        ],
+        "optional": [
+          "DEVELOPER",
+          "BUSINESS"
+        ],
+        "requires_student_status": false,
+        "requires_business_entity": false,
+        "audience": "全球个人开发者、独立站长、全栈工程师。",
+        "criteria": "仅需电子邮箱注册，无实名门槛。"
+      },
+      "regions": [
+        "GLOBAL"
+      ],
+      "region_notes": "全球开放（中国大陆可直接注册免备案使用，但节点在海外且 *.pages.dev / *.workers.dev 默认域名在大陆常受阻，需绑定自有域名）",
+      "availability": {
+        "website_access": "AVAILABLE",
+        "registration": "AVAILABLE",
+        "application": "AVAILABLE",
+        "actual_usage": "PARTIAL"
+      },
+      "application_process": "访问 dash.cloudflare.com/sign-up 邮箱注册 → 关联 Git 仓库部署 Pages 或创建 Workers/D1。",
+      "usage_guide": "推送代码自动 CI/CD 上线并绑定自定义域名；可与免费域名或自有域名无缝组合零成本建站。",
+      "risks": {
+        "risk_tags": [
+          "R0"
+        ],
+        "payment_binding_required": false,
+        "payment_binding_notes": "否（Pages / Workers / D1 / KV / DNS 均免卡；仅单独开通 R2 对象存储需绑海外卡或 PayPal 防滥用）",
+        "overage_handling": "未绑卡免费版超额后直接返回限流错误（HTTP Error 1027/1102）至次日重置，绝不扣费；已绑卡开通 R2 超出 10GB 则按量计费。",
+        "auto_charge": false,
+        "auto_renew": false,
+        "manual_cancel_required": false,
+        "commercial_use_allowed": "YES"
+      },
+      "evidence_level": "A",
+      "resource_status": "ACTIVE",
+      "duplicate_of": null,
+      "merged_from": [
+        "RAW-DV-05（开发者类别重复收录项：Cloudflare Workers & Pages 免费版）"
+      ],
+      "review_flags": [
+        "DUPLICATE_MERGED",
+        "CN_DEFAULT_DOMAIN_BLOCKED_NEED_CUSTOM_DOMAIN"
+      ],
+      "last_verified_date": "2026-12-06",
+      "publication_status": "PUBLISH_READY",
+      "superseded_by": null,
+      "supersedes": []
+    },
+    {
+      "resource_id": "OIDS-015",
+      "source_record_id": "CL-06",
+      "name": "Vercel Hobby 永久免费套餐（前端与全栈 Serverless 托管）",
+      "provider": "Vercel Inc.",
+      "primary_category": "CLOUD_INFRA",
+      "secondary_category": "FULLSTACK_HOSTING",
+      "resource_type": "FREE",
+      "benefits": [
+        {
+          "type": "FREE",
+          "title": "Vercel Hobby 全栈 Serverless 托管",
+          "quota": "100GB 流量/月 + 100 万次函数调用/月 + 200 项目",
+          "validity": "永久免费"
+        }
+      ],
+      "official_website": "https://vercel.com/",
+      "application_url": "https://vercel.com/docs/plans/hobby",
+      "source_links": [
+        {
+          "label": "Vercel 官网",
+          "url": "https://vercel.com/"
+        },
+        {
+          "label": "Vercel Hobby 套餐官方文档",
+          "url": "https://vercel.com/docs/plans/hobby"
+        }
+      ],
+      "offer_summary": "面向 Next.js / React / Vue / Astro / FastAPI 等框架的全自动 Git 部署与全球边缘托管平台，自带自动 HTTPS 与默认 DDoS 缓解（明确限非商业个人用途）。",
+      "pricing_comparison": "Hobby 套餐 $0/月（对比 Pro 套餐 $20/席位/月）。",
+      "quota_summary": "每月 100GB 出网流量、100 万次 CDN 请求、100 万次 Function 调用（单次最长 300s）、最多 200 个项目、每项目 50 个自定义域名、每日 100 次部署。",
+      "validity": "永久免费。",
+      "eligibility": {
+        "required": [
+          "ALL"
+        ],
+        "optional": [
+          "DEVELOPER"
+        ],
+        "requires_student_status": false,
+        "requires_business_entity": false,
+        "audience": "个人开发者、开源文档作者、个人作品集（严禁商业/盈利项目使用 Hobby）。",
+        "criteria": "使用 GitHub / GitLab / Bitbucket 或邮箱注册即可。"
+      },
+      "regions": [
+        "GLOBAL"
+      ],
+      "region_notes": "全球开放（中国大陆可注册，但默认 *.vercel.app 域名在大陆常受阻，必须绑定自有域名 CNAME）",
+      "availability": {
+        "website_access": "AVAILABLE",
+        "registration": "AVAILABLE",
+        "application": "AVAILABLE",
+        "actual_usage": "PARTIAL"
+      },
+      "application_process": "访问 vercel.com 使用 GitHub 登录 → 选择 Hobby 计划 → 导入 Git 仓库一键部署。",
+      "usage_guide": "每次 Push 自动构建，PR 自动生成预览链接；在 Settings → Domains 绑定自定义域名。",
+      "risks": {
+        "risk_tags": [
+          "R0",
+          "R5"
+        ],
+        "payment_binding_required": false,
+        "payment_binding_notes": "否",
+        "overage_handling": "Hobby 无账单周期，超额后相关功能自动暂停（多数指标 30 天后恢复），不会自动扣费。",
+        "auto_charge": false,
+        "auto_renew": false,
+        "manual_cancel_required": false,
+        "commercial_use_allowed": "NO"
+      },
+      "evidence_level": "A",
+      "resource_status": "ACTIVE",
+      "duplicate_of": null,
+      "merged_from": [],
+      "review_flags": [
+        "STRICTLY_NON_COMMERCIAL",
+        "CN_DEFAULT_DOMAIN_BLOCKED_NEED_CUSTOM_DOMAIN"
+      ],
+      "last_verified_date": "2026-12-06",
+      "publication_status": "PUBLISH_READY",
+      "superseded_by": null,
+      "supersedes": []
+    },
+    {
+      "resource_id": "OIDS-016",
+      "source_record_id": "CL-07",
+      "name": "Supabase Free Plan（托管 PostgreSQL 数据库与 BaaS）",
+      "provider": "Supabase, Inc.",
+      "primary_category": "CLOUD_INFRA",
+      "secondary_category": "MANAGED_DATABASE",
+      "resource_type": "FREE",
+      "benefits": [
+        {
+          "type": "FREE",
+          "title": "Supabase Free 托管 PostgreSQL 与 BaaS",
+          "quota": "2 活跃项目、500MB DB、50,000 MAU 认证、1GB 文件存储",
+          "validity": "永久免费（7天不活跃暂停）"
+        }
+      ],
+      "official_website": "https://supabase.com/pricing",
+      "application_url": "https://supabase.com/dashboard/sign-up",
+      "source_links": [
+        {
+          "label": "Supabase 定价官网",
+          "url": "https://supabase.com/pricing"
+        },
+        {
+          "label": "Supabase 免费注册入口",
+          "url": "https://supabase.com/dashboard/sign-up"
+        }
+      ],
+      "offer_summary": "完整托管 PostgreSQL 数据库、自动生成 REST/GraphQL API、用户身份认证系统（邮箱及多平台 OAuth）与对象文件存储，免信用卡永久免费层。",
+      "pricing_comparison": "Free Plan $0/月（对比 Pro Plan $25/月起）。",
+      "quota_summary": "每用户最多 2 个活跃免费项目；每项目 500MB 数据库配额（固定 2GB 磁盘，达 95% 转只读）、50,000 月活跃认证用户（MAU）、5GB 流量 + 5GB 缓存流量、1GB 文件存储。",
+      "validity": "永久免费（受 7 天不活跃自动暂停规则约束）。",
+      "eligibility": {
+        "required": [
+          "ALL"
+        ],
+        "optional": [
+          "DEVELOPER"
+        ],
+        "requires_student_status": false,
+        "requires_business_entity": false,
+        "audience": "独立开发者、个人全栈项目作者、黑客松及 MVP 验证者。",
+        "criteria": "使用邮箱或 GitHub 账号注册即可。"
+      },
+      "regions": [
+        "GLOBAL"
+      ],
+      "region_notes": "全球开放（可选新加坡/东京亚太节点；中国大陆直连存在较高延迟或偶发丢包）",
+      "availability": {
+        "website_access": "AVAILABLE",
+        "registration": "AVAILABLE",
+        "application": "AVAILABLE",
+        "actual_usage": "PARTIAL"
+      },
+      "application_process": "访问注册页授权 GitHub 登录 → 创建 Free Organization → 新建 Project 选择亚太节点获取连接串。",
+      "usage_guide": "通过 Supabase JS/Python SDK 或标准 PostgreSQL 连接串接入应用；注意连续 7 天无活跃请求项目将自动暂停（1 年内可一键恢复）。",
+      "risks": {
+        "risk_tags": [
+          "R0",
+          "R5"
+        ],
+        "payment_binding_required": false,
+        "payment_binding_notes": "否",
+        "overage_handling": "不会自动扣费；持续超额依公平使用政策返回 HTTP 402 限流，磁盘达 95% 自动转只读。",
+        "auto_charge": false,
+        "auto_renew": false,
+        "manual_cancel_required": false,
+        "commercial_use_allowed": "YES"
+      },
+      "evidence_level": "A",
+      "resource_status": "ACTIVE",
+      "duplicate_of": null,
+      "merged_from": [],
+      "review_flags": [
+        "AUTO_PAUSE_AFTER_7_DAYS_INACTIVITY"
+      ],
+      "last_verified_date": "2026-12-06",
+      "publication_status": "PUBLISH_READY",
+      "superseded_by": null,
+      "supersedes": []
+    },
+    {
+      "resource_id": "OIDS-017",
+      "source_record_id": "ED-01",
+      "name": "阿里云「云工开物」高校学生计划（300 元/年无门槛抵扣金）",
+      "provider": "阿里云（Alibaba Cloud 中国站）",
+      "primary_category": "EDUCATION",
+      "secondary_category": "STUDENT_CLOUD_CREDIT",
+      "resource_type": "EDU",
+      "benefits": [
+        {
+          "type": "CREDIT",
+          "title": "云工开物高校学生年度无门槛抵扣金",
+          "quota": "300 元/年无门槛抵扣券（覆盖部分国内公共云与百炼大模型）",
+          "validity": "领取起 1 年（每 12 个月可续领）"
+        }
+      ],
+      "official_website": "https://university.aliyun.com/",
+      "application_url": "https://www.aliyun.com/activity/ecs/campus-deal",
+      "source_links": [
+        {
+          "label": "阿里云高校计划官网",
+          "url": "https://university.aliyun.com/"
+        },
+        {
+          "label": "阿里云高校学生通用权益领取页",
+          "url": "https://www.aliyun.com/activity/ecs/campus-deal"
+        }
+      ],
+      "offer_summary": "通过高校学生认证后，每年免费领取 1 张 300 元无门槛优惠券/抵扣金（非现金），可分次抵扣国内公共云产品及阿里云百炼大模型推理、训练与 50 元高校 AI 通行证。",
+      "pricing_comparison": "¥0 领取 300 元等额抵扣金（不可叠加其他折扣）。",
+      "quota_summary": "每 12 个月 1 张 300 元无门槛券（每日限量先到先得，可拆分抵扣至余额为 0）。",
+      "validity": "单张券自领取日起 1 年有效；百炼专项活动当前标注周期至 2027-03-31。",
+      "eligibility": {
+        "required": [
+          "STUDENT"
+        ],
+        "optional": [
+          "DEVELOPER"
+        ],
+        "requires_student_status": true,
+        "requires_business_entity": false,
+        "audience": "中国高校在校生（专科/本科/硕士/博士/在职研），不限专业。",
+        "criteria": "完成阿里云个人实名认证及高校学籍身份认证，同人限领 1 个账号。"
+      },
+      "regions": [
+        "CN",
+        "HK",
+        "TW"
+      ],
+      "region_notes": "中国大陆及中国港澳台地区高校在校生（限阿里云中国站）",
+      "availability": {
+        "website_access": "AVAILABLE",
+        "registration": "AVAILABLE",
+        "application": "AVAILABLE",
+        "actual_usage": "AVAILABLE"
+      },
+      "application_process": "完成个人实名与高校学生认证 → 进入云工开物权益页点击领取 300 元抵扣金。",
+      "usage_guide": "下单选购适用公共云或百炼模型服务时自动/手动勾选抵扣（同品类通常限用券 1 次，退款不可复原用券资格）。",
+      "risks": {
+        "risk_tags": [
+          "R1",
+          "R4",
+          "R5"
+        ],
+        "payment_binding_required": false,
+        "payment_binding_notes": "否（领取免卡；仅超额消费需支付宝/网银支付）",
+        "overage_handling": "抵扣金用完或过期后按标准资费计费；若用于按量付费服务须及时停用避免欠费。",
+        "auto_charge": true,
+        "auto_renew": false,
+        "manual_cancel_required": false,
+        "commercial_use_allowed": "PARTIAL"
+      },
+      "evidence_level": "A",
+      "resource_status": "ACTIVE",
+      "duplicate_of": null,
+      "merged_from": [
+        "RAW-CL-02（云计算类别重复收录项：阿里云云工开物高校计划）"
+      ],
+      "review_flags": [
+        "DUPLICATE_MERGED",
+        "DAILY_QUOTA_LIMITED"
+      ],
+      "last_verified_date": "2026-12-06",
+      "publication_status": "PUBLISH_READY",
+      "superseded_by": null,
+      "supersedes": []
+    },
+    {
+      "resource_id": "OIDS-018",
+      "source_record_id": "ED-02",
+      "name": "Apple 创作坊（Apple Creator Studio）高校教育优惠订阅",
+      "provider": "Apple（苹果公司）",
+      "primary_category": "EDUCATION",
+      "secondary_category": "CREATIVE_SUITE_EDU",
+      "resource_type": "DISCOUNT",
+      "benefits": [
+        {
+          "type": "DISCOUNT",
+          "title": "Apple 创作坊教育优惠订阅（Final Cut Pro/Logic Pro/Pixelmator Pro 等）",
+          "quota": "¥18/月 或 ¥180/年（约 4.7 折，原价 ¥38/月）",
+          "validity": "持续有效直至取消或失格"
+        },
+        {
+          "type": "TRIAL",
+          "title": "新订阅免费试用",
+          "quota": "1 个月免费试用（购新设备 3 个月）",
+          "validity": "1–3 个月"
+        }
+      ],
+      "official_website": "https://www.apple.com.cn/cn-edu/store",
+      "application_url": "https://www.apple.com.cn/newsroom/2026/06/apple-creator-studio-gets-smarter-faster-and-more-connected/",
+      "source_links": [
+        {
+          "label": "Apple 中国教育商店官网",
+          "url": "https://www.apple.com.cn/cn-edu/store"
+        },
+        {
+          "label": "Apple 创作坊 2026 官方发布与订阅说明",
+          "url": "https://www.apple.com.cn/newsroom/2026/06/apple-creator-studio-gets-smarter-faster-and-more-connected/"
+        }
+      ],
+      "offer_summary": "以约 4.7 折教育价一站式订阅 Apple 全套专业创意套件：Mac/iPad 版 Final Cut Pro、Logic Pro、Pixelmator Pro、Motion、Compressor、MainStage 及 AI 增强版 Keynote/Pages/Numbers。",
+      "pricing_comparison": "标准价 ¥38/月或 ¥380/年（6 款软件单买总价 ¥4,478）；教育优惠价 ¥18/月或 ¥180/年；新订享 1 个月免费试用（购新 Mac/iPad 享 3 个月）。",
+      "quota_summary": "单人 Apple 账户跨兼容 Mac/iPad/iPhone 使用（教育版不支持家人共享）。",
+      "validity": "按月/按年订阅有效，直至取消或丧失教育资格（官方注明限时优惠可能调整）。",
+      "eligibility": {
+        "required": [
+          "STUDENT"
+        ],
+        "optional": [
+          "CREATOR"
+        ],
+        "requires_student_status": true,
+        "requires_business_entity": false,
+        "audience": "高校在校学生与教职员工（极大惠及传媒、影视、设计、音乐及文商科汇报）。",
+        "criteria": "符合条件的高校学生或教职员工并通过官方教育资格验证。"
+      },
+      "regions": [
+        "CN",
+        "HK",
+        "TW",
+        "GLOBAL"
+      ],
+      "region_notes": "中国大陆（上述人民币定价）及全球支持地区",
+      "availability": {
+        "website_access": "AVAILABLE",
+        "registration": "AVAILABLE",
+        "application": "AVAILABLE",
+        "actual_usage": "AVAILABLE"
+      },
+      "application_process": "在兼容设备的 App Store 搜索 Apple Creator Studio 教育订阅 → 完成高校身份验证 → 确认订阅。",
+      "usage_guide": "在 App Store 直接下载套装内各款专业应用，登录同一 Apple 账户即解锁全部功能。",
+      "risks": {
+        "risk_tags": [
+          "R1",
+          "R2",
+          "R3",
+          "R5"
+        ],
+        "payment_binding_required": true,
+        "payment_binding_notes": "是（需 Apple 账户绑定支付宝、微信支付或银行卡）",
+        "overage_handling": "试用期满按教育价 ¥18/月或 ¥180/年扣费；取消后专业付费功能停用，基础办公三件套仍可免费使用。",
+        "auto_charge": true,
+        "auto_renew": true,
+        "manual_cancel_required": true,
+        "commercial_use_allowed": "YES"
+      },
+      "evidence_level": "A",
+      "resource_status": "ACTIVE",
+      "duplicate_of": null,
+      "merged_from": [],
+      "review_flags": [
+        "AUTO_RENEWAL_RISK"
+      ],
+      "last_verified_date": "2026-12-06",
+      "publication_status": "PUBLISH_READY",
+      "superseded_by": null,
+      "supersedes": []
+    },
+    {
+      "resource_id": "OIDS-019",
+      "source_record_id": "ED-03",
+      "name": "Apple Music 学生订阅方案（含 Apple Music 古典乐）",
+      "provider": "Apple（苹果公司）",
+      "primary_category": "DIGITAL_ASSETS",
+      "secondary_category": "STREAMING_AUDIO_EDU",
+      "resource_type": "DISCOUNT",
+      "benefits": [
+        {
+          "type": "DISCOUNT",
+          "title": "Apple Music 学生订阅（含 Apple Music 古典乐）",
+          "quota": "中国大陆 ¥7/月（原价 ¥12/月，约 5.8 折）",
+          "validity": "最长 48 个月（按年复审）"
+        },
+        {
+          "type": "TRIAL",
+          "title": "新用户免费试听",
+          "quota": "1 个月免费",
+          "validity": "1 个月"
+        }
+      ],
+      "official_website": "https://www.apple.com.cn/apple-music/",
+      "application_url": "https://support.apple.com/zh-cn/106008",
+      "source_links": [
+        {
+          "label": "Apple Music 中国官网",
+          "url": "https://www.apple.com.cn/apple-music/"
+        },
+        {
+          "label": "Apple Music 学生订阅官方指引",
+          "url": "https://support.apple.com/zh-cn/106008"
+        }
+      ],
+      "offer_summary": "5.8 折畅听数千万首无广告曲目、空间音频与无损音质、离线下载，并免费附带 Apple Music 古典乐 App（部分海外地区另限时附赠 Apple TV+）。",
+      "pricing_comparison": "中国大陆个人原价 ¥12/月，学生优惠价 ¥7/月；新用户首月免费试听。",
+      "quota_summary": "单人全平台跨设备（iOS/Android/macOS/Windows/网页）使用，不含家人共享。",
+      "validity": "最长 48 个月（4 年），每年须重新验证一次在读身份。",
+      "eligibility": {
+        "required": [
+          "STUDENT"
+        ],
+        "optional": [],
+        "requires_student_status": true,
+        "requires_business_entity": false,
+        "audience": "高等教育在读学生（大专/本科/研究生），不限专业。",
+        "criteria": "高校在读生，通过支付宝学生验证、UNiDAYS 或 SheerID 核验。"
+      },
+      "regions": [
+        "CN",
+        "HK",
+        "TW",
+        "GLOBAL"
+      ],
+      "region_notes": "中国大陆及全球支持国家/地区",
+      "availability": {
+        "website_access": "AVAILABLE",
+        "registration": "AVAILABLE",
+        "application": "AVAILABLE",
+        "actual_usage": "AVAILABLE"
+      },
+      "application_process": "打开 Apple Music 选择“学生”方案 → 通过支付宝/UNiDAYS/SheerID 验证在读身份 → 确认订阅。",
+      "usage_guide": "验证通过即刻生效，跨端登录同一 Apple 账户即可畅听与使用古典乐 App。",
+      "risks": {
+        "risk_tags": [
+          "R1",
+          "R2",
+          "R3",
+          "R5"
+        ],
+        "payment_binding_required": true,
+        "payment_binding_notes": "是（Apple 账户需绑定支付宝、微信支付或银行卡）",
+        "overage_handling": "首月免费结束按 ¥7/月扣费；满 48 个月或未完成年度复审自动转为个人原价 ¥12/月。",
+        "auto_charge": true,
+        "auto_renew": true,
+        "manual_cancel_required": true,
+        "commercial_use_allowed": "NO"
+      },
+      "evidence_level": "A",
+      "resource_status": "ACTIVE",
+      "duplicate_of": null,
+      "merged_from": [],
+      "review_flags": [
+        "AUTO_RENEWAL_TO_FULL_PRICE_AFTER_48M"
+      ],
+      "last_verified_date": "2026-12-06",
+      "publication_status": "PUBLISH_READY",
+      "superseded_by": null,
+      "supersedes": []
+    },
+    {
+      "resource_id": "OIDS-020",
+      "source_record_id": "ED-04",
+      "name": "Notion Education Plan（Notion 个人教育免费版）",
+      "provider": "Notion Labs, Inc.",
+      "primary_category": "EDUCATION",
+      "secondary_category": "PRODUCTIVITY_EDU",
+      "resource_type": "EDU",
+      "benefits": [
+        {
+          "type": "EDU",
+          "title": "Notion 个人教育免费版",
+          "quota": "10GB 存储、100 访客、30 天历史回溯",
+          "validity": "在校按年邮箱复核"
+        }
+      ],
+      "official_website": "https://www.notion.com/product/notion-for-education",
+      "application_url": "https://www.notion.com/help/notion-for-education",
+      "source_links": [
+        {
+          "label": "Notion 教育版官网",
+          "url": "https://www.notion.com/product/notion-for-education"
+        },
+        {
+          "label": "Notion 教育版官方申请指南",
+          "url": "https://www.notion.com/help/notion-for-education"
+        }
+      ],
+      "offer_summary": "免费升级单人教育工作区：无限页面与块、10GB 文件上传存储（普通免费版仅 512MB）、30 天页面历史回溯、最多 100 位外部访客协作及自定义个人站点发布；认证高校社团可另申多成员免费版。",
+      "pricing_comparison": "对比付费 Plus 版 $10/月（年付），教育版 $0 免费。",
+      "quota_summary": "1 个单人工作区、10GB 存储、100 名访客、30 天历史（不含无限 Notion AI）；每个教育邮箱终身限领 1 次。",
+      "validity": "无总年限上限，每年通过教育邮箱复核一次即可续用。",
+      "eligibility": {
+        "required": [
+          "STUDENT"
+        ],
+        "optional": [
+          "ALL"
+        ],
+        "requires_student_status": true,
+        "requires_business_entity": false,
+        "audience": "高校在校学生与教师（不含 K-12），尤其适合文科、商科、法学、设计等非理工专业。",
+        "criteria": "必须将 WHED 收录高校签发的校园邮箱设为 Notion 主邮箱（不接受学生证替代）。"
+      },
+      "regions": [
+        "CN",
+        "HK",
+        "TW",
+        "GLOBAL"
+      ],
+      "region_notes": "全球（含中国大陆所有被 WHED 收录且提供 .edu.cn 邮箱的高校）",
+      "availability": {
+        "website_access": "AVAILABLE",
+        "registration": "AVAILABLE",
+        "application": "AVAILABLE",
+        "actual_usage": "AVAILABLE"
+      },
+      "application_process": "用校园邮箱注册（或修改主邮箱）并保持单人 Free 工作区 → 桌面/网页端 Settings → Upgrade plan → 点击 Get free education plan。",
+      "usage_guide": "立即生效并全端同步，可在 Marketplace 筛选 School 套用课程、论文与求职模板。",
+      "risks": {
+        "risk_tags": [
+          "R0",
+          "R1",
+          "R5"
+        ],
+        "payment_binding_required": false,
+        "payment_binding_notes": "否",
+        "overage_handling": "毕业邮箱失效无法复核后自动降级为 Free Plan（存储限额回到 512MB，原有超额文件保留可看可下，仅暂停新上传）。",
+        "auto_charge": false,
+        "auto_renew": false,
+        "manual_cancel_required": false,
+        "commercial_use_allowed": "PARTIAL"
+      },
+      "evidence_level": "A",
+      "resource_status": "ACTIVE",
+      "duplicate_of": null,
+      "merged_from": [],
+      "review_flags": [
+        "REQUIRES_WHED_EDU_EMAIL_ONLY"
+      ],
+      "last_verified_date": "2026-12-06",
+      "publication_status": "PUBLISH_READY",
+      "superseded_by": null,
+      "supersedes": []
+    },
+    {
+      "resource_id": "OIDS-021",
+      "source_record_id": "ED-05",
+      "name": "Figma for Education（Figma 教育专业版免费计划）",
+      "provider": "Figma, Inc.",
+      "primary_category": "EDUCATION",
+      "secondary_category": "DESIGN_PROTOTYPING_EDU",
+      "resource_type": "EDU",
+      "benefits": [
+        {
+          "type": "EDU",
+          "title": "Figma Professional 教育专业版",
+          "quota": "无限设计文件与团队协作 + 1 个发布站点",
+          "validity": "每次 1 年（在校续期）"
+        },
+        {
+          "type": "QUOTA",
+          "title": "高校学生每月 AI 积分",
+          "quota": "3,000 AI 积分/月（含 Figma Make）",
+          "validity": "按月重置"
+        }
+      ],
+      "official_website": "https://help.figma.com/hc/en-us/articles/360041061214-Figma-for-Education-eligibility-application-and-verification",
+      "application_url": "https://www.figma.com/education/apply",
+      "source_links": [
+        {
+          "label": "Figma 教育资格官方文档",
+          "url": "https://help.figma.com/hc/en-us/articles/360041061214-Figma-for-Education-eligibility-application-and-verification"
+        },
+        {
+          "label": "Figma 教育版官方申请入口",
+          "url": "https://www.figma.com/education/apply"
+        }
+      ],
+      "offer_summary": "免费获得 Figma Professional 专业版全套工具（Figma Design、FigJam、Figma Slides、Dev Mode），高校学生额外享有每月 3,000 AI 积分（含 Figma Make）及发布 1 个 Figma Sites 网页权限。",
+      "pricing_comparison": "教育版 $0 免费（替代付费 Professional 团队席位）。",
+      "quota_summary": "无限设计文件与教育团队协作（编辑者均须 7 天内完成认证）；每人每月 3,000 AI 积分（月重置）；1 个发布站点。",
+      "validity": "每次认证有效期 1 年（教师 2 年），在校期间可按年重审续期。",
+      "eligibility": {
+        "required": [
+          "STUDENT"
+        ],
+        "optional": [
+          "CREATOR",
+          "DEVELOPER"
+        ],
+        "requires_student_status": true,
+        "requires_business_entity": false,
+        "audience": "高校在校学生与获批训练营学员（设计、传媒、产品、商科汇报及计算机通用）。",
+        "criteria": "使用学校域名邮箱注册并通过 SheerID 核验（必要时传在读证明，勿传课表）。"
+      },
+      "regions": [
+        "CN",
+        "HK",
+        "TW",
+        "GLOBAL"
+      ],
+      "region_notes": "全球多数地区（支持 SheerID 覆盖的中国大陆、港澳台及海外高校；认证提交时切勿开启 VPN）",
+      "availability": {
+        "website_access": "AVAILABLE",
+        "registration": "AVAILABLE",
+        "application": "AVAILABLE",
+        "actual_usage": "AVAILABLE"
+      },
+      "application_process": "校园邮箱注册 Figma → 访问 figma.com/education/apply 选 Higher Ed → 完成 SheerID 表单 → 升级或新建 Education 团队。",
+      "usage_guide": "在网页或客户端进入 Education 团队即可使用无限制专业功能与 AI 工具（注意修改绑定邮箱会撤销资格）。",
+      "risks": {
+        "risk_tags": [
+          "R0",
+          "R1",
+          "R5"
+        ],
+        "payment_binding_required": false,
+        "payment_binding_notes": "否",
+        "overage_handling": "AI 积分用完暂停至下月重置；到期未续期自动降级 Starter 免费版（超 3 个文件团队转只读，可导出解锁）。",
+        "auto_charge": false,
+        "auto_renew": false,
+        "manual_cancel_required": false,
+        "commercial_use_allowed": "NO"
+      },
+      "evidence_level": "A",
+      "resource_status": "ACTIVE",
+      "duplicate_of": null,
+      "merged_from": [],
+      "review_flags": [
+        "SHEERID_NO_VPN_DURING_VERIFY"
+      ],
+      "last_verified_date": "2026-12-06",
+      "publication_status": "PUBLISH_READY",
+      "superseded_by": null,
+      "supersedes": []
+    },
+    {
+      "resource_id": "OIDS-022",
+      "source_record_id": "ED-06",
+      "name": "Autodesk Education Plan（Autodesk 教育版正版软件许可）",
+      "provider": "Autodesk, Inc.（欧特克）",
+      "primary_category": "EDUCATION",
+      "secondary_category": "ENGINEERING_CAD_EDU",
+      "resource_type": "EDU",
+      "benefits": [
+        {
+          "type": "EDU",
+          "title": "Autodesk 教育社区全系正版软件",
+          "quota": "AutoCAD/Revit/Maya/3ds Max/Fusion 等单用户正版",
+          "validity": "每次 1 年（在校无限续展）"
+        }
+      ],
+      "official_website": "https://www.autodesk.com.cn/education/home",
+      "application_url": "https://www.autodesk.com.cn/education/edu-software/overview",
+      "source_links": [
+        {
+          "label": "Autodesk 中国教育官网",
+          "url": "https://www.autodesk.com.cn/education/home"
+        },
+        {
+          "label": "Autodesk 教育软件总览与申请入口",
+          "url": "https://www.autodesk.com.cn/education/edu-software/overview"
+        }
+      ],
+      "offer_summary": "免费获取 Autodesk 教育社区全系专业正版软件 1 年单用户许可：AutoCAD、Revit、3ds Max、Maya、Fusion、Inventor、Civil 3D、Arnold、MotionBuilder、Flow Studio 等。",
+      "pricing_comparison": "教育学习用途 ¥0 免费（商业正版单款年费数千至上万元）。",
+      "quota_summary": "全套教育社区适用软件正版下载与激活，严禁商业或营利使用。",
+      "validity": "每次 1 年，到期前 30 天可点击横幅“续展”，在校期间可按年无限次免费续展。",
+      "eligibility": {
+        "required": [
+          "STUDENT"
+        ],
+        "optional": [
+          "CREATOR"
+        ],
+        "requires_student_status": true,
+        "requires_business_entity": false,
+        "audience": "经认证大学、学院、高职及中学在校师生（建筑、环艺、工业设计、动画、机械、土木等核心刚需）。",
+        "criteria": "合格教育机构在读生（不含商业培训班），通过 SheerID 上传含全名、校名与当期日期的学生证/在读证明/学费单审核。"
+      },
+      "regions": [
+        "CN",
+        "HK",
+        "TW",
+        "GLOBAL"
+      ],
+      "region_notes": "中国大陆（完整中文官网与支持）及全球多数地区",
+      "availability": {
+        "website_access": "AVAILABLE",
+        "registration": "AVAILABLE",
+        "application": "AVAILABLE",
+        "actual_usage": "AVAILABLE"
+      },
+      "application_process": "登录中文教育页选软件与“学生”方案 → 填写校籍信息 → 14 天内上传 SheerID 证明文件 → 审核通过解锁全站下载。",
+      "usage_guide": "回到教育产品页下载对应操作系统版本，启动软件登录认证账号在线激活。",
+      "risks": {
+        "risk_tags": [
+          "R0",
+          "R1",
+          "R5"
+        ],
+        "payment_binding_required": false,
+        "payment_binding_notes": "否",
+        "overage_handling": "到期未续展或毕业后教育许可自动失效，如需商用须另购商业订阅。",
+        "auto_charge": false,
+        "auto_renew": false,
+        "manual_cancel_required": false,
+        "commercial_use_allowed": "NO"
+      },
+      "evidence_level": "A",
+      "resource_status": "ACTIVE",
+      "duplicate_of": null,
+      "merged_from": [],
+      "review_flags": [
+        "STRICTLY_NON_COMMERCIAL"
+      ],
+      "last_verified_date": "2026-12-06",
+      "publication_status": "PUBLISH_READY",
+      "superseded_by": null,
+      "supersedes": []
+    },
+    {
+      "resource_id": "OIDS-023",
+      "source_record_id": "ED-07",
+      "name": "JetBrains Student Pack（全家桶专业 IDE + AI Pro 试用）",
+      "provider": "JetBrains s.r.o.",
+      "primary_category": "EDUCATION",
+      "secondary_category": "DEV_IDE_PACK_EDU",
+      "resource_type": "EDU",
+      "benefits": [
+        {
+          "type": "EDU",
+          "title": "JetBrains 全家桶专业 IDE 教育授权",
+          "quota": "IntelliJ IDEA/PyCharm/CLion/WebStorm 等 10+ 款",
+          "validity": "每次 1 年（在校续期）"
+        },
+        {
+          "type": "TRIAL",
+          "title": "JetBrains AI Pro 试用",
+          "quota": "随学生包附带试用",
+          "validity": "随教育授权周期"
+        }
+      ],
+      "official_website": "https://www.jetbrains.com/zh-cn/academy/student-pack/",
+      "application_url": "https://www.jetbrains.com/shop/eform/students",
+      "source_links": [
+        {
+          "label": "JetBrains 学生开发包中文官网",
+          "url": "https://www.jetbrains.com/zh-cn/academy/student-pack/"
+        },
+        {
+          "label": "JetBrains 学生授权申请表",
+          "url": "https://www.jetbrains.com/shop/eform/students"
+        }
+      ],
+      "offer_summary": "免费解锁完整版 JetBrains 全家桶专业 IDE（IntelliJ IDEA、PyCharm、CLion、WebStorm、DataGrip、GoLand、Rider、RustRover 等 10+ 款）、JetBrains Academy 课程及 JetBrains AI Pro 试用。",
+      "pricing_comparison": "个人商业版 All Products Pack 约 $289/首年；学生教育授权 $0 免费。",
+      "quota_summary": "单人全套专业版 IDE 授权，限学习、教学与非商业项目使用。",
+      "validity": "每次 1 年，在校期间到期前登录账户中心一键免费续期。",
+      "eligibility": {
+        "required": [
+          "STUDENT"
+        ],
+        "optional": [
+          "DEVELOPER"
+        ],
+        "requires_student_status": true,
+        "requires_business_entity": false,
+        "audience": "高校在校学生（专/本/硕/博）与教师。",
+        "criteria": "四选一认证：① .edu.cn/.edu 邮箱；② 中国大陆学信网含在线验证码的学籍验证报告 PDF（人工审 1–2 周）；③ ISIC 国际学生证；④ 已认证 GitHub 学生包。"
+      },
+      "regions": [
+        "CN",
+        "HK",
+        "TW",
+        "GLOBAL"
+      ],
+      "region_notes": "中国大陆（设中文账户中心 account.jetbrains.com.cn 并专门支持学信网报告人工审核）及全球",
+      "availability": {
+        "website_access": "AVAILABLE",
+        "registration": "AVAILABLE",
+        "application": "AVAILABLE",
+        "actual_usage": "AVAILABLE"
+      },
+      "application_process": "访问申请表选认证方式提交 → 通过后点邮件确认链接绑定 JetBrains Account → 下载 Toolbox 登录激活。",
+      "usage_guide": "在任意 JetBrains 专业版 IDE 内登录已绑定账号联网激活即可。",
+      "risks": {
+        "risk_tags": [
+          "R0",
+          "R1",
+          "R5"
+        ],
+        "payment_binding_required": false,
+        "payment_binding_notes": "否",
+        "overage_handling": "毕业或到期未续期后专业授权失效，可改用免费社区版或享毕业生折扣转个人订阅。",
+        "auto_charge": false,
+        "auto_renew": false,
+        "manual_cancel_required": false,
+        "commercial_use_allowed": "NO"
+      },
+      "evidence_level": "A",
+      "resource_status": "ACTIVE",
+      "duplicate_of": null,
+      "merged_from": [],
+      "review_flags": [
+        "STRICTLY_NON_COMMERCIAL"
+      ],
+      "last_verified_date": "2026-12-06",
+      "publication_status": "PUBLISH_READY",
+      "superseded_by": null,
+      "supersedes": []
+    },
+    {
+      "resource_id": "OIDS-024",
+      "source_record_id": "ED-08",
+      "name": "GitHub Student Developer Pack（GitHub 学生开发者包）",
+      "provider": "GitHub, Inc.（Microsoft 旗下）",
+      "primary_category": "EDUCATION",
+      "secondary_category": "DEV_IDE_PACK_EDU",
+      "resource_type": "EDU",
+      "benefits": [
+        {
+          "type": "EDU",
+          "title": "GitHub Pro + Copilot Student 免费权限",
+          "quota": "无限代码补全 + AI Credits + Codespaces",
+          "validity": "在校定期复审"
+        },
+        {
+          "type": "COMMUNITY",
+          "title": "70+ 合作厂商学生权益合集",
+          "quota": "涵盖域名、云额度、开发与学习工具",
+          "validity": "依各合作方规定"
+        }
+      ],
+      "official_website": "https://github.com/education/students",
+      "application_url": "https://education.github.com/pack",
+      "source_links": [
+        {
+          "label": "GitHub Education 学生官网",
+          "url": "https://github.com/education/students"
+        },
+        {
+          "label": "GitHub Student Developer Pack 官方入口",
+          "url": "https://education.github.com/pack"
+        }
+      ],
+      "offer_summary": "一站式打包 GitHub Pro 账户、GitHub Copilot Student 免费权限（无限代码补全 + AI Credits）、Codespaces 额度，以及 70+ 家合作伙伴免费学生权益（涵盖 JetBrains、域名、云服务、学习平台等）。",
+      "pricing_comparison": "$0 免费（单 GitHub Pro + Copilot Pro 商业原价即 $14/月，叠加合作权益总值数千美元）。",
+      "quota_summary": "个人 GitHub Pro + Copilot Student 无限补全 + 70+ 合作方按各自规则提供的免费期/抵扣金。",
+      "validity": "在校期间有效，GitHub 定期要求重新验证学生身份。",
+      "eligibility": {
+        "required": [
+          "STUDENT"
+        ],
+        "optional": [
+          "DEVELOPER"
+        ],
+        "requires_student_status": true,
+        "requires_business_entity": false,
+        "audience": "年满 13 周岁、在读学位/文凭课程的全球学生（含计算机、数字媒体及个人建站用户）。",
+        "criteria": "年满 13 岁在读学生，添加学校邮箱或上传带清晰日期的在读证明/学生证通过审核。"
+      },
+      "regions": [
+        "CN",
+        "HK",
+        "TW",
+        "GLOBAL"
+      ],
+      "region_notes": "全球（含中国大陆；申请审核依赖 GitHub 定位/校园邮箱/学信网翻译件或带日期学生证，访问需稳定网络）",
+      "availability": {
+        "website_access": "PARTIAL",
+        "registration": "AVAILABLE",
+        "application": "PARTIAL",
+        "actual_usage": "PARTIAL"
+      },
+      "application_process": "在 GitHub Settings → Emails 添加校园邮箱（保留个人邮箱为主邮箱）→ 访问 education.github.com/pack 发起认证申请 → 获批后按需逐项激活合作权益。",
+      "usage_guide": "GitHub Pro 与 Copilot 自动生效；限时类合作权益建议真正使用时再点击激活以免空耗期限。",
+      "risks": {
+        "risk_tags": [
+          "R0",
+          "R1",
+          "R5"
+        ],
+        "payment_binding_required": false,
+        "payment_binding_notes": "否（领取 GitHub 学生包免卡；个别第三方合作权益激活时视合作方政策而定）",
+        "overage_handling": "毕业或未复审后自动恢复 GitHub Free、停用 Copilot Student，合作方权益停止续期（创业者毕业后可衔接 GitHub for Startups）。",
+        "auto_charge": false,
+        "auto_renew": false,
+        "manual_cancel_required": false,
+        "commercial_use_allowed": "PARTIAL"
+      },
+      "evidence_level": "A",
+      "resource_status": "ACTIVE",
+      "duplicate_of": null,
+      "merged_from": [],
+      "review_flags": [
+        "THIRD_PARTY_OFFERS_MAY_REQUIRE_CARD"
+      ],
+      "last_verified_date": "2026-12-06",
+      "publication_status": "PUBLISH_READY",
+      "superseded_by": null,
+      "supersedes": []
+    },
+    {
+      "resource_id": "OIDS-025",
+      "source_record_id": "ED-09",
+      "name": "Microsoft Azure for Students（$100 美元/年免信用卡云与 AI 额度）",
+      "provider": "Microsoft（微软）",
+      "primary_category": "EDUCATION",
+      "secondary_category": "STUDENT_CLOUD_CREDIT",
+      "resource_type": "CREDIT",
+      "benefits": [
+        {
+          "type": "CREDIT",
+          "title": "Azure for Students 免卡云抵扣金",
+          "quota": "$100 USD/年（含 Azure OpenAI 接入）",
+          "validity": "12 个月（在校按年续领）"
+        },
+        {
+          "type": "FREE",
+          "title": "20+ 热门 12 个月免费服务 + 65+ 永久免费服务",
+          "quota": "按月发放免费云用量",
+          "validity": "12 个月 / 永久"
+        }
+      ],
+      "official_website": "https://azure.microsoft.com/en-us/free/students",
+      "application_url": "https://azure.microsoft.com/en-us/free/students",
+      "source_links": [
+        {
+          "label": "Azure for Students 官方页面",
+          "url": "https://azure.microsoft.com/en-us/free/students"
+        }
+      ],
+      "offer_summary": "完全无需信用卡的全球顶级学生云福利：提供 $100 美元 Azure 抵扣金（12 个月有效，在校可按年续领）、20+ 热门服务 12 个月免费额度、65+ 永久免费服务及 Azure OpenAI 服务接入。",
+      "pricing_comparison": "$0 免费领取 $100 美元等额抵扣金。",
+      "quota_summary": "$100 USD/年抵扣金 + 20+ 热门云服务 12 个月免费用量 + 65+ 永久免费服务。",
+      "validity": "12 个月有效；只要仍在校，到期可按年重新验证续领。",
+      "eligibility": {
+        "required": [
+          "STUDENT"
+        ],
+        "optional": [
+          "DEVELOPER"
+        ],
+        "requires_student_status": true,
+        "requires_business_entity": false,
+        "audience": "全日制高校在读学生（计算机、数据科学、经管统计、AI 实验等）。",
+        "criteria": "全日制大学在读生（18 岁及以上；13–17 岁可领 Azure for Students Starter），需验证学校邮箱。"
+      },
+      "regions": [
+        "GLOBAL",
+        "HK",
+        "TW",
+        "REGION_LIMITED"
+      ],
+      "region_notes": "全球支持 Azure 的国家/地区高校（使用被微软认证的高校教育邮箱或通过 GitHub 学生包验证；中国大陆部分高校 .edu.cn 邮箱支持，访问国际版 Azure 需跨境网络）",
+      "availability": {
+        "website_access": "PARTIAL",
+        "registration": "PARTIAL",
+        "application": "PARTIAL",
+        "actual_usage": "PARTIAL"
+      },
+      "application_process": "访问 azure.microsoft.com/en-us/free/students → 登录个人微软账号 → 使用学校教育邮箱完成学术验证 → 即刻激活 $100 额度。",
+      "usage_guide": "在 Azure Portal 部署虚拟机、数据库或申请调用 Azure OpenAI 模型，消费自动从 $100 抵扣金中扣除。",
+      "risks": {
+        "risk_tags": [
+          "R0",
+          "R1",
+          "R5"
+        ],
+        "payment_binding_required": false,
+        "payment_binding_notes": "否（官方核心亮点：No credit card required）",
+        "overage_handling": "$100 额度耗尽或 12 个月到期后，订阅自动禁用停服，未主动升级 Pay-As-You-Go 并绑卡前绝不扣费。",
+        "auto_charge": false,
+        "auto_renew": false,
+        "manual_cancel_required": false,
+        "commercial_use_allowed": "PARTIAL"
+      },
+      "evidence_level": "A",
+      "resource_status": "ACTIVE",
+      "duplicate_of": null,
+      "merged_from": [],
+      "review_flags": [
+        "CN_EDU_EMAIL_PARTIAL_SUPPORT"
+      ],
+      "last_verified_date": "2026-12-06",
+      "publication_status": "PUBLISH_READY",
+      "superseded_by": null,
+      "supersedes": []
+    },
+    {
+      "resource_id": "OIDS-026",
+      "source_record_id": "DV-01",
+      "name": "腾讯云原生构建（CNB）社区版",
+      "provider": "腾讯 / 腾讯云（CNB）",
+      "primary_category": "CLOUD_INFRA",
+      "secondary_category": "CODE_HOSTING_CICD",
+      "resource_type": "QUOTA",
+      "benefits": [
+        {
+          "type": "QUOTA",
+          "title": "CNB 社区版代码托管与云原生开发",
+          "quota": "100GiB 仓库 + 100GiB 对象存储 + 160 核时构建 + 1,600 核时云开发 + 500 AI Credits/月",
+          "validity": "长期按月重置"
+        }
+      ],
+      "official_website": "https://cnb.cool",
+      "application_url": "https://docs.cnb.cool/zh/pricing.html",
+      "source_links": [
+        {
+          "label": "CNB 官网",
+          "url": "https://cnb.cool"
+        },
+        {
+          "label": "CNB 官方定价与免费额度文档",
+          "url": "https://docs.cnb.cool/zh/pricing.html"
+        }
+      ],
+      "offer_summary": "面向国内个人开发者的超高额度云原生开发平台：Git 代码托管、制品库/LFS、声明式 .cnb.yml CI/CD 流水线、最高 64 核 128G 云端开发环境及内置 AI 评审/CodeBuddy。",
+      "pricing_comparison": "社区版免费额度内 ¥0（超额按量：存储 ¥1/GiB/月、构建/开发 CPU ¥0.125/核时、AI Credits ¥0.05/个）。",
+      "quota_summary": "每顶级组织：100 GiB 仓库存储 + 100 GiB 对象存储 + 160 核时/月构建 CPU + 1,600 核时/月云开发 CPU（折合 8C16G 200 小时/月）+ 500 AI Credits/月。",
+      "validity": "长期有效（计算与 AI 免费额度按自然月重置，不结转）。",
+      "eligibility": {
+        "required": [
+          "ALL"
+        ],
+        "optional": [
+          "DEVELOPER"
+        ],
+        "requires_student_status": false,
+        "requires_business_entity": false,
+        "audience": "中国大陆个人开发者、独立开发者、开源维护者与小团队。",
+        "criteria": "微信扫码注册并完成个人实名认证即可创建顶级组织。"
+      },
+      "regions": [
+        "CN"
+      ],
+      "region_notes": "中国大陆直连",
+      "availability": {
+        "website_access": "AVAILABLE",
+        "registration": "AVAILABLE",
+        "application": "AVAILABLE",
+        "actual_usage": "AVAILABLE"
+      },
+      "application_process": "访问 cnb.cool 微信登录 → 完成个人实名认证 → 创建顶级组织和代码仓库，免费配额自动生效。",
+      "usage_guide": "Git 推送代码，通过根目录 .cnb.yml 启动云原生构建或一键打开云端开发环境。",
+      "risks": {
+        "risk_tags": [
+          "R0",
+          "R1"
+        ],
+        "payment_binding_required": false,
+        "payment_binding_notes": "否（仅主动扩容需绑定腾讯云预算账户）",
+        "overage_handling": "未绑预算账户时实行“超额停用保护”，每 5 分钟预冻结检查，额度不足即终止任务不产生账单。",
+        "auto_charge": false,
+        "auto_renew": false,
+        "manual_cancel_required": false,
+        "commercial_use_allowed": "YES"
+      },
+      "evidence_level": "A",
+      "resource_status": "ACTIVE",
+      "duplicate_of": null,
+      "merged_from": [],
+      "review_flags": [],
+      "last_verified_date": "2026-12-06",
+      "publication_status": "PUBLISH_READY",
+      "superseded_by": null,
+      "supersedes": []
+    },
+    {
+      "resource_id": "OIDS-027",
+      "source_record_id": "DV-02",
+      "name": "达芬奇 DaVinci Resolve 免费版（v21）",
+      "provider": "Blackmagic Design",
+      "primary_category": "SOFTWARE_CREATIVE",
+      "secondary_category": "VIDEO_EDITING",
+      "resource_type": "FREE",
+      "benefits": [
+        {
+          "type": "FREE",
+          "title": "DaVinci Resolve v21 免费版",
+          "quota": "最高 4K 60fps 无水印可商用导出",
+          "validity": "永久免费"
+        }
+      ],
+      "official_website": "https://www.blackmagicdesign.com/cn/products/davinciresolve",
+      "application_url": "https://www.blackmagicdesign.com/event/davinciresolvedownload",
+      "source_links": [
+        {
+          "label": "DaVinci Resolve 中国官网",
+          "url": "https://www.blackmagicdesign.com/cn/products/davinciresolve"
+        },
+        {
+          "label": "DaVinci Resolve 官方免费下载页",
+          "url": "https://www.blackmagicdesign.com/event/davinciresolvedownload"
+        }
+      ],
+      "offer_summary": "工业级桌面视频剪辑、HDR 专业调色、Fusion 2D/3D 视觉特效与 Fairlight 多轨音频后期一体化套件；无水印、无广告、无订阅费且明确允许商业项目使用。",
+      "pricing_comparison": "免费版 ¥0 永久免费（进阶 Studio 21 为一次性买断 ¥2,500 / $295）。",
+      "quota_summary": "支持最高 4K Ultra HD（3840×2160）60fps 无水印导出（不含 Studio 专属 AI 降噪与 Neural Engine 滤镜）。",
+      "validity": "永久免费。",
+      "eligibility": {
+        "required": [
+          "ALL"
+        ],
+        "optional": [
+          "CREATOR"
+        ],
+        "requires_student_status": false,
+        "requires_business_entity": false,
+        "audience": "个人视频创作者、自媒体博主、独立制片人与自由剪辑师。",
+        "criteria": "无任何身份或商业门槛，填表即可下载。"
+      },
+      "regions": [
+        "CN",
+        "HK",
+        "TW",
+        "GLOBAL"
+      ],
+      "region_notes": "全球（含中国大陆中文官网直连下载，支持 macOS/Windows/Linux/iPadOS）",
+      "availability": {
+        "website_access": "AVAILABLE",
+        "registration": "AVAILABLE",
+        "application": "AVAILABLE",
+        "actual_usage": "AVAILABLE"
+      },
+      "application_process": "访问官方下载页选择对应系统免费版 → 填写基础联系信息直接下载安装包。",
+      "usage_guide": "离线安装运行，自带简体中文界面，成品无水印可直接商用发布。",
+      "risks": {
+        "risk_tags": [
+          "R0"
+        ],
+        "payment_binding_required": false,
+        "payment_binding_notes": "否",
+        "overage_handling": "无用量计费；误加 Studio 专属特效会提示水印/升级，移除该特效即可免费导出。",
+        "auto_charge": false,
+        "auto_renew": false,
+        "manual_cancel_required": false,
+        "commercial_use_allowed": "YES"
+      },
+      "evidence_level": "A",
+      "resource_status": "ACTIVE",
+      "duplicate_of": null,
+      "merged_from": [],
+      "review_flags": [],
+      "last_verified_date": "2026-12-06",
+      "publication_status": "PUBLISH_READY",
+      "superseded_by": null,
+      "supersedes": []
+    },
+    {
+      "resource_id": "OIDS-028",
+      "source_record_id": "DV-03",
+      "name": "Blender 开源 3D 创作套件",
+      "provider": "Blender Foundation（非营利开源基金会）",
+      "primary_category": "SOFTWARE_CREATIVE",
+      "secondary_category": "3D_MODELING_ANIMATION",
+      "resource_type": "OPEN",
+      "benefits": [
+        {
+          "type": "OPEN",
+          "title": "Blender 全功能开源 3D 套件",
+          "quota": "无分辨率、时长或商业营收上限",
+          "validity": "永久免费（GNU GPL）"
+        }
+      ],
+      "official_website": "https://www.blender.org/",
+      "application_url": "https://www.blender.org/download/",
+      "source_links": [
+        {
+          "label": "Blender 官网",
+          "url": "https://www.blender.org/"
+        },
+        {
+          "label": "Blender 官方下载入口",
+          "url": "https://www.blender.org/download/"
+        }
+      ],
+      "offer_summary": "基于 GNU GPL 开源协议 100% 免费开放全部专业 3D 功能（建模、雕刻、Cycles/EEVEE 渲染、骨骼动画、合成、2D 动画与剪辑），作品版权完全归创作者且可自由商用。",
+      "pricing_comparison": "软件本体永久免费 $0（可选 Blender Studio 教程订阅 €11.50/月不影响软件）。",
+      "quota_summary": "无分辨率、时长、设备数或商业营收上限。",
+      "validity": "永久有效（GNU GPL 协议保障）。",
+      "eligibility": {
+        "required": [
+          "ALL"
+        ],
+        "optional": [
+          "CREATOR",
+          "DEVELOPER"
+        ],
+        "requires_student_status": false,
+        "requires_business_entity": false,
+        "audience": "独立游戏开发者、3D 设计师、动画师与独立创作者。",
+        "criteria": "零门槛，免注册直接下载。"
+      },
+      "regions": [
+        "CN",
+        "HK",
+        "TW",
+        "GLOBAL"
+      ],
+      "region_notes": "全球（含中国大陆官网直连下载）",
+      "availability": {
+        "website_access": "AVAILABLE",
+        "registration": "AVAILABLE",
+        "application": "AVAILABLE",
+        "actual_usage": "AVAILABLE"
+      },
+      "application_process": "访问 blender.org/download 选择 Windows/macOS/Linux 版本直接下载安装。",
+      "usage_guide": "离线运行创作并导出 .fbx/.glb/.blend/视频用于商业或开源项目。",
+      "risks": {
+        "risk_tags": [
+          "R0"
+        ],
+        "payment_binding_required": false,
+        "payment_binding_notes": "否",
+        "overage_handling": "无额度限制，不存在收费规则。",
+        "auto_charge": false,
+        "auto_renew": false,
+        "manual_cancel_required": false,
+        "commercial_use_allowed": "YES"
+      },
+      "evidence_level": "B",
+      "resource_status": "ACTIVE",
+      "duplicate_of": null,
+      "merged_from": [],
+      "review_flags": [],
+      "last_verified_date": "2026-12-06",
+      "publication_status": "PUBLISH_READY",
+      "superseded_by": null,
+      "supersedes": []
+    },
+    {
+      "resource_id": "OIDS-029",
+      "source_record_id": "DV-04",
+      "name": "GitHub Free 个人账号版（Actions / Pages / Codespaces）",
+      "provider": "GitHub, Inc.（Microsoft 旗下）",
+      "primary_category": "CLOUD_INFRA",
+      "secondary_category": "CODE_HOSTING_CICD",
+      "resource_type": "FREE",
+      "benefits": [
+        {
+          "type": "FREE",
+          "title": "GitHub Free 无限公私库与 Pages",
+          "quota": "无限仓库/协作者 + 公开库无限 Actions",
+          "validity": "永久免费"
+        },
+        {
+          "type": "QUOTA",
+          "title": "私有库 Actions 与 Codespaces 月度免费额度",
+          "quota": "$12/月私有库计算额度 + 120 核时 Codespaces",
+          "validity": "按月重置"
+        }
+      ],
+      "official_website": "https://docs.github.com/get-started/learning-about-github/githubs-products",
+      "application_url": "https://github.com/signup",
+      "source_links": [
+        {
+          "label": "GitHub 官方产品套餐文档",
+          "url": "https://docs.github.com/get-started/learning-about-github/githubs-products"
+        },
+        {
+          "label": "GitHub 免费注册入口",
+          "url": "https://github.com/signup"
+        }
+      ],
+      "offer_summary": "无限公开/私有代码仓库、无限协作者、公开库无限免费标准 Actions 与 GitHub Pages 静态托管（含 HTTPS）、私有库月度免费 Actions 额度与 Codespaces 云端 IDE。",
+      "pricing_comparison": "个人 Free 版 $0/月（对比 GitHub Pro $4/月）。",
+      "quota_summary": "公开库标准 Runner 无限免费；私有库每月 $12 USD 免费计算额度（折合 2 核 Linux 2,000 分钟）；500MB Packages 存储；120 核时/月 Codespaces + 15GB 存储。",
+      "validity": "长期有效（月度计算与 Codespaces 额度每月重置）。",
+      "eligibility": {
+        "required": [
+          "ALL"
+        ],
+        "optional": [
+          "DEVELOPER"
+        ],
+        "requires_student_status": false,
+        "requires_business_entity": false,
+        "audience": "全球个人开发者、独立创作者与开源贡献者。",
+        "criteria": "有效电子邮箱即可注册个人账号。"
+      },
+      "regions": [
+        "GLOBAL"
+      ],
+      "region_notes": "全球开放（中国大陆个人可注册使用，但直连 github.com 与 *.github.io 常高延迟或受阻，通常需代理/加速）",
+      "availability": {
+        "website_access": "PARTIAL",
+        "registration": "AVAILABLE",
+        "application": "AVAILABLE",
+        "actual_usage": "PARTIAL"
+      },
+      "application_process": "访问 github.com/signup 完成邮箱与人机验证即可自动享有 Free 权益。",
+      "usage_guide": "Git 推送代码、.github/workflows/ 编写 CI、公开库 Settings → Pages 一键上线静态站点。",
+      "risks": {
+        "risk_tags": [
+          "R0"
+        ],
+        "payment_binding_required": false,
+        "payment_binding_notes": "否",
+        "overage_handling": "默认消费上限 $0 且未绑卡时，私有库 Actions 或存储耗尽自动暂停，绝不自动扣费。",
+        "auto_charge": false,
+        "auto_renew": false,
+        "manual_cancel_required": false,
+        "commercial_use_allowed": "YES"
+      },
+      "evidence_level": "A",
+      "resource_status": "ACTIVE",
+      "duplicate_of": null,
+      "merged_from": [],
+      "review_flags": [
+        "CN_NETWORK_LATENCY_OR_PROXY_NEEDED"
+      ],
+      "last_verified_date": "2026-12-06",
+      "publication_status": "PUBLISH_READY",
+      "superseded_by": null,
+      "supersedes": []
+    },
+    {
+      "resource_id": "OIDS-030",
+      "source_record_id": "DV-05",
+      "name": "Resend Free Plan（开发者事务性邮件 API）",
+      "provider": "Resend, Inc.",
+      "primary_category": "CLOUD_INFRA",
+      "secondary_category": "TRANSACTIONAL_EMAIL_API",
+      "resource_type": "QUOTA",
+      "benefits": [
+        {
+          "type": "QUOTA",
+          "title": "Resend 永久免费开发者邮件 API",
+          "quota": "3,000 封/月、100 封/日、3 自定义域名",
+          "validity": "永久按月/日重置"
+        }
+      ],
+      "official_website": "https://resend.com/pricing",
+      "application_url": "https://resend.com/signup",
+      "source_links": [
+        {
+          "label": "Resend 官方定价页",
+          "url": "https://resend.com/pricing"
+        },
+        {
+          "label": "Resend 免费注册入口",
+          "url": "https://resend.com/signup"
+        }
+      ],
+      "offer_summary": "现代开发者邮件基础设施永久免费层（free-forever plan），提供 REST API、SMTP 中继、React Email 模板、入站收信、Webhook 与 SPF/DKIM/DMARC 验证。",
+      "pricing_comparison": "Free Plan $0/月（对比 Pro Plan $20/月起）。",
+      "quota_summary": "每月 3,000 封邮件、每日上限 100 封（UTC 00:00 重置）、3 个自定义发信域名、3 个收件箱、10,000 次自动化运行、30 天日志保留、10 req/s 速率。",
+      "validity": "永久免费。",
+      "eligibility": {
+        "required": [
+          "ALL"
+        ],
+        "optional": [
+          "DEVELOPER"
+        ],
+        "requires_student_status": false,
+        "requires_business_entity": false,
+        "audience": "独立开发者、个人 SaaS 作者与开源工具维护者。",
+        "criteria": "邮箱、Google 或 GitHub 账号注册即可。"
+      },
+      "regions": [
+        "GLOBAL"
+      ],
+      "region_notes": "全球开放（中国大陆可直接注册；向国内 QQ/163 邮箱发信须严格配置自有域名 SPF/DKIM/DMARC）",
+      "availability": {
+        "website_access": "AVAILABLE",
+        "registration": "AVAILABLE",
+        "application": "AVAILABLE",
+        "actual_usage": "AVAILABLE"
+      },
+      "application_process": "访问 resend.com/signup 注册 → 控制台添加个人域名完成 DNS 解析验证 → 生成 API Key。",
+      "usage_guide": "在后端通过官方 Node/Python/Go SDK 或 SMTP 发送注册验证码、系统通知与交易邮件。",
+      "risks": {
+        "risk_tags": [
+          "R0"
+        ],
+        "payment_binding_required": false,
+        "payment_binding_notes": "否",
+        "overage_handling": "达到日/月限额后接口直接返回 HTTP 429 停止发信，等待次日/次月重置，不自动扣费。",
+        "auto_charge": false,
+        "auto_renew": false,
+        "manual_cancel_required": false,
+        "commercial_use_allowed": "YES"
+      },
+      "evidence_level": "A",
+      "resource_status": "ACTIVE",
+      "duplicate_of": null,
+      "merged_from": [],
+      "review_flags": [],
+      "last_verified_date": "2026-12-06",
+      "publication_status": "PUBLISH_READY",
+      "superseded_by": null,
+      "supersedes": []
+    },
+    {
+      "resource_id": "OIDS-031",
+      "source_record_id": "DV-06",
+      "name": "1Password for Open Source（开源项目免费商业团队版）",
+      "provider": "1Password（AgileBits Inc.）",
+      "primary_category": "SOFTWARE_CREATIVE",
+      "secondary_category": "PASSWORD_SECURITY",
+      "resource_type": "COMMUNITY",
+      "benefits": [
+        {
+          "type": "COMMUNITY",
+          "title": "1Password Teams 开源项目免费商业版",
+          "quota": "完整 Teams 团队版（原价 $24.95/月）",
+          "validity": "项目持续满足开源条件即长期有效"
+        }
+      ],
+      "official_website": "https://github.com/1Password/for-open-source",
+      "application_url": "https://start.1password.com/signup/?t=B",
+      "source_links": [
+        {
+          "label": "1Password 开源支持项目主页",
+          "url": "https://github.com/1Password/for-open-source"
+        },
+        {
+          "label": "1Password Teams 试用注册入口",
+          "url": "https://start.1password.com/signup/?t=B"
+        }
+      ],
+      "offer_summary": "向符合条件的非商业开源项目免费赠送完整 1Password Teams 团队商业版，支持全平台共享保险库、SSH 密钥管理、Git 提交签名与 CLI 生物识别认证。",
+      "pricing_comparison": "1Password Teams Starter 原价 $24.95/月（$299.40/年，含 10 人）；开源审核通过后 $0 免费。",
+      "quota_summary": "完整 1Password Teams 团队商业版权益，覆盖项目核心贡献者。",
+      "validity": "项目持续满足开源条件即长期有效，无需定期续签。",
+      "eligibility": {
+        "required": [
+          "DEVELOPER"
+        ],
+        "optional": [],
+        "requires_student_status": false,
+        "requires_business_entity": false,
+        "audience": "非商业开源项目核心维护者/贡献者及开源技术社区组织者。",
+        "criteria": "活跃非商业开源项目核心维护者；项目满 30 天、采用宽松开源协议且无商业公司背景（允许 GitHub Sponsors 个人赞助）。"
+      },
+      "regions": [
+        "GLOBAL"
+      ],
+      "region_notes": "全球开放（申请依托 GitHub 且服务托管于海外，中国大陆用户需稳定跨境网络）",
+      "availability": {
+        "website_access": "PARTIAL",
+        "registration": "AVAILABLE",
+        "application": "PARTIAL",
+        "actual_usage": "PARTIAL"
+      },
+      "application_process": "注册 1Password Teams 14 天试用账号并添加至少 1 名共同 Owner → 在 GitHub 仓库提交申请 Issue → 等待人工审核开通。",
+      "usage_guide": "获批后团队成员安装各端客户端与 CLI 统一托管域名账号、发布 Token 与签名证书。",
+      "risks": {
+        "risk_tags": [
+          "R1",
+          "R5"
+        ],
+        "payment_binding_required": false,
+        "payment_binding_notes": "否（务必勿在 14 天试用期内提前绑卡授权订阅，避免审核期超过 14 天触发扣费）",
+        "overage_handling": "合规开源期间不收费；若项目转为商业公司运营须通知官方转为付费或停止使用。",
+        "auto_charge": false,
+        "auto_renew": false,
+        "manual_cancel_required": false,
+        "commercial_use_allowed": "NO"
+      },
+      "evidence_level": "A",
+      "resource_status": "ACTIVE",
+      "duplicate_of": null,
+      "merged_from": [],
+      "review_flags": [
+        "DO_NOT_BIND_CARD_DURING_14D_TRIAL",
+        "NON_COMMERCIAL_OSS_ONLY"
+      ],
+      "last_verified_date": "2026-12-06",
+      "publication_status": "PUBLISH_READY",
+      "superseded_by": null,
+      "supersedes": []
+    },
+    {
+      "resource_id": "OIDS-032",
+      "source_record_id": "DV-07",
+      "name": "freeCodeCamp 免费编程课程与官方验证证书（含微软 C# 认证）",
+      "provider": "freeCodeCamp.org（501(c)(3) 非营利教育机构）",
+      "primary_category": "EDUCATION",
+      "secondary_category": "FREE_CERTIFICATION_COURSE",
+      "resource_type": "FREE",
+      "benefits": [
+        {
+          "type": "FREE",
+          "title": "freeCodeCamp 全栈/AI/微软 C# 免费课程与官方验证证书",
+          "quota": "10+ 项核心认证与上千小时课程无限次学习",
+          "validity": "永久有效"
+        }
+      ],
+      "official_website": "https://www.freecodecamp.org/",
+      "application_url": "https://www.freecodecamp.org/learn/",
+      "source_links": [
+        {
+          "label": "freeCodeCamp 官网",
+          "url": "https://www.freecodecamp.org/"
+        },
+        {
+          "label": "freeCodeCamp 免费课程与认证入口",
+          "url": "https://www.freecodecamp.org/learn/"
+        }
+      ],
+      "offer_summary": "100% 免费的实战项目制全栈/AI/Python/数据库/网络安全课程体系与可公开验证的官方结业证书，包含与 Microsoft 联合颁发的免费 Foundational C# 认证。",
+      "pricing_comparison": "全部课程、在线编程环境与证书均 $0 永久免费。",
+      "quota_summary": "全站 10+ 项核心认证与上千小时互动课程无限次学习与考证。",
+      "validity": "永久有效（课程学习与已获证书均永久有效）。",
+      "eligibility": {
+        "required": [
+          "ALL"
+        ],
+        "optional": [
+          "STUDENT",
+          "DEVELOPER"
+        ],
+        "requires_student_status": false,
+        "requires_business_entity": false,
+        "audience": "自学编程的普通个人、转行开发者、在校学生与技术创作者。",
+        "criteria": "邮箱或 GitHub/Google 登录即可，无任何学历或地域限制。"
+      },
+      "regions": [
+        "GLOBAL"
+      ],
+      "region_notes": "全球开放（中国大陆通常可访问官网，部分外链视频/加载可能偏慢）",
+      "availability": {
+        "website_access": "AVAILABLE",
+        "registration": "AVAILABLE",
+        "application": "AVAILABLE",
+        "actual_usage": "AVAILABLE"
+      },
+      "application_process": "访问 freecodecamp.org/learn 注册账号 → 任选课程路径完成 5 个必做认证项目并通过自动化测试 → 免费申领带唯一校验链接的电子证书。",
+      "usage_guide": "证书可直接挂载至 LinkedIn、GitHub Profile 或个人求职简历。",
+      "risks": {
+        "risk_tags": [
+          "R0"
+        ],
+        "payment_binding_required": false,
+        "payment_binding_notes": "否",
+        "overage_handling": "无任何收费墙或后续计费。",
+        "auto_charge": false,
+        "auto_renew": false,
+        "manual_cancel_required": false,
+        "commercial_use_allowed": "YES"
+      },
+      "evidence_level": "A",
+      "resource_status": "ACTIVE",
+      "duplicate_of": null,
+      "merged_from": [],
+      "review_flags": [],
+      "last_verified_date": "2026-12-06",
+      "publication_status": "PUBLISH_READY",
+      "superseded_by": null,
+      "supersedes": []
+    },
+    {
+      "resource_id": "OIDS-033",
+      "source_record_id": "ST-01",
+      "name": "深圳市青年人才“免租金创业空间”、初创现金补贴与青年驿站",
+      "provider": "深圳市人社局、深圳市工信局、深圳市住建局",
+      "primary_category": "STARTUP_SUPPORT",
+      "secondary_category": "LOCAL_GOV_SPACE_GRANT",
+      "resource_type": "GRANT",
+      "benefits": [
+        {
+          "type": "GRANT",
+          "title": "深圳青年人才免租金创业空间",
+          "quota": "个人 ≤10㎡（6个月）/ 团队 ≤50㎡（1年）",
+          "validity": "6 个月 / 1 年"
+        },
+        {
+          "type": "GRANT",
+          "title": "初创企业现金创业补贴",
+          "quota": "1万初创资助 + 最高3万带动就业 + 最高2.34万场租补贴",
+          "validity": "最长 3 年"
+        },
+        {
+          "type": "FREE",
+          "title": "深圳青年驿站应届生免费住宿",
+          "quota": "最长 15 天免费住宿",
+          "validity": "15 天"
+        }
+      ],
+      "official_website": "https://hrss.sz.gov.cn/xxgk/zcfgjjd/zcfg/rcfw/content/post_12551112.html",
+      "application_url": "https://home.szyouth.cn/",
+      "source_links": [
+        {
+          "label": "深圳市人社局官方政策原文",
+          "url": "https://hrss.sz.gov.cn/xxgk/zcfgjjd/zcfg/rcfw/content/post_12551112.html"
+        },
+        {
+          "label": "深圳青年驿站官方申请入口",
+          "url": "https://home.szyouth.cn/"
+        }
+      ],
+      "offer_summary": "（1）实体免租办公：个人创业者（OPC）≤10㎡ 免租 6 个月，创业团队（≥2 人）≤50㎡ 免租 1 年；（2）真金白银现金补贴：毕业 5 年内初创企业 1 万元初创资助 + 最高 3 万元带动就业补贴 + 每年最高 7,800 元（最长 3 年）场租补贴；（3）应届生求职/见习最长 15 天免费住宿。",
+      "pricing_comparison": "免租期与驿站住宿 ¥0；免租期满按约定优惠租金续租或退租。",
+      "quota_summary": "个人免租 ≤10㎡（6 月）；团队 ≤50㎡（1 年）；初创现金补贴合计最高约 6.34 万元；青年驿站最长 15 天。",
+      "validity": "政策自 2026-01-01 实施；个人免租 6 月、团队 1 年、场租补贴最长 3 年、住宿 15 天。",
+      "eligibility": {
+        "required": [
+          "ALL"
+        ],
+        "optional": [
+          "STUDENT",
+          "BUSINESS"
+        ],
+        "requires_student_status": false,
+        "requires_business_entity": false,
+        "audience": "个人创业者（OPC）、应届毕业生、毕业 5 年内大学生及青年创业团队。",
+        "criteria": "45 周岁以下、2026-01-01 起首次在深就业创业（以首次在深缴职工社保为准），满足教育背景/创新能力/创新贡献任一条件；现金补贴限毕业 5 年内创办初创实体。"
+      },
+      "regions": [
+        "CN",
+        "REGION_LIMITED"
+      ],
+      "region_notes": "中国大陆（须在广东省深圳市就业或创业，含符合条件港澳台及外籍青年人才）",
+      "availability": {
+        "website_access": "AVAILABLE",
+        "registration": "AVAILABLE",
+        "application": "AVAILABLE",
+        "actual_usage": "AVAILABLE"
+      },
+      "application_process": "“i深圳”青年人才服务保障专区完成资格认定 → 线上申报免租空间/现金补贴；应届生住宿提前 3–15 天在 home.szyouth.cn 选站申请。",
+      "usage_guide": "空间获批后拎包入驻；现金补贴公示后直接拨付至收款银行账户。",
+      "risks": {
+        "risk_tags": [
+          "R0",
+          "R1",
+          "R5"
+        ],
+        "payment_binding_required": true,
+        "payment_binding_notes": "申请空间/驿站免绑卡；领现金补贴需提供本人或企业对公收款账户。",
+        "overage_handling": "免租期满自愿按优惠价续租或退租；现金补贴发完即止。",
+        "auto_charge": false,
+        "auto_renew": false,
+        "manual_cancel_required": false,
+        "commercial_use_allowed": "YES"
+      },
+      "evidence_level": "A",
+      "resource_status": "ACTIVE",
+      "duplicate_of": null,
+      "merged_from": [],
+      "review_flags": [
+        "SHENZHEN_FIRST_SOCIAL_SECURITY_2026_RULE"
+      ],
+      "last_verified_date": "2026-12-06",
+      "publication_status": "PUBLISH_READY",
+      "superseded_by": null,
+      "supersedes": []
+    },
+    {
+      "resource_id": "OIDS-034",
+      "source_record_id": "ST-02",
+      "name": "阿里云创业者计划（无融资基础档 3,500 元 / 融资加速档最高 100 万）",
+      "provider": "阿里云计算有限公司",
+      "primary_category": "STARTUP_SUPPORT",
+      "secondary_category": "STARTUP_CLOUD_CREDIT",
+      "resource_type": "CREDIT",
+      "benefits": [
+        {
+          "type": "CREDIT",
+          "title": "阿里云创业者计划上云抵扣金",
+          "quota": "无融资企业 3,500 元 / 融资企业最高 100 万元",
+          "validity": "发放起 3 个月"
+        }
+      ],
+      "official_website": "https://startup.aliyun.com/startups",
+      "application_url": "https://help.aliyun.com/zh/document_detail/2698335.html",
+      "source_links": [
+        {
+          "label": "阿里云创业者计划官网",
+          "url": "https://startup.aliyun.com/startups"
+        },
+        {
+          "label": "阿里云创业者计划官方 FAQ 与规则",
+          "url": "https://help.aliyun.com/zh/document_detail/2698335.html"
+        }
+      ],
+      "offer_summary": "上云抵扣金（非现金），覆盖计算/存储/网络/数据库/安全/云原生等主流公有云产品，附赠价值 300 元专家 1v1 第三方软件部署、1 次 24 小时 DDoS 应急护航及认证 7 折。",
+      "pricing_comparison": "加入 ¥0，抵扣金直接冲抵官网账单。",
+      "quota_summary": "无需融资的企业新用户可获 3,500 元抵扣金；已获风投或合作加速器推荐企业最高 100 万元。",
+      "validity": "抵扣金自发放之日起 3 个月有效，逾期作废。",
+      "eligibility": {
+        "required": [
+          "BUSINESS"
+        ],
+        "optional": [],
+        "requires_student_status": false,
+        "requires_business_entity": true,
+        "audience": "国内初创企业、未在阿里云消费过的企业新用户（不支持纯自然人）。",
+        "criteria": "完成阿里云企业实名认证且从未在阿里云付费（此前仅购域名/网盘除外）；基础 3,500 元档无需融资证明。"
+      },
+      "regions": [
+        "CN"
+      ],
+      "region_notes": "中国大陆（阿里云中国站企业主体）",
+      "availability": {
+        "website_access": "AVAILABLE",
+        "registration": "AVAILABLE",
+        "application": "AVAILABLE",
+        "actual_usage": "AVAILABLE"
+      },
+      "application_process": "访问 startup.aliyun.com/startups 提交企业信息 → 5 个工作日内按邮件补资料并接听核实电话 → 审核 3–15 个工作日 → 获批后 15 个工作日内发放。",
+      "usage_guide": "购买适用包年包月或按量付费云产品时结算自动勾选抵扣。",
+      "risks": {
+        "risk_tags": [
+          "R1",
+          "R4",
+          "R5"
+        ],
+        "payment_binding_required": true,
+        "payment_binding_notes": "申请抵扣金免信用卡（企业实名需对公打款/企业支付宝/法人核验）",
+        "overage_handling": "额度耗尽或 3 个月到期后按目录价计费；按量付费实例将直接从账户余额扣费。",
+        "auto_charge": true,
+        "auto_renew": false,
+        "manual_cancel_required": false,
+        "commercial_use_allowed": "YES"
+      },
+      "evidence_level": "A",
+      "resource_status": "ACTIVE",
+      "duplicate_of": null,
+      "merged_from": [],
+      "review_flags": [
+        "REQUIRES_ENTERPRISE_VERIFICATION",
+        "OVERAGE_PAYG_BILLING_RISK"
+      ],
+      "last_verified_date": "2026-12-06",
+      "publication_status": "PUBLISH_READY",
+      "superseded_by": null,
+      "supersedes": []
+    },
+    {
+      "resource_id": "OIDS-035",
+      "source_record_id": "ST-03",
+      "name": "华为云初创计划（基础 5,000 元代金券 / 最高 100 万元）",
+      "provider": "华为云计算技术有限公司",
+      "primary_category": "STARTUP_SUPPORT",
+      "secondary_category": "STARTUP_CLOUD_CREDIT",
+      "resource_type": "CREDIT",
+      "benefits": [
+        {
+          "type": "CREDIT",
+          "title": "华为云初创计划公有云代金券",
+          "quota": "基础 5,000 元起（免 VC）/ 最高 100 万元",
+          "validity": "以券面有效期为准（官网未公示固定月数）"
+        }
+      ],
+      "official_website": "https://startup.huaweicloud.com/",
+      "application_url": "https://startup.huaweicloud.com/",
+      "source_links": [
+        {
+          "label": "华为云初创计划官网",
+          "url": "https://startup.huaweicloud.com/"
+        }
+      ],
+      "offer_summary": "华为云公有云服务代金券（非现金），配套专属架构师技术支持、初创培训课程与华为生态商业对接（2026 年持续投入）。",
+      "pricing_comparison": "加入 ¥0，代金券直接冲抵公有云账单。",
+      "quota_summary": "审核通过最低获 5,000 元代金券（不强制 VC 融资），最高可申请 100 万元。",
+      "validity": "以审核通过后券面标注的有效期为准。",
+      "eligibility": {
+        "required": [
+          "BUSINESS"
+        ],
+        "optional": [],
+        "requires_student_status": false,
+        "requires_business_entity": true,
+        "audience": "成立 5 年以内的非上市初创企业（不支持自然人账号）。",
+        "criteria": "成立 ≤5 年、未上市且未被上市公司控股；完成华为云企业实名认证并上传资质审核。"
+      },
+      "regions": [
+        "CN"
+      ],
+      "region_notes": "中国大陆（华为云中国站主体；海外对应华为云国际站）",
+      "availability": {
+        "website_access": "AVAILABLE",
+        "registration": "AVAILABLE",
+        "application": "AVAILABLE",
+        "actual_usage": "AVAILABLE"
+      },
+      "application_process": "注册华为云并完成企业实名 → 登录 startup.huaweicloud.com 上传企业材料提交 → 等待邮件审核通过后自动发放。",
+      "usage_guide": "在费用中心查看代金券，消费适用公有云服务时自动抵扣。",
+      "risks": {
+        "risk_tags": [
+          "R1",
+          "R4",
+          "R5"
+        ],
+        "payment_binding_required": true,
+        "payment_binding_notes": "申请免信用卡（企业实名需营业执照及对公/法人认证）",
+        "overage_handling": "代金券用尽或过期后按标准官网价计费，按需资源将从现金余额持续扣款。",
+        "auto_charge": true,
+        "auto_renew": false,
+        "manual_cancel_required": false,
+        "commercial_use_allowed": "YES"
+      },
+      "evidence_level": "A",
+      "resource_status": "ACTIVE",
+      "duplicate_of": null,
+      "merged_from": [],
+      "review_flags": [
+        "VOUCHER_VALIDITY_DURATION_NOT_PUBLICLY_FIXED",
+        "REQUIRES_ENTERPRISE_VERIFICATION"
+      ],
+      "last_verified_date": "2026-12-06",
+      "publication_status": "DRAFT_ONLY",
+      "superseded_by": null,
+      "supersedes": []
+    },
+    {
+      "resource_id": "OIDS-036",
+      "source_record_id": "ST-04",
+      "name": "Notion for Startups（Business 商业版 + Notion AI 限时免费）",
+      "provider": "Notion Labs, Inc.",
+      "primary_category": "STARTUP_SUPPORT",
+      "secondary_category": "STARTUP_SAAS_GRANT",
+      "resource_type": "TRIAL",
+      "benefits": [
+        {
+          "type": "TRIAL",
+          "title": "Notion Business 商业版 + Notion AI 限时免费",
+          "quota": "合作推荐 6 个月 / 无推荐 10–99 人 3 个月 / 10 人以下 1 个月",
+          "validity": "1–6 个月"
+        }
+      ],
+      "official_website": "https://www.notion.com/startups",
+      "application_url": "https://www.notion.com/startups-application-form",
+      "source_links": [
+        {
+          "label": "Notion for Startups 官网",
+          "url": "https://www.notion.com/startups"
+        },
+        {
+          "label": "Notion for Startups 在线申请表",
+          "url": "https://www.notion.com/startups-application-form"
+        }
+      ],
+      "offer_summary": "限时免费使用 Notion Business 商业版（无限成员、高级权限及 Notion AI 额度），无需 VC 融资也可按团队规模获批 1–3 个月（有合作机构推荐可获 6 个月）。",
+      "pricing_comparison": "原价 $20/人/月（年付）或 $24/人/月（月付）；优惠期内 $0。",
+      "quota_summary": "合作机构推荐 6 个月免费；无推荐科技初创（10–99 人）3 个月免费；10 人以下小微/个人团队 1 个月免费。",
+      "validity": "1 个月 / 3 个月 / 6 个月（依获批档位，每公司限领 1 次）。",
+      "eligibility": {
+        "required": [
+          "BUSINESS"
+        ],
+        "optional": [],
+        "requires_student_status": false,
+        "requires_business_entity": true,
+        "audience": "100 人以下初创企业、独立软件团队与小微企业。",
+        "criteria": "无需 VC 融资；员工 <100 人；具备公开可访问的公司官网与同域名企业邮箱（拒收 Gmail/QQ 等个人邮箱）；目标工作区从未付费或领过促销。"
+      },
+      "regions": [
+        "GLOBAL"
+      ],
+      "region_notes": "全球开放（中国大陆团队可用自有域名企业邮箱申请，后续付费需跨境支付方式）",
+      "availability": {
+        "website_access": "AVAILABLE",
+        "registration": "AVAILABLE",
+        "application": "AVAILABLE",
+        "actual_usage": "AVAILABLE"
+      },
+      "application_process": "登录免费工作区 → 访问在线申请表填写公司官网、企业邮箱与人数 → 3–5 个工作日邮件通知并自动升级。",
+      "usage_guide": "审核通过立即升级所选工作区并解锁 Notion AI，不可转移账号。",
+      "risks": {
+        "risk_tags": [
+          "R1",
+          "R3",
+          "R5"
+        ],
+        "payment_binding_required": true,
+        "payment_binding_notes": "提交申请免绑卡；后续若在账单页绑卡须注意到期设置。",
+        "overage_handling": "免费期满按 $20–$24/人/月收费，或到期前手动降级为 Notion Free 永久免费版。",
+        "auto_charge": null,
+        "auto_renew": true,
+        "manual_cancel_required": true,
+        "commercial_use_allowed": "YES"
+      },
+      "evidence_level": "A",
+      "resource_status": "ACTIVE",
+      "duplicate_of": null,
+      "merged_from": [],
+      "review_flags": [
+        "REQUIRES_COMPANY_WEBSITE_AND_DOMAIN_EMAIL",
+        "CHECK_BILLING_BEFORE_EXPIRY"
+      ],
+      "last_verified_date": "2026-12-06",
+      "publication_status": "DRAFT_ONLY",
+      "superseded_by": null,
+      "supersedes": []
+    },
+    {
+      "resource_id": "OIDS-037",
+      "source_record_id": "ST-05",
+      "name": "Google for Startups Cloud Program（Start 无融资档 / Scale 融资档）",
+      "provider": "Google Cloud（Google LLC）",
+      "primary_category": "STARTUP_SUPPORT",
+      "secondary_category": "STARTUP_CLOUD_CREDIT",
+      "resource_type": "CREDIT",
+      "benefits": [
+        {
+          "type": "CREDIT",
+          "title": "Google Cloud 初创抵扣金",
+          "quota": "Start 无融资档 $2,000 / Scale 融资档最高 $350,000",
+          "validity": "1 年 / 2 年"
+        },
+        {
+          "type": "TRIAL",
+          "title": "Google Workspace Business Plus 免费",
+          "quota": "12 个月免费（限新注册域名）",
+          "validity": "12 个月"
+        }
+      ],
+      "official_website": "https://cloud.google.com/startup",
+      "application_url": "https://cloud.google.com/startup/apply",
+      "source_links": [
+        {
+          "label": "Google for Startups Cloud Program 官网",
+          "url": "https://cloud.google.com/startup"
+        },
+        {
+          "label": "Google Cloud 初创计划申请入口",
+          "url": "https://cloud.google.com/startup/apply"
+        }
+      ],
+      "offer_summary": "Google Cloud 平台抵扣金（覆盖计算、存储及 Gemini/Gemma 等自研模型，不含第三方模型）、Google Skills 培训额度及 12 个月免费 Google Workspace Business Plus。",
+      "pricing_comparison": "申请 $0，抵扣金 100% 冲抵合格账单（Scale 次年 20% 抵扣）。",
+      "quota_summary": "Start 档（免 VC 融资）：最高 $2,000 抵扣金（1 年）+ $200 培训 + 12 月 Workspace；Scale 档（需机构股权融资）：2 年最高 $200,000（AI 原生最高 $350,000）。",
+      "validity": "Start 档 1 年；Scale 档 2 年。",
+      "eligibility": {
+        "required": [
+          "BUSINESS"
+        ],
+        "optional": [],
+        "requires_student_status": false,
+        "requires_business_entity": true,
+        "audience": "港澳台及海外华人初创团队、拥有海外合规主体的出海科技创业公司。",
+        "criteria": "Start 档须成立 ≤24 个月、有可运行 MVP，且公司官网、申请邮箱与 GCP 结算管理员邮箱三者域名一致；不接受外包/咨询/挖矿/个人博客。"
+      },
+      "regions": [
+        "HK",
+        "TW",
+        "GLOBAL",
+        "REGION_LIMITED"
+      ],
+      "region_notes": "全球 Google Cloud GA 自助商用地区（中国香港、新加坡、美国等可申；中国大陆主体不适用）",
+      "availability": {
+        "website_access": "UNAVAILABLE",
+        "registration": "UNAVAILABLE",
+        "application": "UNAVAILABLE",
+        "actual_usage": "UNAVAILABLE"
+      },
+      "application_process": "企业域名邮箱开通 GCP 结算账号 → 访问申请入口提交公司与产品资料 → 审核数日至 10+ 天 → 抵扣金打入结算账号。",
+      "usage_guide": "项目关联对应 Billing Account，消耗合规云服务与 Gemini API 自动抵扣。",
+      "risks": {
+        "risk_tags": [
+          "R1",
+          "R2",
+          "R3",
+          "R4",
+          "R5"
+        ],
+        "payment_binding_required": true,
+        "payment_binding_notes": "是（申请前须开通 GCP 18 位 Billing Account ID 并绑定国际信用卡/借记卡）",
+        "overage_handling": "额度耗尽/到期或产生第三方模型费用后，直接向绑定的国际信用卡按量扣款。",
+        "auto_charge": true,
+        "auto_renew": true,
+        "manual_cancel_required": true,
+        "commercial_use_allowed": "YES"
+      },
+      "evidence_level": "A",
+      "resource_status": "ACTIVE",
+      "duplicate_of": null,
+      "merged_from": [],
+      "review_flags": [
+        "CN_ENTITY_NOT_ELIGIBLE",
+        "INTERNATIONAL_CREDIT_CARD_REQUIRED"
+      ],
+      "last_verified_date": "2026-12-06",
+      "publication_status": "PUBLISH_READY",
+      "superseded_by": null,
+      "supersedes": []
+    },
+    {
+      "resource_id": "OIDS-038",
+      "source_record_id": "ST-06",
+      "name": "Microsoft for Startups（自助初创 Azure 抵扣金计划）",
+      "provider": "Microsoft（微软）",
+      "primary_category": "STARTUP_SUPPORT",
+      "secondary_category": "STARTUP_CLOUD_CREDIT",
+      "resource_type": "CREDIT",
+      "benefits": [
+        {
+          "type": "CREDIT",
+          "title": "Microsoft for Startups Azure 抵扣金",
+          "quota": "自助起步 $1,000–$5,000 / 投资人推荐最高 $150,000",
+          "validity": "90 天 / 180 天起"
+        }
+      ],
+      "official_website": "https://www.microsoft.com/en-us/startups",
+      "application_url": "https://learn.microsoft.com/en-us/startups/microsoft-for-startups/application",
+      "source_links": [
+        {
+          "label": "Microsoft for Startups 官网",
+          "url": "https://www.microsoft.com/en-us/startups"
+        },
+        {
+          "label": "Microsoft for Startups 官方申请指南",
+          "url": "https://learn.microsoft.com/en-us/startups/microsoft-for-startups/application"
+        }
+      ],
+      "offer_summary": "向早期软件初创公司提供渐进式 Azure 启动抵扣金（可用于虚拟机、存储及 Azure OpenAI 服务），无投资人推荐也可通过自助通道起步。",
+      "pricing_comparison": "加入 $0，不占股权，抵扣金冲抵合格 Azure 服务账单。",
+      "quota_summary": "自助起步 $1,000（90 天有效），完成企业核验最高解锁 $5,000（180 天有效）；拥有微软投资人网络 10 位推荐码最高可申请 $150,000。",
+      "validity": "初始 $1,000 为 90 天，企业核验后进阶额度为 180 天（高阶档位按获批周期）。",
+      "eligibility": {
+        "required": [
+          "BUSINESS"
+        ],
+        "optional": [],
+        "requires_student_status": false,
+        "requires_business_entity": true,
+        "audience": "拥有自有软件产品的早期营利性初创公司（不含咨询外包、教育、政府及加密货币挖矿）。",
+        "criteria": "私有营利性公司、自主研发软件产品、未达 C 轮、历史累计获免费 Azure 额度不超过 $350,000，需提供合法注册企业名称与支付信息。"
+      },
+      "regions": [
+        "HK",
+        "TW",
+        "GLOBAL",
+        "REGION_LIMITED"
+      ],
+      "region_notes": "全球 Azure 可用国家/地区（适合港澳台及海外注册主体；中国大陆主体受限于国际版 Azure 结算规则）",
+      "availability": {
+        "website_access": "AVAILABLE",
+        "registration": "PARTIAL",
+        "application": "PARTIAL",
+        "actual_usage": "PARTIAL"
+      },
+      "application_process": "访问 microsoft.com/en-us/startups 点击 Get started now → 填写企业注册名、行业与支付信息（有推荐码可填）→ 审核 1–7 天解锁额度。",
+      "usage_guide": "在 Azure 门户将抵扣金用于 VM、数据库、DevOps 及 Azure OpenAI / Foundry Tools。",
+      "risks": {
+        "risk_tags": [
+          "R1",
+          "R2",
+          "R4",
+          "R5"
+        ],
+        "payment_binding_required": true,
+        "payment_binding_notes": "是（申请前需准备有效支付信息/国际卡）",
+        "overage_handling": "抵扣金耗尽或过期后，持续运行的 Azure 资源将转为按量向绑定的支付方式扣费。",
+        "auto_charge": true,
+        "auto_renew": false,
+        "manual_cancel_required": false,
+        "commercial_use_allowed": "YES"
+      },
+      "evidence_level": "A",
+      "resource_status": "ACTIVE",
+      "duplicate_of": null,
+      "merged_from": [],
+      "review_flags": [
+        "REQUIRES_SOFTWARE_FOR_PROFIT_ENTITY",
+        "PAYMENT_INFO_REQUIRED"
+      ],
+      "last_verified_date": "2026-12-06",
+      "publication_status": "PUBLISH_READY",
+      "superseded_by": null,
+      "supersedes": []
+    },
+    {
+      "resource_id": "OIDS-039",
+      "source_record_id": "SW-01",
+      "name": "飞书基础版（100 人永久免费协作套件 + 飞书妙记）",
+      "provider": "北京飞书科技有限公司",
+      "primary_category": "SOFTWARE_CREATIVE",
+      "secondary_category": "TEAM_COLLABORATION",
+      "resource_type": "FREE",
+      "benefits": [
+        {
+          "type": "FREE",
+          "title": "飞书基础版 100 人团队协作套件",
+          "quota": "100 人成员、云文档、多维表格、企业邮箱、10/25 方会议",
+          "validity": "永久免费"
+        },
+        {
+          "type": "QUOTA",
+          "title": "飞书妙记语音转文字",
+          "quota": "300 分钟/人/月",
+          "validity": "永久按月重置"
+        }
+      ],
+      "official_website": "https://www.feishu.cn/",
+      "application_url": "https://www.feishu.cn/service?from=feishu_website_footer",
+      "source_links": [
+        {
+          "label": "飞书官网",
+          "url": "https://www.feishu.cn/"
+        },
+        {
+          "label": "飞书版本对比与免费注册页",
+          "url": "https://www.feishu.cn/service?from=feishu_website_footer"
+        }
+      ],
+      "offer_summary": "永久免费提供即时消息、云文档、多维表格、免费企业邮箱、视频会议及飞书妙记语音转文字；个人即可建团，有营业执照还可免费完成飞书认证进一步扩容。",
+      "pricing_comparison": "基础版 ¥0 永久免费（对比商业标准版 ¥50/人/月、专业版 ¥80/人/月）。",
+      "quota_summary": "最多 100 名成员；视频会议未认证 10 方 / 免费认证后 25 方（单次 60 分钟，全组织 100 万分钟/年）；飞书妙记每人每月 300 分钟免费转写。",
+      "validity": "永久免费（飞书妙记 300 分钟额度每月 1 日重置）。",
+      "eligibility": {
+        "required": [
+          "ALL"
+        ],
+        "optional": [
+          "BUSINESS",
+          "CREATOR"
+        ],
+        "requires_student_status": false,
+        "requires_business_entity": false,
+        "audience": "中国大陆个人效率用户、自由职业者、个体工商户及 100 人内中小微团队。",
+        "criteria": "手机号注册创建个人/团队组织即可使用基础版。"
+      },
+      "regions": [
+        "CN"
+      ],
+      "region_notes": "中国大陆直连（海外对应国际版 Lark）",
+      "availability": {
+        "website_access": "AVAILABLE",
+        "registration": "AVAILABLE",
+        "application": "AVAILABLE",
+        "actual_usage": "AVAILABLE"
+      },
+      "application_process": "访问飞书版本对比页点击“立即免费体验” → 手机号注册并创建组织即用。",
+      "usage_guide": "全平台客户端/网页端协同文档、多维表格搭建业务看板及录音转写纪要。",
+      "risks": {
+        "risk_tags": [
+          "R0"
+        ],
+        "payment_binding_required": false,
+        "payment_binding_notes": "否",
+        "overage_handling": "超 100 人限制管理编辑；妙记用完 300 分钟暂停新转写至次月恢复，绝不自动扣费。",
+        "auto_charge": false,
+        "auto_renew": false,
+        "manual_cancel_required": false,
+        "commercial_use_allowed": "YES"
+      },
+      "evidence_level": "A",
+      "resource_status": "ACTIVE",
+      "duplicate_of": null,
+      "merged_from": [],
+      "review_flags": [],
+      "last_verified_date": "2026-12-06",
+      "publication_status": "PUBLISH_READY",
+      "superseded_by": null,
+      "supersedes": []
+    },
+    {
+      "resource_id": "OIDS-040",
+      "source_record_id": "SW-02",
+      "name": "Obsidian 免费版（个人与商业用途均永久免费）",
+      "provider": "Dynalist Inc.（Obsidian）",
+      "primary_category": "SOFTWARE_CREATIVE",
+      "secondary_category": "KNOWLEDGE_BASE_NOTES",
+      "resource_type": "FREE",
+      "benefits": [
+        {
+          "type": "FREE",
+          "title": "Obsidian 全平台核心软件（含商业用途免许可费）",
+          "quota": "无限笔记、无限设备与社区插件",
+          "validity": "永久免费"
+        }
+      ],
+      "official_website": "https://obsidian.md/pricing",
+      "application_url": "https://obsidian.md/download",
+      "source_links": [
+        {
+          "label": "Obsidian 官方定价页",
+          "url": "https://obsidian.md/pricing"
+        },
+        {
+          "label": "Obsidian 官方下载页",
+          "url": "https://obsidian.md/download"
+        }
+      ],
+      "offer_summary": "全平台（Win/Mac/Linux/iOS/Android）无限制本地 Markdown 知识库、双链图谱、Canvas 白板与海量社区插件；官方明确商业公司与工作用途同样免付许可费（原 $50/年商用许可已改为自愿赞助）。",
+      "pricing_comparison": "核心应用 $0 永久免费（可选云同步 Sync $4/月起，学生/教职工/非营利享 6 折）。",
+      "quota_summary": "笔记数、知识库（Vault）数、设备数与插件数均无上限。",
+      "validity": "永久免费。",
+      "eligibility": {
+        "required": [
+          "ALL"
+        ],
+        "optional": [
+          "BUSINESS",
+          "CREATOR",
+          "STUDENT"
+        ],
+        "requires_student_status": false,
+        "requires_business_entity": false,
+        "audience": "个人知识管理者、研究者、自由职业者及任意规模商业企业员工。",
+        "criteria": "零门槛，无需注册账号。"
+      },
+      "regions": [
+        "CN",
+        "HK",
+        "TW",
+        "GLOBAL"
+      ],
+      "region_notes": "全球开放（中国大陆离线完全可用；下载社区插件视网络情况）",
+      "availability": {
+        "website_access": "AVAILABLE",
+        "registration": "AVAILABLE",
+        "application": "AVAILABLE",
+        "actual_usage": "AVAILABLE"
+      },
+      "application_process": "直接访问 obsidian.md/download 下载对应系统安装包即可离线使用。",
+      "usage_guide": "数据 100% 存于本地 Markdown 文件，可搭配 iCloud/Git/Syncthing 零成本跨端同步。",
+      "risks": {
+        "risk_tags": [
+          "R0"
+        ],
+        "payment_binding_required": false,
+        "payment_binding_notes": "否",
+        "overage_handling": "无任何用量上限与强制付费墙。",
+        "auto_charge": false,
+        "auto_renew": false,
+        "manual_cancel_required": false,
+        "commercial_use_allowed": "YES"
+      },
+      "evidence_level": "A",
+      "resource_status": "ACTIVE",
+      "duplicate_of": null,
+      "merged_from": [],
+      "review_flags": [],
+      "last_verified_date": "2026-12-06",
+      "publication_status": "PUBLISH_READY",
+      "superseded_by": null,
+      "supersedes": []
+    },
+    {
+      "resource_id": "OIDS-041",
+      "source_record_id": "SW-03",
+      "name": "Cloudflare Zero Trust Free（50 人永久免费企业级零信任安全访问）",
+      "provider": "Cloudflare, Inc.",
+      "primary_category": "CLOUD_INFRA",
+      "secondary_category": "ZERO_TRUST_NETWORKING",
+      "resource_type": "FREE",
+      "benefits": [
+        {
+          "type": "FREE",
+          "title": "Cloudflare Zero Trust 50 人企业级零信任访问",
+          "quota": "最多 50 用户席位（不限设备数）+ SAML/OIDC SSO + Tunnel",
+          "validity": "永久免费"
+        }
+      ],
+      "official_website": "https://www.cloudflare.com/plans/zero-trust-services/",
+      "application_url": "https://one.dash.cloudflare.com/",
+      "source_links": [
+        {
+          "label": "Cloudflare Zero Trust 套餐定价页",
+          "url": "https://www.cloudflare.com/plans/zero-trust-services/"
+        },
+        {
+          "label": "Cloudflare Zero Trust 控制台入口",
+          "url": "https://one.dash.cloudflare.com/"
+        }
+      ],
+      "offer_summary": "非试用的永久免费企业级零信任安全套件（ZTNA + SWG），替代传统 VPN 安全访问自建内网应用，且免费版直接包含 SAML / OIDC 单点登录（SSO）集成与 Cloudflare Tunnel。",
+      "pricing_comparison": "50 人以内 $0 永久免费（对比 Pay-as-you-go $7/人/月）。",
+      "quota_summary": "最多 50 个用户席位（不限每人设备数）、24 小时日志保留、约 15 万次/席位/月 Gateway DNS 查询参考上限。",
+      "validity": "永久免费。",
+      "eligibility": {
+        "required": [
+          "ALL"
+        ],
+        "optional": [
+          "DEVELOPER",
+          "BUSINESS"
+        ],
+        "requires_student_status": false,
+        "requires_business_entity": false,
+        "audience": "独立开发者、家庭实验室（Homelab）玩家及 50 人以内小微创业团队。",
+        "criteria": "注册 Cloudflare 账号并开通 Zero Trust 团队即可。"
+      },
+      "regions": [
+        "GLOBAL"
+      ],
+      "region_notes": "全球开放（中国大陆可注册使用，流量经海外边缘节点，直连延迟受跨境网络影响）",
+      "availability": {
+        "website_access": "AVAILABLE",
+        "registration": "AVAILABLE",
+        "application": "PARTIAL",
+        "actual_usage": "PARTIAL"
+      },
+      "application_process": "登录 one.dash.cloudflare.com 创建团队名称 → 选择 Free Plan（$0）完成支付方式校验 → 配置 Tunnel 与 Access 策略。",
+      "usage_guide": "将内网 NAS、测试环境或管理后台通过 Cloudflare Tunnel 安全暴露并加上身份认证保护。",
+      "risks": {
+        "risk_tags": [
+          "R2"
+        ],
+        "payment_binding_required": true,
+        "payment_binding_notes": "是（开通 Zero Trust Free 流程需登记支付方式/国际卡或 PayPal，但 50 人内不扣费）",
+        "overage_handling": "达到 50 席位上限后，第 51 人将被拦截无法登录，不会在未升级前自动扣费（可开启非活跃用户自动清理）。",
+        "auto_charge": false,
+        "auto_renew": false,
+        "manual_cancel_required": false,
+        "commercial_use_allowed": "YES"
+      },
+      "evidence_level": "A",
+      "resource_status": "ACTIVE",
+      "duplicate_of": null,
+      "merged_from": [],
+      "review_flags": [
+        "PAYMENT_METHOD_REQUIRED_AT_SETUP_EVEN_FOR_FREE"
+      ],
+      "last_verified_date": "2026-12-06",
+      "publication_status": "PUBLISH_READY",
+      "superseded_by": null,
+      "supersedes": []
+    },
+    {
+      "resource_id": "OIDS-042",
+      "source_record_id": "SW-04",
+      "name": "Tailscale Personal Free（永久免费个人异地组网与内网穿透）",
+      "provider": "Tailscale Inc.",
+      "primary_category": "CLOUD_INFRA",
+      "secondary_category": "ZERO_TRUST_NETWORKING",
+      "resource_type": "FREE",
+      "benefits": [
+        {
+          "type": "FREE",
+          "title": "Tailscale Personal 永久免费异地组网",
+          "quota": "最多 6 用户、无限个人设备、50 标记节点、5 台基础 SSH",
+          "validity": "永久免费"
+        }
+      ],
+      "official_website": "https://tailscale.com/pricing",
+      "application_url": "https://login.tailscale.com/start",
+      "source_links": [
+        {
+          "label": "Tailscale 官方定价页",
+          "url": "https://tailscale.com/pricing"
+        },
+        {
+          "label": "Tailscale 免费注册入口",
+          "url": "https://login.tailscale.com/start"
+        }
+      ],
+      "offer_summary": "基于 WireGuard 的极简加密点对点组网工具，个人非商业用途永久免费开放几乎全部核心功能，含无限个人设备互联、基础 Tailscale SSH（最多 5 台主机）及 Exit Node 出口节点。",
+      "pricing_comparison": "Personal 免费版 $0 永久免费（对比商业 Standard $8/人/月、Premium $18/人/月）。",
+      "quota_summary": "最多 6 名用户、无限个人设备（手机/电脑不限台数）、50 个标记服务器资源、3 个 ACL 分组、1,000 分钟/月临时 CI/K8s 资源。",
+      "validity": "永久免费（首次注册送 14 天 Enterprise 全功能体验，到期后手动选回 Personal Free 即可）。",
+      "eligibility": {
+        "required": [
+          "ALL"
+        ],
+        "optional": [
+          "DEVELOPER"
+        ],
+        "requires_student_status": false,
+        "requires_business_entity": false,
+        "audience": "个人开发者、NAS/Homelab 玩家、多设备远程办公的普通个人（严禁商业公司网络使用）。",
+        "criteria": "使用 Google / GitHub / Apple / Microsoft 等账号登录即可。"
+      },
+      "regions": [
+        "GLOBAL"
+      ],
+      "region_notes": "全球开放（中国大陆可直接安装客户端使用，协调服务器在海外，P2P 打洞成功后大陆节点间可直连）",
+      "availability": {
+        "website_access": "AVAILABLE",
+        "registration": "AVAILABLE",
+        "application": "AVAILABLE",
+        "actual_usage": "AVAILABLE"
+      },
+      "application_process": "访问 login.tailscale.com/start 登录 → 在各台电脑、手机、服务器或 NAS 安装 Tailscale 客户端登录同一账号即自动组网。",
+      "usage_guide": "直接通过分配的 100.x.y.z 内网 IP 或 MagicDNS 域名随时随地加密访问家中电脑、NAS 与开发机。",
+      "risks": {
+        "risk_tags": [
+          "R0",
+          "R5"
+        ],
+        "payment_binding_required": false,
+        "payment_binding_notes": "否",
+        "overage_handling": "超过 6 用户或用于商业用途须升级付费版；未升级前不会自动扣费，仅限制新增用户/设备激活。",
+        "auto_charge": false,
+        "auto_renew": false,
+        "manual_cancel_required": false,
+        "commercial_use_allowed": "NO"
+      },
+      "evidence_level": "A",
+      "resource_status": "ACTIVE",
+      "duplicate_of": null,
+      "merged_from": [],
+      "review_flags": [
+        "STRICTLY_NON_COMMERCIAL"
+      ],
+      "last_verified_date": "2026-12-06",
+      "publication_status": "PUBLISH_READY",
+      "superseded_by": null,
+      "supersedes": []
+    },
+    {
+      "resource_id": "OIDS-043",
+      "source_record_id": "SW-05",
+      "name": "Bitwarden Personal Free（开源全平台无限密码管理器）",
+      "provider": "Bitwarden Inc.",
+      "primary_category": "SOFTWARE_CREATIVE",
+      "secondary_category": "PASSWORD_SECURITY",
+      "resource_type": "OPEN",
+      "benefits": [
+        {
+          "type": "OPEN",
+          "title": "Bitwarden Personal Free 开源密码管理器",
+          "quota": "无限密码、无限跨端设备同步、Passkeys、2 人共享组织",
+          "validity": "永久免费"
+        }
+      ],
+      "official_website": "https://bitwarden.com/pricing/",
+      "application_url": "https://vault.bitwarden.com/#/register",
+      "source_links": [
+        {
+          "label": "Bitwarden 官方定价页",
+          "url": "https://bitwarden.com/pricing/"
+        },
+        {
+          "label": "Bitwarden 免费账号注册入口",
+          "url": "https://vault.bitwarden.com/#/register"
+        }
+      ],
+      "offer_summary": "代码开源、通过第三方安全审计的跨平台密码管理器永久免费版，支持无限密码条目、无限设备同步、Passkeys（通行密钥）存储、加密文本 Send 分享及 2 人免费共享组织。",
+      "pricing_comparison": "Personal Free $0 永久免费（对比 2026 年 1 月起涨价后的 Premium $19.80/年、Families $47.88/年）。",
+      "quota_summary": "无限密码存储、无限跨端设备同步、1 个 2 人共享组织（不含文件附件存储与内置 TOTP 验证器生成）。",
+      "validity": "永久免费。",
+      "eligibility": {
+        "required": [
+          "ALL"
+        ],
+        "optional": [
+          "DEVELOPER",
+          "STUDENT"
+        ],
+        "requires_student_status": false,
+        "requires_business_entity": false,
+        "audience": "所有重视账号安全的普通个人、学生、开发者与家庭两人共享场景。",
+        "criteria": "仅需邮箱设置主密码即可注册。"
+      },
+      "regions": [
+        "GLOBAL"
+      ],
+      "region_notes": "全球开放（中国大陆可访问美/欧云端节点，亦可自行私有化部署开源服务端）",
+      "availability": {
+        "website_access": "AVAILABLE",
+        "registration": "AVAILABLE",
+        "application": "AVAILABLE",
+        "actual_usage": "AVAILABLE"
+      },
+      "application_process": "访问 vault.bitwarden.com/#/register 创建账号（务必牢记并离线备份主密码）→ 安装浏览器插件与手机 App 登录同步。",
+      "usage_guide": "一键导入 Chrome/Edge/Safari 密码，全平台自动填充强随机密码与 Passkeys。",
+      "risks": {
+        "risk_tags": [
+          "R0"
+        ],
+        "payment_binding_required": false,
+        "payment_binding_notes": "否",
+        "overage_handling": "核心密码与设备同步无上限，不存在超额收费。",
+        "auto_charge": false,
+        "auto_renew": false,
+        "manual_cancel_required": false,
+        "commercial_use_allowed": "YES"
+      },
+      "evidence_level": "A",
+      "resource_status": "ACTIVE",
+      "duplicate_of": null,
+      "merged_from": [],
+      "review_flags": [],
+      "last_verified_date": "2026-12-06",
+      "publication_status": "PUBLISH_READY",
+      "superseded_by": null,
+      "supersedes": []
+    },
+    {
+      "resource_id": "OIDS-044",
+      "source_record_id": "EXP-01",
+      "name": "Cursor Student Discount（学生免费 1 年 Pro）",
+      "provider": "Cursor / Grok Build",
+      "primary_category": "AI_MODEL",
+      "secondary_category": "AI_CODING_IDE",
+      "resource_type": "EDU",
+      "benefits": [
+        {
+          "type": "EDU",
+          "title": "Cursor Student Discount（学生免费 1 年 Pro）",
+          "quota": "UNKNOWN",
+          "validity": "2026-06-25 停止新申请"
+        }
+      ],
+      "official_website": "https://www.nxcode.io/resources/news/cursor-student-discount-free-pro-eligibility-2026",
+      "application_url": null,
+      "source_links": [
+        {
+          "label": "Cursor Student Discount（学生免费 1 年 Pro） 核验依据",
+          "url": "https://www.nxcode.io/resources/news/cursor-student-discount-free-pro-eligibility-2026"
+        }
+      ],
+      "offer_summary": "官方因防欺诈于 2026-06-25 正式关闭学生免费 Pro 新注册通道，且品牌已于 2026-11-30 更名为 Grok Build；仅限此前已领取者保留至到期（到期按 $20/月续费）。替代方案为 Grok Build 免费版或硕士/博士生专项研究额度表单。",
+      "pricing_comparison": "UNKNOWN",
+      "quota_summary": "UNKNOWN",
+      "validity": "2026-06-25 停止新申请",
+      "eligibility": {
+        "required": [
+          "STUDENT"
+        ],
+        "optional": [
+          "DEVELOPER"
+        ],
+        "requires_student_status": true,
+        "requires_business_entity": false,
+        "audience": "UNKNOWN",
+        "criteria": "官方因防欺诈于 2026-06-25 正式关闭学生免费 Pro 新注册通道，且品牌已于 2026-11-30 更名为 Grok Build；仅限此前已领取者保留至到期（到期按 $20/月续费）。替代方案为 Grok Build 免费版或硕士/博士生专项研究额度表单。"
+      },
+      "regions": [
+        "GLOBAL"
+      ],
+      "region_notes": "官方因防欺诈于 2026-06-25 正式关闭学生免费 Pro 新注册通道，且品牌已于 2026-11-30 更名为 Grok Build；仅限此前已领取者保留至到期（到期按 $20/月续费）。替代方案为 Grok Build 免费版或硕士/博士生专项研究额度表单。",
+      "availability": {
+        "website_access": "PARTIAL",
+        "registration": "UNAVAILABLE",
+        "application": "UNAVAILABLE",
+        "actual_usage": "UNAVAILABLE"
+      },
+      "application_process": "UNKNOWN",
+      "usage_guide": "UNKNOWN",
+      "risks": {
+        "risk_tags": [
+          "R1",
+          "R3",
+          "R5"
+        ],
+        "payment_binding_required": null,
+        "payment_binding_notes": "UNKNOWN",
+        "overage_handling": "UNKNOWN",
+        "auto_charge": null,
+        "auto_renew": null,
+        "manual_cancel_required": null,
+        "commercial_use_allowed": "UNKNOWN"
+      },
+      "evidence_level": "B",
+      "resource_status": "CLOSED",
+      "duplicate_of": null,
+      "merged_from": [],
+      "review_flags": [
+        "PROGRAM_CLOSED_2026_06_25",
+        "BRAND_RENAMED_TO_GROK_BUILD"
+      ],
+      "last_verified_date": "2026-12-06",
+      "publication_status": "INTERNAL_ONLY",
+      "superseded_by": null,
+      "supersedes": []
+    },
+    {
+      "resource_id": "OIDS-045",
+      "source_record_id": "EXP-02",
+      "name": "Zoho Mail Forever Free Plan（5 用户免费企业邮箱）",
+      "provider": "Zoho Corporation",
+      "primary_category": "SOFTWARE_CREATIVE",
+      "secondary_category": "BUSINESS_EMAIL",
+      "resource_type": "FREE",
+      "benefits": [
+        {
+          "type": "FREE",
+          "title": "Zoho Mail Forever Free Plan（5 用户免费企业邮箱）",
+          "quota": "UNKNOWN",
+          "validity": "部分地区下线 / 严限数据中心"
+        }
+      ],
+      "official_website": "https://help.zoho.com/portal/en/community/topic/free-plan-mail-accounts-details",
+      "application_url": null,
+      "source_links": [
+        {
+          "label": "Zoho Mail Forever Free Plan（5 用户免费企业邮箱） 核验依据",
+          "url": "https://help.zoho.com/portal/en/community/topic/free-plan-mail-accounts-details"
+        }
+      ],
+      "offer_summary": "官方确认已在加拿大、沙特等部分国家停售，目前仅限注册在 US / IN / EU 数据中心的 IP 可见且改为先试用后转免费；中国大陆及非支持区直接访问常直达付费墙，不宜再视为全球无条件免费。",
+      "pricing_comparison": "UNKNOWN",
+      "quota_summary": "UNKNOWN",
+      "validity": "部分地区下线 / 严限数据中心",
+      "eligibility": {
+        "required": [
+          "ALL"
+        ],
+        "optional": [
+          "BUSINESS"
+        ],
+        "requires_student_status": false,
+        "requires_business_entity": false,
+        "audience": "UNKNOWN",
+        "criteria": "官方确认已在加拿大、沙特等部分国家停售，目前仅限注册在 US / IN / EU 数据中心的 IP 可见且改为先试用后转免费；中国大陆及非支持区直接访问常直达付费墙，不宜再视为全球无条件免费。"
+      },
+      "regions": [
+        "REGION_LIMITED"
+      ],
+      "region_notes": "官方确认已在加拿大、沙特等部分国家停售，目前仅限注册在 US / IN / EU 数据中心的 IP 可见且改为先试用后转免费；中国大陆及非支持区直接访问常直达付费墙，不宜再视为全球无条件免费。",
+      "availability": {
+        "website_access": "AVAILABLE",
+        "registration": "PARTIAL",
+        "application": "UNAVAILABLE",
+        "actual_usage": "PARTIAL"
+      },
+      "application_process": "UNKNOWN",
+      "usage_guide": "UNKNOWN",
+      "risks": {
+        "risk_tags": [
+          "R5"
+        ],
+        "payment_binding_required": null,
+        "payment_binding_notes": "UNKNOWN",
+        "overage_handling": "UNKNOWN",
+        "auto_charge": null,
+        "auto_renew": null,
+        "manual_cancel_required": null,
+        "commercial_use_allowed": "UNKNOWN"
+      },
+      "evidence_level": "A",
+      "resource_status": "LIMITED",
+      "duplicate_of": null,
+      "merged_from": [],
+      "review_flags": [
+        "REGION_RESTRICTED_US_IN_EU_ONLY",
+        "CN_IP_HITS_PAYWALL"
+      ],
+      "last_verified_date": "2026-12-06",
+      "publication_status": "INTERNAL_ONLY",
+      "superseded_by": null,
+      "supersedes": []
+    },
+    {
+      "resource_id": "OIDS-046",
+      "source_record_id": "EXP-03",
+      "name": "PlanetScale Hobby Free Tier（免费 MySQL）",
+      "provider": "PlanetScale",
+      "primary_category": "CLOUD_INFRA",
+      "secondary_category": "MANAGED_DATABASE",
+      "resource_type": "FREE",
+      "benefits": [
+        {
+          "type": "FREE",
+          "title": "PlanetScale Hobby Free Tier（免费 MySQL）",
+          "quota": "UNKNOWN",
+          "validity": "已永久下线"
+        }
+      ],
+      "official_website": "https://supabase.com/pricing",
+      "application_url": null,
+      "source_links": [
+        {
+          "label": "PlanetScale Hobby Free Tier（免费 MySQL） 核验依据",
+          "url": "https://supabase.com/pricing"
+        }
+      ],
+      "offer_summary": "早已取消 Hobby 永久免费套餐，现已全面转向付费计划；社区旧帖仍频繁误推，个人开发者应直接转向 Supabase Free 或 Cloudflare D1。",
+      "pricing_comparison": "UNKNOWN",
+      "quota_summary": "UNKNOWN",
+      "validity": "已永久下线",
+      "eligibility": {
+        "required": [
+          "ALL"
+        ],
+        "optional": [
+          "DEVELOPER"
+        ],
+        "requires_student_status": false,
+        "requires_business_entity": false,
+        "audience": "UNKNOWN",
+        "criteria": "早已取消 Hobby 永久免费套餐，现已全面转向付费计划；社区旧帖仍频繁误推，个人开发者应直接转向 Supabase Free 或 Cloudflare D1。"
+      },
+      "regions": [
+        "GLOBAL"
+      ],
+      "region_notes": "早已取消 Hobby 永久免费套餐，现已全面转向付费计划；社区旧帖仍频繁误推，个人开发者应直接转向 Supabase Free 或 Cloudflare D1。",
+      "availability": {
+        "website_access": "AVAILABLE",
+        "registration": "AVAILABLE",
+        "application": "UNAVAILABLE",
+        "actual_usage": "UNAVAILABLE"
+      },
+      "application_process": "UNKNOWN",
+      "usage_guide": "UNKNOWN",
+      "risks": {
+        "risk_tags": [
+          "R0"
+        ],
+        "payment_binding_required": null,
+        "payment_binding_notes": "UNKNOWN",
+        "overage_handling": "UNKNOWN",
+        "auto_charge": null,
+        "auto_renew": null,
+        "manual_cancel_required": null,
+        "commercial_use_allowed": "UNKNOWN"
+      },
+      "evidence_level": "A",
+      "resource_status": "EXPIRED",
+      "duplicate_of": null,
+      "merged_from": [],
+      "review_flags": [
+        "FREE_TIER_PERMANENTLY_DISCONTINUED"
+      ],
+      "last_verified_date": "2026-12-06",
+      "publication_status": "INTERNAL_ONLY",
+      "superseded_by": null,
+      "supersedes": []
+    },
+    {
+      "resource_id": "OIDS-047",
+      "source_record_id": "EXP-04",
+      "name": "Heroku Free Dynos（免费云应用托管）",
+      "provider": "Salesforce / Heroku",
+      "primary_category": "CLOUD_INFRA",
+      "secondary_category": "FULLSTACK_HOSTING",
+      "resource_type": "FREE",
+      "benefits": [
+        {
+          "type": "FREE",
+          "title": "Heroku Free Dynos（免费云应用托管）",
+          "quota": "UNKNOWN",
+          "validity": "已永久下线"
+        }
+      ],
+      "official_website": "https://developers.cloudflare.com/workers/platform/pricing/",
+      "application_url": null,
+      "source_links": [
+        {
+          "label": "Heroku Free Dynos（免费云应用托管） 核验依据",
+          "url": "https://developers.cloudflare.com/workers/platform/pricing/"
+        }
+      ],
+      "offer_summary": "早已停止面向普通个人的免费 Dynos 与免费 Postgres 层（仅保留部分 GitHub 学生包合作抵扣金）；无卡免费全栈部署应转向 Cloudflare Pages/Workers 或 Vercel Hobby。",
+      "pricing_comparison": "UNKNOWN",
+      "quota_summary": "UNKNOWN",
+      "validity": "已永久下线",
+      "eligibility": {
+        "required": [
+          "ALL"
+        ],
+        "optional": [
+          "DEVELOPER"
+        ],
+        "requires_student_status": false,
+        "requires_business_entity": false,
+        "audience": "UNKNOWN",
+        "criteria": "早已停止面向普通个人的免费 Dynos 与免费 Postgres 层（仅保留部分 GitHub 学生包合作抵扣金）；无卡免费全栈部署应转向 Cloudflare Pages/Workers 或 Vercel Hobby。"
+      },
+      "regions": [
+        "GLOBAL"
+      ],
+      "region_notes": "早已停止面向普通个人的免费 Dynos 与免费 Postgres 层（仅保留部分 GitHub 学生包合作抵扣金）；无卡免费全栈部署应转向 Cloudflare Pages/Workers 或 Vercel Hobby。",
+      "availability": {
+        "website_access": "AVAILABLE",
+        "registration": "AVAILABLE",
+        "application": "UNAVAILABLE",
+        "actual_usage": "UNAVAILABLE"
+      },
+      "application_process": "UNKNOWN",
+      "usage_guide": "UNKNOWN",
+      "risks": {
+        "risk_tags": [
+          "R0"
+        ],
+        "payment_binding_required": null,
+        "payment_binding_notes": "UNKNOWN",
+        "overage_handling": "UNKNOWN",
+        "auto_charge": null,
+        "auto_renew": null,
+        "manual_cancel_required": null,
+        "commercial_use_allowed": "UNKNOWN"
+      },
+      "evidence_level": "A",
+      "resource_status": "EXPIRED",
+      "duplicate_of": null,
+      "merged_from": [],
+      "review_flags": [
+        "FREE_DYNOS_PERMANENTLY_DISCONTINUED"
+      ],
+      "last_verified_date": "2026-12-06",
+      "publication_status": "INTERNAL_ONLY",
+      "superseded_by": null,
+      "supersedes": []
+    },
+    {
+      "resource_id": "OIDS-048",
+      "source_record_id": "EXP-05",
+      "name": "智谱 AI 旧版 GLM-4.5-Flash 免费模型",
+      "provider": "智谱 AI",
+      "primary_category": "AI_MODEL",
+      "secondary_category": "LLM_API",
+      "resource_type": "FREE",
+      "benefits": [
+        {
+          "type": "FREE",
+          "title": "智谱 AI 旧版 GLM-4.5-Flash 免费模型",
+          "quota": "UNKNOWN",
+          "validity": "2026 年 1 月已下线迭代"
+        }
+      ],
+      "official_website": "https://docs.bigmodel.cn/cn/guide/start/pricing",
+      "application_url": null,
+      "source_links": [
+        {
+          "label": "智谱 AI 旧版 GLM-4.5-Flash 免费模型 核验依据",
+          "url": "https://docs.bigmodel.cn/cn/guide/start/pricing"
+        }
+      ],
+      "offer_summary": "旧版模型已下线，但官方并未取消免费政策，而是平滑升级并路由至新一代更强的免费模型 GLM-4.7-Flash（200K 上下文）。",
+      "pricing_comparison": "UNKNOWN",
+      "quota_summary": "UNKNOWN",
+      "validity": "2026 年 1 月已下线迭代",
+      "eligibility": {
+        "required": [
+          "ALL"
+        ],
+        "optional": [
+          "DEVELOPER"
+        ],
+        "requires_student_status": false,
+        "requires_business_entity": false,
+        "audience": "UNKNOWN",
+        "criteria": "旧版模型已下线，但官方并未取消免费政策，而是平滑升级并路由至新一代更强的免费模型 GLM-4.7-Flash（200K 上下文）。"
+      },
+      "regions": [
+        "CN"
+      ],
+      "region_notes": "旧版模型已下线，但官方并未取消免费政策，而是平滑升级并路由至新一代更强的免费模型 GLM-4.7-Flash（200K 上下文）。",
+      "availability": {
+        "website_access": "AVAILABLE",
+        "registration": "AVAILABLE",
+        "application": "UNAVAILABLE",
+        "actual_usage": "UNAVAILABLE"
+      },
+      "application_process": "UNKNOWN",
+      "usage_guide": "UNKNOWN",
+      "risks": {
+        "risk_tags": [
+          "R0"
+        ],
+        "payment_binding_required": null,
+        "payment_binding_notes": "UNKNOWN",
+        "overage_handling": "UNKNOWN",
+        "auto_charge": null,
+        "auto_renew": null,
+        "manual_cancel_required": null,
+        "commercial_use_allowed": "UNKNOWN"
+      },
+      "evidence_level": "A",
+      "resource_status": "EXPIRED",
+      "duplicate_of": null,
+      "merged_from": [],
+      "review_flags": [
+        "MODEL_DEPRECATED_ROUTED_TO_GLM_4_7_FLASH"
+      ],
+      "last_verified_date": "2026-12-06",
+      "publication_status": "INTERNAL_ONLY",
+      "superseded_by": "OIDS-002",
+      "supersedes": []
+    },
+    {
+      "resource_id": "OIDS-049",
+      "source_record_id": "PND-01",
+      "name": "腾讯云学生机与华为云高校学生专项代金券最新实时面额",
+      "provider": "腾讯云 / 华为云",
+      "primary_category": "EDUCATION",
+      "secondary_category": "STUDENT_CLOUD_CREDIT",
+      "resource_type": "DISCOUNT",
+      "benefits": [
+        {
+          "type": "DISCOUNT",
+          "title": "腾讯云学生机与华为云高校学生专项代金券最新实时面额",
+          "quota": "UNKNOWN",
+          "validity": "UNKNOWN"
+        }
+      ],
+      "official_website": null,
+      "application_url": null,
+      "source_links": [],
+      "offer_summary": "两家云厂商学生优惠常随开学季/大促动态调整为“低价秒杀（如轻量服务器年付折扣）”或“限量满减券”，而非固定无门槛抵扣金；截至 2026-12-06 未在公开免登录文档中核验到固定年度无门槛额度，暂列 D 级待登录控制台实测。",
+      "pricing_comparison": "UNKNOWN",
+      "quota_summary": "UNKNOWN",
+      "validity": "UNKNOWN",
+      "eligibility": {
+        "required": [
+          "STUDENT"
+        ],
+        "optional": [
+          "DEVELOPER"
+        ],
+        "requires_student_status": true,
+        "requires_business_entity": false,
+        "audience": "UNKNOWN",
+        "criteria": "UNKNOWN"
+      },
+      "regions": [
+        "CN"
+      ],
+      "region_notes": "两家云厂商学生优惠常随开学季/大促动态调整为“低价秒杀（如轻量服务器年付折扣）”或“限量满减券”，而非固定无门槛抵扣金；截至 2026-12-06 未在公开免登录文档中核验到固定年度无门槛额度，暂列 D 级待登录控制台实测。",
+      "availability": {
+        "website_access": "UNKNOWN",
+        "registration": "UNKNOWN",
+        "application": "UNKNOWN",
+        "actual_usage": "UNKNOWN"
+      },
+      "application_process": "UNKNOWN",
+      "usage_guide": "UNKNOWN",
+      "risks": {
+        "risk_tags": [
+          "R1",
+          "R5"
+        ],
+        "payment_binding_required": null,
+        "payment_binding_notes": "UNKNOWN",
+        "overage_handling": "UNKNOWN",
+        "auto_charge": null,
+        "auto_renew": null,
+        "manual_cancel_required": null,
+        "commercial_use_allowed": "UNKNOWN"
+      },
+      "evidence_level": "D",
+      "resource_status": "PENDING",
+      "duplicate_of": null,
+      "merged_from": [],
+      "review_flags": [
+        "DYNAMIC_PROMO_REQUIRES_CONSOLE_LOGIN",
+        "INCOMPLETE_OFFICIAL_QUOTA"
+      ],
+      "last_verified_date": "2026-12-06",
+      "publication_status": "INTERNAL_ONLY",
+      "superseded_by": null,
+      "supersedes": []
+    },
+    {
+      "resource_id": "OIDS-050",
+      "source_record_id": "PND-02",
+      "name": "火山引擎方舟 / 字节豆包、百度千帆、硅基流动 2026-12 实时新人免费 Token 细则",
+      "provider": "火山引擎 / 百度千帆 / 硅基流动",
+      "primary_category": "AI_MODEL",
+      "secondary_category": "LLM_API",
+      "resource_type": "QUOTA",
+      "benefits": [
+        {
+          "type": "QUOTA",
+          "title": "火山引擎方舟 / 字节豆包、百度千帆、硅基流动 2026-12 实时新人免费 Token 细则",
+          "quota": "UNKNOWN",
+          "validity": "UNKNOWN"
+        }
+      ],
+      "official_website": null,
+      "application_url": null,
+      "source_links": [],
+      "offer_summary": "上述国内大模型平台历史均提供新人免费推理额度或免费小模型，但 2026 年下半年多次调整计费与免费模型清单，部分实时额度须登录国内控制台实名后方可见，本次未凑数收录，建议实操时直接比对控制台当期配额。",
+      "pricing_comparison": "UNKNOWN",
+      "quota_summary": "UNKNOWN",
+      "validity": "UNKNOWN",
+      "eligibility": {
+        "required": [
+          "ALL"
+        ],
+        "optional": [
+          "DEVELOPER"
+        ],
+        "requires_student_status": false,
+        "requires_business_entity": false,
+        "audience": "UNKNOWN",
+        "criteria": "UNKNOWN"
+      },
+      "regions": [
+        "CN"
+      ],
+      "region_notes": "上述国内大模型平台历史均提供新人免费推理额度或免费小模型，但 2026 年下半年多次调整计费与免费模型清单，部分实时额度须登录国内控制台实名后方可见，本次未凑数收录，建议实操时直接比对控制台当期配额。",
+      "availability": {
+        "website_access": "UNKNOWN",
+        "registration": "UNKNOWN",
+        "application": "UNKNOWN",
+        "actual_usage": "UNKNOWN"
+      },
+      "application_process": "UNKNOWN",
+      "usage_guide": "UNKNOWN",
+      "risks": {
+        "risk_tags": [
+          "R1",
+          "R5"
+        ],
+        "payment_binding_required": null,
+        "payment_binding_notes": "UNKNOWN",
+        "overage_handling": "UNKNOWN",
+        "auto_charge": null,
+        "auto_renew": null,
+        "manual_cancel_required": null,
+        "commercial_use_allowed": "UNKNOWN"
+      },
+      "evidence_level": "D",
+      "resource_status": "PENDING",
+      "duplicate_of": null,
+      "merged_from": [],
+      "review_flags": [
+        "REALTIME_QUOTA_REQUIRES_CONSOLE_LOGIN",
+        "INCOMPLETE_OFFICIAL_QUOTA"
+      ],
+      "last_verified_date": "2026-12-06",
+      "publication_status": "INTERNAL_ONLY",
+      "superseded_by": null,
+      "supersedes": []
+    },
+    {
+      "resource_id": "OIDS-051",
+      "source_record_id": "PND-03",
+      "name": "Oracle Cloud Always Free（4 核 24GB ARM 永久免费虚拟机）中国大陆新客开号成功率",
+      "provider": "Oracle Cloud",
+      "primary_category": "CLOUD_INFRA",
+      "secondary_category": "COMPUTE_VM_SERVERLESS",
+      "resource_type": "FREE",
+      "benefits": [
+        {
+          "type": "FREE",
+          "title": "Oracle Cloud Always Free（4 核 24GB ARM 永久免费虚拟机）中国大陆新客开号成功率",
+          "quota": "UNKNOWN",
+          "validity": "UNKNOWN"
+        }
+      ],
+      "official_website": null,
+      "application_url": null,
+      "source_links": [],
+      "offer_summary": "Oracle Always Free 政策本身长期有效，但 2026 年对国际信用卡风控与闲置实例回收规则依然极严，中国大陆双币卡/单币卡过审率波动大，且本次检索未获取 2026-12 最新官方限额原文，暂未纳入 A/B 级主表。",
+      "pricing_comparison": "UNKNOWN",
+      "quota_summary": "UNKNOWN",
+      "validity": "UNKNOWN",
+      "eligibility": {
+        "required": [
+          "ALL"
+        ],
+        "optional": [
+          "DEVELOPER"
+        ],
+        "requires_student_status": false,
+        "requires_business_entity": false,
+        "audience": "UNKNOWN",
+        "criteria": "UNKNOWN"
+      },
+      "regions": [
+        "GLOBAL"
+      ],
+      "region_notes": "Oracle Always Free 政策本身长期有效，但 2026 年对国际信用卡风控与闲置实例回收规则依然极严，中国大陆双币卡/单币卡过审率波动大，且本次检索未获取 2026-12 最新官方限额原文，暂未纳入 A/B 级主表。",
+      "availability": {
+        "website_access": "UNKNOWN",
+        "registration": "UNKNOWN",
+        "application": "UNKNOWN",
+        "actual_usage": "UNKNOWN"
+      },
+      "application_process": "UNKNOWN",
+      "usage_guide": "UNKNOWN",
+      "risks": {
+        "risk_tags": [
+          "R2",
+          "R5"
+        ],
+        "payment_binding_required": true,
+        "payment_binding_notes": "UNKNOWN",
+        "overage_handling": "UNKNOWN",
+        "auto_charge": null,
+        "auto_renew": null,
+        "manual_cancel_required": null,
+        "commercial_use_allowed": "UNKNOWN"
+      },
+      "evidence_level": "D",
+      "resource_status": "PENDING",
+      "duplicate_of": null,
+      "merged_from": [],
+      "review_flags": [
+        "CN_CARD_APPROVAL_UNCERTAIN",
+        "MISSING_2026_12_OFFICIAL_DOC_SNAPSHOT"
+      ],
+      "last_verified_date": "2026-12-06",
+      "publication_status": "INTERNAL_ONLY",
+      "superseded_by": null,
+      "supersedes": []
+    },
+    {
+      "resource_id": "OIDS-052",
+      "source_record_id": "PND-04",
+      "name": "杭州 / 北京 / 上海等地 2026 年底最新青年人才免费工位与 OPC 补贴细则",
+      "provider": "杭州 / 北京 / 上海等地政务与园区机构",
+      "primary_category": "STARTUP_SUPPORT",
+      "secondary_category": "LOCAL_GOV_SPACE_GRANT",
+      "resource_type": "GRANT",
+      "benefits": [
+        {
+          "type": "GRANT",
+          "title": "杭州 / 北京 / 上海等地 2026 年底最新青年人才免费工位与 OPC 补贴细则",
+          "quota": "UNKNOWN",
+          "validity": "UNKNOWN"
+        }
+      ],
+      "official_website": null,
+      "application_url": null,
+      "source_links": [],
+      "offer_summary": "各地人社与园区政策按区县年度财政预算分批开放申报窗口（如杭州“青荷驿站”及各区免租工位），具强地域与批次时效性，建议以当地政务服务网/“浙里办”/“随申办”当月公告为准。",
+      "pricing_comparison": "UNKNOWN",
+      "quota_summary": "UNKNOWN",
+      "validity": "UNKNOWN",
+      "eligibility": {
+        "required": [
+          "ALL"
+        ],
+        "optional": [
+          "STUDENT",
+          "BUSINESS"
+        ],
+        "requires_student_status": null,
+        "requires_business_entity": null,
+        "audience": "UNKNOWN",
+        "criteria": "UNKNOWN"
+      },
+      "regions": [
+        "CN",
+        "REGION_LIMITED"
+      ],
+      "region_notes": "各地人社与园区政策按区县年度财政预算分批开放申报窗口（如杭州“青荷驿站”及各区免租工位），具强地域与批次时效性，建议以当地政务服务网/“浙里办”/“随申办”当月公告为准。",
+      "availability": {
+        "website_access": "UNKNOWN",
+        "registration": "UNKNOWN",
+        "application": "UNKNOWN",
+        "actual_usage": "UNKNOWN"
+      },
+      "application_process": "UNKNOWN",
+      "usage_guide": "UNKNOWN",
+      "risks": {
+        "risk_tags": [
+          "R1",
+          "R5"
+        ],
+        "payment_binding_required": null,
+        "payment_binding_notes": "UNKNOWN",
+        "overage_handling": "UNKNOWN",
+        "auto_charge": null,
+        "auto_renew": null,
+        "manual_cancel_required": null,
+        "commercial_use_allowed": "UNKNOWN"
+      },
+      "evidence_level": "D",
+      "resource_status": "PENDING",
+      "duplicate_of": null,
+      "merged_from": [],
+      "review_flags": [
+        "BATCH_WINDOW_DEPENDENT",
+        "MISSING_MUNICIPAL_OFFICIAL_LINKS"
+      ],
+      "last_verified_date": "2026-12-06",
+      "publication_status": "INTERNAL_ONLY",
+      "superseded_by": null,
+      "supersedes": []
+    }
+  ]
+}

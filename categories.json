@@ -1,0 +1,147 @@
+{
+  "schema_version": "OIDS 1.0-R1",
+  "generated_at": "2026-12-08",
+  "primary_categories": {
+    "AI_MODEL": {
+      "label_zh": "AI 与大模型资源",
+      "secondary_categories": [
+        "LLM_API",
+        "AI_CODING_IDE",
+        "MULTIMODAL_AIGC",
+        "EDGE_AI_INFERENCE",
+        "AI_AGENT_PLATFORM"
+      ]
+    },
+    "CLOUD_INFRA": {
+      "label_zh": "云计算与基础设施",
+      "secondary_categories": [
+        "COMPUTE_VM_SERVERLESS",
+        "OBJECT_STORAGE_CDN",
+        "FULLSTACK_HOSTING",
+        "MANAGED_DATABASE",
+        "DEV_CLOUD_WORKSPACE",
+        "CODE_HOSTING_CICD",
+        "TRANSACTIONAL_EMAIL_API",
+        "ZERO_TRUST_NETWORKING"
+      ]
+    },
+    "SOFTWARE_CREATIVE": {
+      "label_zh": "软件与创作工具",
+      "secondary_categories": [
+        "VIDEO_EDITING",
+        "3D_MODELING_ANIMATION",
+        "TEAM_COLLABORATION",
+        "KNOWLEDGE_BASE_NOTES",
+        "PASSWORD_SECURITY",
+        "BUSINESS_EMAIL"
+      ]
+    },
+    "EDUCATION": {
+      "label_zh": "教育与个人发展",
+      "secondary_categories": [
+        "STUDENT_CLOUD_CREDIT",
+        "CREATIVE_SUITE_EDU",
+        "PRODUCTIVITY_EDU",
+        "DESIGN_PROTOTYPING_EDU",
+        "ENGINEERING_CAD_EDU",
+        "DEV_IDE_PACK_EDU",
+        "FREE_CERTIFICATION_COURSE"
+      ]
+    },
+    "STARTUP_SUPPORT": {
+      "label_zh": "创业与经营扶持",
+      "secondary_categories": [
+        "LOCAL_GOV_SPACE_GRANT",
+        "STARTUP_CLOUD_CREDIT",
+        "STARTUP_SAAS_GRANT"
+      ]
+    },
+    "DIGITAL_ASSETS": {
+      "label_zh": "数字内容与其他资源",
+      "secondary_categories": [
+        "STREAMING_AUDIO_EDU"
+      ]
+    }
+  },
+  "resource_types": {
+    "FREE": "永久免费",
+    "QUOTA": "周期性免费额度",
+    "CREDIT": "一次性抵扣额度",
+    "TRIAL": "免费试用",
+    "DISCOUNT": "特别折扣",
+    "EDU": "教育授权",
+    "GRANT": "补贴与资助",
+    "OPEN": "开源免费",
+    "COMMUNITY": "社区计划"
+  },
+  "eligibility_tags": {
+    "ALL": "普通个人",
+    "STUDENT": "学生",
+    "DEVELOPER": "开发者",
+    "CREATOR": "创作者",
+    "BUSINESS": "企业或创业团队"
+  },
+  "region_tags": {
+    "CN": "中国大陆",
+    "HK": "香港",
+    "TW": "台湾",
+    "GLOBAL": "全球开放",
+    "REGION_LIMITED": "指定地区",
+    "UNKNOWN": "未知"
+  },
+  "availability_levels": [
+    "AVAILABLE",
+    "PARTIAL",
+    "UNAVAILABLE",
+    "UNKNOWN"
+  ],
+  "risk_tags": {
+    "R0": "无支付风险",
+    "R1": "身份验证要求",
+    "R2": "需要绑定支付方式",
+    "R3": "自动续费风险",
+    "R4": "超额按量收费",
+    "R5": "资格、用途或商业使用限制"
+  },
+  "evidence_levels": {
+    "A": "官方原始资料明确支持核心权益和资格",
+    "B": "官方部分支持，关键细节有独立来源验证",
+    "C": "社区反馈或第三方资料",
+    "D": "缺乏可靠证据"
+  },
+  "resource_statuses": [
+    "ACTIVE",
+    "LIMITED",
+    "PENDING",
+    "EXPIRED",
+    "CLOSED",
+    "SUSPENDED"
+  ],
+  "relation_confidence_levels": {
+    "OFFICIAL": "官方确认支持",
+    "VERIFIED": "已经验证兼容",
+    "INFERRED": "AI 推导，尚未验证"
+  },
+  "frozen": true,
+  "frozen_at": "2026-12-08",
+  "publication_statuses": {
+    "PUBLISH_READY": "证据充分(A/B)、状态有效(ACTIVE/LIMITED)、官方入口/权益/资格/地区与支付风险均已明确披露，可进入正式发布与 Sitemap",
+    "DRAFT_ONLY": "资源具有明确价值，但存在非关键待补资料或可解决的限制条件，仅保留草稿、不进入正式 Sitemap",
+    "INTERNAL_ONLY": "资源失效、关闭、证据不足(D)或存在重大资格/支付/合规未知，仅供内部归档、不生成公开页面"
+  },
+  "review_severities": {
+    "BLOCKER": "影响用户资格、领取、收费、地区可用性或资源真实性，必须解决后才能正式发布",
+    "WARNING": "存在使用限制、商用限制或潜在风险，需要在页面明确披露",
+    "INFO": "普通资料补充，不阻止发布",
+    "AUTO_FIX": "可通过现有官方来源和数据自动处理的问题"
+  },
+  "historical_relation_fields": {
+    "duplicate_of": "仅表示同一资源的重复记录",
+    "superseded_by": "表示旧资源被新资源历史替代",
+    "supersedes": "表示当前资源历史替代了旧资源"
+  },
+  "use_case_verification_statuses": [
+    "VERIFIED",
+    "PENDING_VERIFICATION"
+  ]
+}
