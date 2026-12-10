@@ -1,0 +1,103 @@
+name: Deploy static site
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+    inputs:
+      commit:
+        description: Full reviewed commit SHA reachable from main (blank = main)
+        required: false
+        type: string
+permissions:
+  contents: read
+concurrency:
+  group: oi-production
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    outputs:
+      sha: ${{ steps.commit.outputs.sha }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - id: commit
+        env:
+          REQUESTED: ${{ inputs.commit }}
+          EVENT_SHA: ${{ github.sha }}
+          EVENT_NAME: ${{ github.event_name }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          if [[ "$EVENT_NAME" == push ]]; then sha="$EVENT_SHA"; else sha="${REQUESTED:-$(git rev-parse origin/main)}"; fi
+          [[ "$sha" =~ ^[0-9a-f]{40}$ ]]
+          git merge-base --is-ancestor "$sha" origin/main
+          git checkout --detach "$sha"
+          echo "sha=$sha" >> "$GITHUB_OUTPUT"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+          cache: npm
+          cache-dependency-path: web/package-lock.json
+      - name: Check deployment scripts and simulate releases
+        run: |
+          for script in deploy/*.sh; do bash -n "$script"; done
+          bash deploy/test-deploy.sh
+      - run: npm ci
+        working-directory: web
+      - run: node scripts/category-index.cjs --check
+      - run: npm run test:data
+        working-directory: web
+      - run: npm run build
+        working-directory: web
+      - run: npm run test:html
+        working-directory: web
+      - name: Package checked build
+        run: |
+          set -euo pipefail
+          test -f web/dist/index.html
+          test -z "$(find web/dist -type l -print -quit)"
+          (cd web/dist && find . -type f -print0 | LC_ALL=C sort -z | xargs -0 sha256sum > ../SHA256SUMS)
+      - uses: actions/upload-artifact@v4
+        with:
+          name: site-${{ steps.commit.outputs.sha }}
+          path: |
+            web/dist/
+            web/SHA256SUMS
+          if-no-files-found: error
+          retention-days: 30
+  deploy:
+    needs: build
+    if: ${{ vars.OI_DEPLOY_ENABLED == 'true' && github.ref == 'refs/heads/main' }}
+    environment: production
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: site-${{ needs.build.outputs.sha }}
+          path: artifact
+      - name: Upload and activate
+        env:
+          HOST: ${{ secrets.OI_SSH_HOST }}
+          PORT: ${{ secrets.OI_SSH_PORT }}
+          USER: ${{ secrets.OI_SSH_USER }}
+          KEY: ${{ secrets.OI_SSH_PRIVATE_KEY }}
+          KNOWN_HOSTS: ${{ secrets.OI_SSH_KNOWN_HOSTS }}
+          SHA: ${{ needs.build.outputs.sha }}
+          RUN: ${{ github.run_id }}-${{ github.run_attempt }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          [[ "$HOST" =~ ^[a-zA-Z0-9.-]+$ && "$PORT" =~ ^[0-9]+$ && "$USER" =~ ^[a-z_][a-z0-9_-]*$ ]]
+          install -d -m 700 ~/.ssh
+          printf '%s\n' "$KEY" > ~/.ssh/oi_key
+          printf '%s\n' "$KNOWN_HOSTS" > ~/.ssh/known_hosts
+          chmod 600 ~/.ssh/oi_key ~/.ssh/known_hosts
+          opts=(-i ~/.ssh/oi_key -p "$PORT" -o StrictHostKeyChecking=yes -o UserKnownHostsFile=~/.ssh/known_hosts -o IdentitiesOnly=yes)
+          target="$USER@$HOST"
+          ssh "${opts[@]}" "$target" "mkdir -m 700 /opt/opportunity-intelligence/incoming/$RUN"
+          rsync -a --delete -e "ssh -i $HOME/.ssh/oi_key -p $PORT -o StrictHostKeyChecking=yes -o UserKnownHostsFile=$HOME/.ssh/known_hosts -o IdentitiesOnly=yes" artifact/ "$target:/opt/opportunity-intelligence/incoming/$RUN/"
+          ssh "${opts[@]}" "$target" "/usr/local/libexec/oi/deploy.sh $SHA $RUN"
+          echo "Deployed commit $SHA, release $SHA"

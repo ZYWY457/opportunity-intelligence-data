@@ -73,6 +73,14 @@ opportunity-intelligence-data/
 - **缺失值**：未知信息统一保留 `UNKNOWN` 或 `null`，严禁无依据补全（SPEC 第 4 节）。
 - **历史追溯**：`merged_from` 保留原始来源记录标识（如 `RAW-CL-05`）及说明；`duplicate_of` 与 `superseded_by`/`supersedes` 严格区分（R1-02）。
 
+## 分类索引与网站读取
+
+`data/category_index.json` 是按冻结字典的一级、二级分类整理的资源 ID 索引，来源为 `data/resources.json` 和 `standards/categories.json`。它覆盖全部 52 条资源，包括草稿和仅内部记录，也保留当前没有资源的二级分类。索引是派生数据，不是公开列表，也不包含新的资源事实。
+
+后续读取时，通过 `resource_id` 从主数据获取完整记录；正式公开前必须检查主记录的 `publication_status`，`DRAFT_ONLY` 不进入 Sitemap，`INTERNAL_ONLY` 不生成公开页面。现有 `content/collections/` 是仅含可发布资源的草稿合集，不能视为完整分类索引，合集本身继续保持草稿。用途信息从 `data/relations.json` 读取，并保留其可信度和核验状态。
+
+索引使用 Node.js 内置模块生成，不需要安装依赖。主数据或字典变化后，运行 `node scripts/category-index.cjs --check` 检查是否过期；需要同步时运行 `node scripts/category-index.cjs --write`。脚本检查资源 ID 唯一及一级、二级分类配对，不会修改主数据或标准文件。
+
 ## 整理记录
 
 - **2026-12-08**：按标准目录结构整理仓库（`standards/`、`data/`、`content/`、`review/`、`schemas/`、`reports/`）。全部原有文件以 `git mv` 迁移、历史保留；`OIDS-1.0-R1-CHANGELOG.md` 更名为 `standards/CHANGELOG.md`。新增 `data/use_cases.json`、两个 JSON Schema 与 6 个分类合集。整理后全量校验 10/10 通过：52 条资源与 52 条关联节点及 10 条用途实体全部通过 Schema 校验；CSV/JSON 数量与 ID 一致；引用完整；替代关系与用途关联双向一致；SEO 池与发布状态一致；审核队列分级分布不变；合集收录与 `PUBLISH_READY` 池一致。

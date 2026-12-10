@@ -1,0 +1,2 @@
+import { getCategoryById, getResourcesByCategory, getUseCases } from '../oids/index.ts';
+export function categoryContent(id: string) { const category = getCategoryById(id); if (!category) return undefined; const resources = getResourcesByCategory(id); const ids = new Set(resources.map(x => x.resource_id)); return { category, name: category.label_zh, description: null, count: resources.length, resources, useCases: getUseCases().filter(x => x.related_resource_ids.some(id => ids.has(id))) }; }

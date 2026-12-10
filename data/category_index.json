@@ -1,0 +1,247 @@
+{
+  "schema_version": "OIDS 1.0-R1",
+  "derived_from": [
+    "data/resources.json",
+    "standards/categories.json"
+  ],
+  "total_resources": 52,
+  "categories": [
+    {
+      "primary_category": "AI_MODEL",
+      "label_zh": "AI 与大模型资源",
+      "secondary_categories": [
+        {
+          "secondary_category": "LLM_API",
+          "resource_ids": [
+            "OIDS-001",
+            "OIDS-002",
+            "OIDS-005",
+            "OIDS-007",
+            "OIDS-048",
+            "OIDS-050"
+          ]
+        },
+        {
+          "secondary_category": "AI_CODING_IDE",
+          "resource_ids": [
+            "OIDS-003",
+            "OIDS-008",
+            "OIDS-044"
+          ]
+        },
+        {
+          "secondary_category": "MULTIMODAL_AIGC",
+          "resource_ids": [
+            "OIDS-004",
+            "OIDS-006"
+          ]
+        },
+        {
+          "secondary_category": "EDGE_AI_INFERENCE",
+          "resource_ids": [
+            "OIDS-009"
+          ]
+        },
+        {
+          "secondary_category": "AI_AGENT_PLATFORM",
+          "resource_ids": []
+        }
+      ]
+    },
+    {
+      "primary_category": "CLOUD_INFRA",
+      "label_zh": "云计算与基础设施",
+      "secondary_categories": [
+        {
+          "secondary_category": "COMPUTE_VM_SERVERLESS",
+          "resource_ids": [
+            "OIDS-010",
+            "OIDS-051"
+          ]
+        },
+        {
+          "secondary_category": "OBJECT_STORAGE_CDN",
+          "resource_ids": [
+            "OIDS-012",
+            "OIDS-013"
+          ]
+        },
+        {
+          "secondary_category": "FULLSTACK_HOSTING",
+          "resource_ids": [
+            "OIDS-014",
+            "OIDS-015",
+            "OIDS-047"
+          ]
+        },
+        {
+          "secondary_category": "MANAGED_DATABASE",
+          "resource_ids": [
+            "OIDS-016",
+            "OIDS-046"
+          ]
+        },
+        {
+          "secondary_category": "DEV_CLOUD_WORKSPACE",
+          "resource_ids": [
+            "OIDS-011"
+          ]
+        },
+        {
+          "secondary_category": "CODE_HOSTING_CICD",
+          "resource_ids": [
+            "OIDS-026",
+            "OIDS-029"
+          ]
+        },
+        {
+          "secondary_category": "TRANSACTIONAL_EMAIL_API",
+          "resource_ids": [
+            "OIDS-030"
+          ]
+        },
+        {
+          "secondary_category": "ZERO_TRUST_NETWORKING",
+          "resource_ids": [
+            "OIDS-041",
+            "OIDS-042"
+          ]
+        }
+      ]
+    },
+    {
+      "primary_category": "SOFTWARE_CREATIVE",
+      "label_zh": "软件与创作工具",
+      "secondary_categories": [
+        {
+          "secondary_category": "VIDEO_EDITING",
+          "resource_ids": [
+            "OIDS-027"
+          ]
+        },
+        {
+          "secondary_category": "3D_MODELING_ANIMATION",
+          "resource_ids": [
+            "OIDS-028"
+          ]
+        },
+        {
+          "secondary_category": "TEAM_COLLABORATION",
+          "resource_ids": [
+            "OIDS-039"
+          ]
+        },
+        {
+          "secondary_category": "KNOWLEDGE_BASE_NOTES",
+          "resource_ids": [
+            "OIDS-040"
+          ]
+        },
+        {
+          "secondary_category": "PASSWORD_SECURITY",
+          "resource_ids": [
+            "OIDS-031",
+            "OIDS-043"
+          ]
+        },
+        {
+          "secondary_category": "BUSINESS_EMAIL",
+          "resource_ids": [
+            "OIDS-045"
+          ]
+        }
+      ]
+    },
+    {
+      "primary_category": "EDUCATION",
+      "label_zh": "教育与个人发展",
+      "secondary_categories": [
+        {
+          "secondary_category": "STUDENT_CLOUD_CREDIT",
+          "resource_ids": [
+            "OIDS-017",
+            "OIDS-025",
+            "OIDS-049"
+          ]
+        },
+        {
+          "secondary_category": "CREATIVE_SUITE_EDU",
+          "resource_ids": [
+            "OIDS-018"
+          ]
+        },
+        {
+          "secondary_category": "PRODUCTIVITY_EDU",
+          "resource_ids": [
+            "OIDS-020"
+          ]
+        },
+        {
+          "secondary_category": "DESIGN_PROTOTYPING_EDU",
+          "resource_ids": [
+            "OIDS-021"
+          ]
+        },
+        {
+          "secondary_category": "ENGINEERING_CAD_EDU",
+          "resource_ids": [
+            "OIDS-022"
+          ]
+        },
+        {
+          "secondary_category": "DEV_IDE_PACK_EDU",
+          "resource_ids": [
+            "OIDS-023",
+            "OIDS-024"
+          ]
+        },
+        {
+          "secondary_category": "FREE_CERTIFICATION_COURSE",
+          "resource_ids": [
+            "OIDS-032"
+          ]
+        }
+      ]
+    },
+    {
+      "primary_category": "STARTUP_SUPPORT",
+      "label_zh": "创业与经营扶持",
+      "secondary_categories": [
+        {
+          "secondary_category": "LOCAL_GOV_SPACE_GRANT",
+          "resource_ids": [
+            "OIDS-033",
+            "OIDS-052"
+          ]
+        },
+        {
+          "secondary_category": "STARTUP_CLOUD_CREDIT",
+          "resource_ids": [
+            "OIDS-034",
+            "OIDS-035",
+            "OIDS-037",
+            "OIDS-038"
+          ]
+        },
+        {
+          "secondary_category": "STARTUP_SAAS_GRANT",
+          "resource_ids": [
+            "OIDS-036"
+          ]
+        }
+      ]
+    },
+    {
+      "primary_category": "DIGITAL_ASSETS",
+      "label_zh": "数字内容与其他资源",
+      "secondary_categories": [
+        {
+          "secondary_category": "STREAMING_AUDIO_EDU",
+          "resource_ids": [
+            "OIDS-019"
+          ]
+        }
+      ]
+    }
+  ]
+}

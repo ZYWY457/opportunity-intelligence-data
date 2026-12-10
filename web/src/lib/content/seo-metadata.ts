@@ -1,0 +1,3 @@
+import type { Resource } from '../oids/types.ts';
+/** A canonical is emitted only when a trusted absolute site origin is configured. */
+export function resourceMetadata(r: Resource, site?: URL) { const path = `/resources/${encodeURIComponent(r.resource_id)}/`; const canonical = site ? new URL(path, site).href : undefined; const title = `${r.name} | Opportunity Intelligence`; const description = r.offer_summary; return { title, description, heading: r.name, canonical, openGraph: { title, description, url: canonical, type: 'website' }, jsonLd: { '@context': 'https://schema.org', '@type': 'WebPage', name: r.name, description, ...(canonical ? { url: canonical } : {}), about: { '@type': 'Thing', name: r.name } } }; }
