@@ -1,0 +1,8 @@
+---
+import Base from '../../layouts/Base.astro';
+import ResourceRow from '../../components/ResourceRow.astro';
+import { resources, categoryEntries, categoryLabel } from '../../lib/data';
+export function getStaticPaths() { return categoryEntries.map(([category])=>({params:{category}})); }
+const category = Astro.params.category!; const items = resources.filter(r=>r.primary_category===category);
+---
+<Base title={categoryLabel(category)}><div class="wrap listing-page"><div class="breadcrumb"><a href="/">首页</a> / <a href="/resources/">资源索引</a> / {categoryLabel(category)}</div><div class="page-intro category-intro"><span class="eyebrow">EXPLORE THE INDEX / 分类浏览</span><h1>{categoryLabel(category)}<span class="category-count">{items.length.toString().padStart(2,'0')}</span></h1><p>探索这一领域中值得了解的资源。每一项都保留申请条件、费用风险和官方来源。</p><a class="text-link" href="/resources/">查看全部分类 ↗</a></div><div class="results-top"><span>此分类下的资源</span><span>{items.length} 项结果</span></div>{items.length ? items.map(r=><ResourceRow resource={r}/>) : <p class="empty">此分类暂无可公开资源。</p>}</div></Base>

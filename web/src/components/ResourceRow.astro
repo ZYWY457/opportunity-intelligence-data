@@ -1,0 +1,57 @@
+---
+import { categoryLabel, typeLabel, resourceUrl, regionLabel } from '../lib/data';
+import type { Resource } from '../lib/data';
+const { resource: r } = Astro.props as { resource: Resource };
+const benefit = r.benefits[0];
+const showValidity = ['CREDIT', 'TRIAL', 'DISCOUNT', 'EDU', 'GRANT'].includes(r.resource_type);
+const showDescription = benefit?.title && !r.name.includes(benefit.title) && !benefit.title.includes(r.name);
+const regions = r.regions.map(code => code === 'GLOBAL' && r.regions.includes('REGION_LIMITED') ? '全球支持地区' : regionLabel(code));
+const warnings: string[] = [];
+if (r.risks.payment_binding_required || r.risks.risk_tags.includes('R2')) warnings.push('支付或账户有要求');
+else if (/(部分[^。；]*需绑定付费方式|仅单独开通|个别第三方|仅主动扩容)/.test(`${r.quota_summary} ${r.risks.payment_binding_notes}`)) warnings.push('部分功能的支付条件不同');
+if (r.risks.auto_renew || r.risks.risk_tags.includes('R3')) warnings.push('注意自动续费');
+if (r.risks.auto_charge || r.risks.risk_tags.includes('R4')) warnings.push('可能产生额外费用');
+if (r.risks.risk_tags.includes('R5')) warnings.push('资格或用途受限');
+if (r.risks.risk_tags.includes('R1')) warnings.push('需身份验证');
+---
+<article class="resource-row" data-resource data-search={`${r.name} ${r.provider} ${r.offer_summary} ${r.quota_summary} ${r.resource_id}`.toLowerCase()} data-category={r.primary_category} data-regions={[...r.regions, ...(r.regions.includes('GLOBAL') && ['AVAILABLE','PARTIAL'].includes(r.availability.application) ? ['CN'] : [])].join('|')} data-audience={[...r.eligibility.required,...r.eligibility.optional].join('|')} data-type={r.resource_type}>
+  <div class="discovery-main"><div class="discovery-meta"><span>{categoryLabel(r.primary_category)}</span><span>{r.provider}</span></div><h2><a href={resourceUrl(r.resource_id)}>{r.name}</a></h2>{showDescription && <p class="discovery-description">{benefit.title}</p>}<div class="discovery-context"><span>{r.eligibility.audience}</span><span>{regions.join(' / ')}</span></div></div>
+  <div class="discovery-value"><span class="discovery-label">首项权益 <span> / </span> {benefit ? typeLabel(benefit.type) : typeLabel(r.resource_type)}</span><p>{benefit?.quota || r.quota_summary}</p>{showValidity && benefit?.validity && <span class="discovery-validity">有效期：{benefit.validity}</span>}</div>
+  <div class="discovery-bottom"><div class="discovery-risk"><span>申请前留意</span> {warnings.length ? warnings.join(' · ') : '具体条件与费用以详情为准'}</div><a href={resourceUrl(r.resource_id)}>查看详情 <span aria-hidden="true">↗</span></a><span class="discovery-id">{r.resource_id}</span></div>
+</article>
+<style>
+  article.resource-row { display: grid; grid-template-columns: minmax(0, 1.45fr) minmax(0, .8fr); gap: 24px 9%; padding: 36px 0 30px; border-top: 1px solid var(--line); }
+  .discovery-main, .discovery-value { min-width: 0; }
+  .discovery-meta { display: flex; flex-wrap: wrap; align-items: baseline; gap: 7px 18px; color: var(--muted); font-size: 11px; line-height: 1.5; }
+  .discovery-meta span:first-child { color: #526851; }
+  .discovery-main h2 { margin: 14px 0 12px; font: 400 clamp(21px, 1.8vw, 26px)/1.45 var(--serif); letter-spacing: -.025em; }
+  .discovery-main h2 a:hover { text-decoration: underline; text-underline-offset: 4px; }
+  .discovery-description { margin: 0; color: #626b63; font-size: 14px; line-height: 1.7; }
+  .discovery-context { display: flex; flex-wrap: wrap; gap: 8px 18px; margin-top: 22px; color: var(--muted); font-size: 12px; line-height: 1.7; }
+  .discovery-context span + span:before { content: '/'; margin-right: 18px; color: #b4bbb0; }
+  .discovery-value { align-self: start; border-left: 1px solid var(--line); padding: 3px 0 3px 24px; }
+  .discovery-label { color: var(--muted); font-size: 11px; }
+  .discovery-label span { margin: 0 5px; color: #b4bbb0; }
+  .discovery-value p { margin: 14px 0 0; font: 400 clamp(17px, 1.4vw, 21px)/1.65 var(--serif); letter-spacing: -.015em; }
+  .discovery-validity { display: block; margin-top: 10px; color: var(--muted); font-size: 12px; }
+  .discovery-bottom { display: grid; grid-template-columns: minmax(0, 1fr) auto auto; align-items: baseline; gap: 15px 28px; grid-column: 1 / -1; margin-top: 2px; font-size: 12px; }
+  .discovery-risk { color: #6d7268; line-height: 1.7; }
+  .discovery-risk span { color: #485b46; margin-right: 10px; }
+  .discovery-bottom a { border-bottom: 1px solid var(--ink); padding-bottom: 3px; white-space: nowrap; }
+  .discovery-bottom a span { margin-left: 14px; }
+  .discovery-bottom a:hover { opacity: .6; }
+  .discovery-id { font-size: 10px; color: #9ba49a; white-space: nowrap; }
+  @media (max-width: 800px) { article.resource-row { gap: 22px 5%; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); } }
+  @media (max-width: 600px) {
+    article.resource-row { grid-template-columns: minmax(0, 1fr); gap: 19px; padding: 28px 0; }
+    .discovery-main h2 { font-size: 21px; margin: 11px 0 8px; }
+    .discovery-context { margin-top: 15px; gap: 5px 12px; }
+    .discovery-context span + span:before { margin-right: 12px; }
+    .discovery-value { border-left: 2px solid #b7c5ad; padding: 0 0 0 15px; }
+    .discovery-value p { font-size: 18px; margin-top: 6px; }
+    .discovery-validity { margin-top: 5px; }
+    .discovery-bottom { grid-column: auto; grid-template-columns: 1fr auto; gap: 12px 15px; margin-top: 0; }
+    .discovery-risk { grid-column: 1 / -1; }
+    .discovery-id { text-align: right; }
+  }
+</style>
